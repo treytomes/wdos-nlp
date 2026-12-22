@@ -1,0 +1,7 @@
+// Template v1 intentionally seeds no pet identity, observations or fixed cutoffs.
+// Instantiation generates eight reserved claims from its data-only model:
+// hunger/energy, entry/release thresholds, and false prior-hungry/prior-exhausted.
+// They are timeless, certainty1 and unspecified-source. No goal/need is seeded.
+// The copied facts file is editable for auxiliary evidence, not model-owned inputs.
+// M1 keeps these initial readings fixed; M2 will publish real tick observations.
+// Private /tmp copies disappear on cleanup/reboot; durable Pet storage is M5.

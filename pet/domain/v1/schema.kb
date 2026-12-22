@@ -1,0 +1,25 @@
+// Pet template v1: milli-levels0..1000, not M0's0..100 readings.
+// Instantiation copies this schema; the shared template is never edited by a run.
+// unique(number) gives one number per subject/predicate; generated model inputs
+// and prior flags are reserved. Schema types alone do not enforce authority/ranges.
+hunger(text,unique(number))
+energy(text,unique(number))
+// Inclusive entry cutoffs, generated from traits.
+hunger-threshold(text,unique(number))
+energy-threshold(text,unique(number))
+// Exit cutoffs: hunger entry-100; energy entry+100.
+hunger-release(text,unique(number))
+energy-release(text,unique(number))
+// Last explicitly reconciled need results, initially false. M2 publishes updates.
+// These are observations of earlier reasoning, not directly asserted current needs.
+prior-hungry(text,boolean)
+prior-exhausted(text,boolean)
+// Perceived candidate IDs, not world availability or completed-action evidence.
+observes-food(text,text)
+observes-bed(text,text)
+// All needs/opportunities/goals must be rule-derived; base assertions refuse.
+hungry(text,boolean)
+exhausted(text,boolean)
+feeding-opportunity(text,text)
+resting-opportunity(text,text)
+goal(text,feed|rest)

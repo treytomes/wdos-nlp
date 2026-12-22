@@ -1,0 +1,36 @@
+// Pet M0's six trusted, acyclic cognition rules.
+// Syntax is head => body: prove/derive the head when ALL body conditions hold.
+// This arrow is not an action sequence. ?p is the subject, ?n a measured level,
+// ?t its threshold, and ?food/?bed perceived object IDs bound by the body.
+//
+// Dependency flow: measurements + thresholds -> needs;
+// needs + perceptions -> opportunities -> authored goals.
+// cognition.lisp replaces superseded input evidence, then explicitly reconciles
+// with expert-session-forward! before querying goals or inspecting reasons.
+// Loss of support removes the corresponding derivation after reconciliation.
+// Missing evidence is not explicit negation, and inference failure is not "no goal".
+
+// Inclusive hunger boundary: with the baseline threshold, hunger 60 is hungry.
+// Hunger below the threshold does not support this rule; no hysteresis is used.
+hungry(?p,true) => hunger(?p,?n), hunger-threshold(?p,?t), greater-than-or-equal(?n,?t)
+
+// Inclusive exhaustion boundary: with the baseline threshold, energy 30 qualifies.
+// Higher energy does not support exhaustion. This does not model health or death.
+exhausted(?p,true) => energy(?p,?n), energy-threshold(?p,?t), less-than-or-equal(?n,?t)
+
+// Hunger alone is insufficient: the subject must also currently perceive food.
+// Preserve the candidate's identity for explanation; do not consume or reserve it.
+feeding-opportunity(?p,?food) => hungry(?p,true), observes-food(?p,?food)
+
+// Exhaustion alone is insufficient: the subject must currently perceive a bed.
+// This does not check path-finding, occupancy, distance or whether resting is safe.
+resting-opportunity(?p,?bed) => exhausted(?p,true), observes-bed(?p,?bed)
+
+// A supported food candidate makes feed a goal, without choosing that candidate.
+// This rule does not change hunger or start feeding.
+goal(?p,feed) => feeding-opportunity(?p,?food)
+
+// A supported bed candidate makes rest a goal, without choosing that candidate.
+// Feed and rest may both be supported; there is no ranking or mutual exclusion.
+// This rule does not restore energy or start sleeping.
+goal(?p,rest) => resting-opportunity(?p,?bed)

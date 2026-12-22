@@ -1,0 +1,62 @@
+name: Pet CI
+
+on:
+  pull_request:
+  push:
+    branches: [main, feature/12_pet_m1_handoff]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Obtain immutable wdos runtime
+        uses: actions/checkout@v4
+        with:
+          repository: treytomes/wdos
+          ref: ada94ca2da7548049b071f3218b218fcb2996ddb
+          path: .runtime/wdos
+      - name: Prepare runtime
+        working-directory: .runtime/wdos
+        run: |
+          npm ci
+          npm run atlas
+      - name: Check host syntax and documentation
+        run: |
+          mkdir -p /tmp/opencode .handoff-evidence
+          find tests/pet -type f -name '*.mjs' -print0 | xargs -0 -n1 node --check
+          node tests/pet/check-docs.mjs
+      - name: Run authoritative finite Pet regression
+        env:
+          WDOS_ROOT: ${{ github.workspace }}/.runtime/wdos
+        shell: bash
+        run: |
+          set -o pipefail
+          node tests/pet/run-tests.mjs 2>&1 | tee .handoff-evidence/pet-full.log
+      - name: Run supplementary actual-VM line attribution
+        env:
+          WDOS_ROOT: ${{ github.workspace }}/.runtime/wdos
+        shell: bash
+        run: |
+          set -o pipefail
+          node tests/pet/run-coverage.mjs 2>&1 | tee .handoff-evidence/pet-coverage.log
+      - name: Retain outputs and source fingerprints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pet-verification-${{ github.sha }}
+          path: |
+            .handoff-evidence/
+            /tmp/opencode/pet-cognition-*/
+            /tmp/opencode/pet-coverage-*/
+          include-hidden-files: true
+          if-no-files-found: warn
+          retention-days: 30
