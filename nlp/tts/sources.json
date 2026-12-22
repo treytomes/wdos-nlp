@@ -1,0 +1,77 @@
+{
+  "reviewed": "2026-12-20",
+  "cmudict": {
+    "repository": "https://github.com/cmusphinx/cmudict",
+    "revision": "74790861f652b15e4ac49015a90074ad62a27690",
+    "scope": "39 symbols, a 215-word bundled pronunciation core, 24 heldout words and one test shard; optional full supported-ASCII pack",
+    "dictionary_source": {
+      "upstream": "cmudict.dict",
+      "bytes": 3618488,
+      "sha256": "81917843c7f44ce2b094ac63873c2c7a4cf802040792c455ba3ca406891c3d22",
+      "supportedWords": 124101,
+      "skippedRows": 2093,
+      "policy": "ASCII letters/internal apostrophes, <=64 characters; source variant order retained"
+    },
+    "files": [
+      {
+        "local": "../../tests/tts/fixtures/cmudict.phones",
+        "upstream": "cmudict.phones",
+        "bytes": 382,
+        "sha256": "ffb588a5e55684723582c7256e1d2f9fadb130011392d9e59237c76e34c2cfd6"
+      },
+      {
+        "local": "CMUDICT-LICENSE.txt",
+        "upstream": "LICENSE",
+        "bytes": 1754,
+        "sha256": "bd4ce8e44170a5f9f481310ca85c51de3c4f851a65e679b40e603b143bd3542a"
+      },
+      {
+        "local": "pronunciation/cmudict-core.lisp",
+        "upstream": "cmudict.dict",
+        "derivation": "Explicit 215-word selection in prepare-tts-dictionary.mjs; quoted validated data",
+        "bytes": 8947,
+        "sha256": "80620abbf25077173861e4674a7e28b45729fc5f93d69bf99d6074705ba5ca9e"
+      },
+      {
+        "local": "../../tests/tts/fixtures/g2p-heldout.json",
+        "upstream": "cmudict.dict",
+        "derivation": "24-word selection disjoint from the bundled core; all source variants",
+        "bytes": 3569,
+        "sha256": "4b9b32354ac8dd9a5631c2aacfe7b3a3597406d5f9c155f374edf7ed983c23af"
+      },
+      {
+        "local": "../../tests/tts/fixtures/cmudict-shard.txt",
+        "upstream": "cmudict.dict",
+        "derivation": "464-word ed hash bucket; runtime disk-reader fixture",
+        "bytes": 12834,
+        "sha256": "9a39296855bedead997923e4f70152f1255693a80d464ab90a8fa55536272a28"
+      }
+    ]
+  },
+  "research_only": [
+    {
+      "url": "https://www.fon.hum.uva.nl/praat/manual/KlattGrid.html",
+      "use": "Source-filter architecture, independently controlled formants, voicing, aspiration and frication; no implementation or acoustic tables copied"
+    },
+    {
+      "url": "https://github.com/espeak-ng/espeak-ng/blob/master/docs/dictionary.md",
+      "use": "Comparison of spelling rules, dictionary exceptions, stress and contextual pronunciation; no rules or dictionary entries copied"
+    },
+    {
+      "url": "https://github.com/espeak-ng/espeak-ng",
+      "license": "GPL-3.0-or-later",
+      "use": "Comparison reference only; copying code or language data requires separate license review"
+    }
+  ],
+  "original": [
+    "Acoustic frequency, bandwidth, gain and timing seeds",
+    "Example-word choices",
+    "Lisp schemas, stateful excitation and two-pole experiments",
+    "Phase2 polynomial saw correction, noise-band and nasal/notch models",
+    "Phase2 single-phone renderer, closure/burst envelopes and listening contrasts",
+    "Phase3 timed plans, contractive dynamic filters, pure cursors and contextual transitions",
+    "Phase3 explicitly authored word/phrase phoneme timings and pitch data",
+    "Phase4 normalization, spelling rules, variant selection, syllabification and trace API",
+    "Probe orchestration, tests and audition"
+  ]
+}

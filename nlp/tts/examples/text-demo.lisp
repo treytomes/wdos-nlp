@@ -1,0 +1,7 @@
+(require "../init.lisp")
+(define (tts-text-demo)
+  (let ((result (tts-pronounce "Hello, world!")))
+    (write (map (lambda (word) (list (tts-ref word 'word) (tts-ref word 'source) (tts-ref word 'phones)))
+                (tts-ref result 'words))) (newline)
+    (write (tts-ref result 'events)) (newline)))
+(when (main-module?) (tts-text-demo))
