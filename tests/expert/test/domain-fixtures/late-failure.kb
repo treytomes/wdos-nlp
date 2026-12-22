@@ -1,0 +1,4 @@
+// Valid entries do not install before the entire component passes.
+p(first, 1)
+p(
+ second, wrong-type)

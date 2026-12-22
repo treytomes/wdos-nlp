@@ -1,0 +1,10 @@
+(require "../../../nlp/expert/app/init.lisp")
+(define (expert-cf-example)
+  (expert-domain-install!
+    (expert-domain-stage (expert-domain-read-schema "s" "")
+      (expert-domain-read-facts "f" "evidence(example,yes) ~ 80%")
+      (expert-domain-read-rules "r" "result(?x,yes) => evidence(?x,yes)")))
+  (display "CF: domain nonnegative 80%; legacy signed consensus remains separate.\n")
+  (display (expert-report-facts (%expert-domain-live-claims)))
+  (display (expert-report-solutions (expert-domain-query "result(example,yes)" #f))))
+(when (main-module?) (expert-cf-example))

@@ -1,0 +1,23 @@
+;;; Finite, explicit Phase24 example. No UI/input owner, files or evaluation.
+(require "../integrations/context.lisp")
+(require "../profiles/workshop.lisp")
+(define (eliza-context-example)
+  (let* ((chat (make-eliza-chat (make-eliza 'workshop)))
+         (adapter (make-eliza-context chat)))
+    ;; These are two independent choices: collect evidence, then use context.
+    (eliza-chat-set-sentiment-detail! chat #t)
+    (eliza-context-enable! adapter)
+    (for-each
+      (lambda (case)
+        (eliza-chat-edit! chat 'clear-draft)
+        (for-each (lambda (c) (eliza-chat-edit! chat 'insert c)) (string->list (car case)))
+        (eliza-context-submit! adapter (cadr case) 'unspecified '())
+        (display (cadr (car (reverse (eliza-chat-history chat))))) (newline)
+        (for-each (lambda (line) (display line) (newline)) (eliza-context-lines adapter))
+        (unless (string=? (%eliza-chat-notice chat) "")
+          (display (%eliza-chat-notice chat)) (newline)))
+      '(("This awful bug fails" debugging)
+        ("Today SUX!" unspecified)))
+    (eliza-context-disable! adapter)
+    (if #f #f)))
+(when (main-module?) (eliza-context-example))

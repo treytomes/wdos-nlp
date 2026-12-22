@@ -1,0 +1,5 @@
+(require "../integrations/personality-chat.lisp")
+(when (main-module?)
+  (let* ((session (make-eliza-personality)) (chat (make-eliza-chat session)))
+    (eliza-chat-set-tracing! chat #t)
+    (eliza-personality-chat-resume! chat)))

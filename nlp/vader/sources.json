@@ -1,0 +1,23 @@
+{
+  "revision": "44fc044cd877310ee8278a0eadf34bcd50d41d06",
+  "base": "https://raw.githubusercontent.com/cjhutto/vaderSentiment/44fc044cd877310ee8278a0eadf34bcd50d41d06/",
+  "sha256": {
+    "LICENSE.txt": "b78925304c567623f14677bad66b8e305e7ddcaf7982c8d8411ce51c55a8bf51",
+    "vaderSentiment/vaderSentiment.py": "c9aac2ce0260a64d1d8493eeba4f31216b479f3d90269d1fe5719959a6083bf0",
+    "vaderSentiment/vader_lexicon.txt": "ec636f884f36b5de6a4d681b2f61c08c2ec90eeb440472033f3307d0d6fa8bc9",
+    "vaderSentiment/emoji_utf8_lexicon.txt": "25b217601fb59d4ed8f89360b719ddb4f352a40df0743f1cfb6f8150d02eb83a"
+  },
+  "generated_sha256": {
+    "constants.lisp": "f5c9a5742dbafbfa95f8be466bcadb8816d98b339d63799143dbd62f8c1e755b",
+    "fixtures.lisp": "0a08d1d523bb2d820d71563e638622b52aeaff3e56f8a95a33a3ea7a75f064ec"
+  },
+  "fixtures": 1145,
+  "coverage": {
+    "boosters": 84,
+    "negations": 59,
+    "idioms": 10,
+    "random_cases": 256,
+    "random_seed": 20261215,
+    "rounding_cases": 20
+  }
+}

@@ -1,0 +1,161 @@
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: real tests/eliza entry,relative runtime imports and category suites pass without aliases.
+Compiled: real tests/eliza entry,relative runtime imports and category suites pass without aliases.
+Compiled CLI: real root-level test files and project-root wrapper pass; no runtime test copies.
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Phase13: 14 mechanisms, 8 independently authored reference cases and6 refusal checks pass; all historical outputs are predictions
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference wdos: 36 mechanism + 20 corpus + 85 profile checks pass; historical reference not executed
+Compiled wdos: 36 mechanism + 20 corpus + 85 profile checks pass; historical reference not executed
+Compiled CLI: 36 mechanism + 20 corpus checks pass in a disposable package; no personal init/image
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA categories: 111 checks passed. Legacy validation/trace regression also passes.
+Compiled: ELIZA categories: 111 checks passed. Legacy validation/trace regression also passes.
+Compiled CLI: category validation/translation and independent profile tests pass.
+Compiled fresh-VM image: staged data,installed profile,rotation and raw/reflected templates pass.
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA regex preflight: 52 checks passed. Word-category regression passes.
+Regex sample greeting: ((instructions . 19) (preflight-ms . 1) (bounded-compile-ms . 0) (five-matches-ms . 1) (input-scalars . 5) (matched? . #t))
+Regex sample nested: ((instructions . 11) (preflight-ms . 0) (bounded-compile-ms . 0) (five-matches-ms . 35) (input-scalars . 257) (matched? . #t))
+Regex sample maximum-input: ((instructions . 7) (preflight-ms . 0) (bounded-compile-ms . 0) (five-matches-ms . 312) (input-scalars . 4096) (matched? . #t))
+Compiled: ELIZA regex preflight: 52 checks passed. Word-category regression passes.
+Regex sample greeting: ((instructions . 19) (preflight-ms . 0) (bounded-compile-ms . 0) (five-matches-ms . 1) (input-scalars . 5) (matched? . #t))
+Regex sample nested: ((instructions . 11) (preflight-ms . 0) (bounded-compile-ms . 0) (five-matches-ms . 28) (input-scalars . 257) (matched? . #t))
+Regex sample maximum-input: ((instructions . 7) (preflight-ms . 0) (bounded-compile-ms . 0) (five-matches-ms . 153) (input-scalars . 4096) (matched? . #t))
+Compiled CLI: bounded declaration/aggregate/template refusals pass; no installation.
+Compiled fresh-VM image: plain declarations/reports survive and derive a new pattern.
+Phase31 prerequisite source/clock evidence: /tmp/opencode/eliza-phase31-regex-0ILJPG/evidence.json
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA regex adapter: 79 checks passed.
+Reference: ELIZA regex author: 35 checks passed.
+Reference: Regex adapter sample greeting: ((context-build-ms . 6) (turn-ms . 1) (work-units . 402) (input-scalars . 5) (reply-scalars . 6))
+Reference: Regex adapter sample long-capture: ((context-build-ms . 3) (turn-ms . 116) (work-units . 110619) (input-scalars . 4096) (reply-scalars . 4096))
+Reference: Regex adapter sample near-work: ((context-build-ms . 41) (turn-ms . 768) (work-units . 1868232) (input-scalars . 4096) (reply-scalars . 34))
+Compiled: ELIZA regex adapter: 79 checks passed.
+Compiled: ELIZA regex author: 35 checks passed.
+Compiled: Regex adapter sample greeting: ((context-build-ms . 40) (turn-ms . 16) (work-units . 402) (input-scalars . 5) (reply-scalars . 6))
+Compiled: Regex adapter sample long-capture: ((context-build-ms . 17) (turn-ms . 91) (work-units . 110619) (input-scalars . 4096) (reply-scalars . 4096))
+Compiled: Regex adapter sample near-work: ((context-build-ms . 47) (turn-ms . 359) (work-units . 1868232) (input-scalars . 4096) (reply-scalars . 34))
+Compiled CLI: actual bounded regex context passes.
+Compiled fresh VM: detached portable context reattaches and preserves rotation.
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA profile categories: 49 checks passed. Entire native policy snapshots and quiet category loading pass.
+Compiled: ELIZA profile categories: 49 checks passed. Entire native policy snapshots and quiet category loading pass.
+Compiled CLI: inline categories preserve frozen full native profiles; finite regex lesson passes.
+Reference Phase26: cold state without evaluator/dispatcher/widgets/painter; compatibility preserves identity; standard arrows/repeat/drag-out/recovery, wheel bounds, cache invalidation and model invariants pass; fresh scroll projects2 entries, ten cached scrolls project0
+Compiled Phase26: cold state without evaluator/dispatcher/widgets/painter; compatibility preserves identity; standard arrows/repeat/drag-out/recovery, wheel bounds, cache invalidation and model invariants pass; fresh scroll projects2 entries, ten cached scrolls project0
+Compiled CLI Phase26: cold state without painter/evaluator, explicit one-effect USER evaluation and compatibility identity pass
+Reference: ELIZA: 138 checks passed. ELIZA sentiment: 156 checks passed. ELIZA VADER detail: 161 checks passed. ELIZA chat: 85 checks passed. ELIZA trace: 173 checks passed. ELIZA validation: 79 checks passed. ELIZA profiles: 85 checks passed. ELIZA extensions: 103 checks passed. Quiet-load and original/workshop dialogue/EOF checks pass
+Reference: ELIZA author: 169 checks passed. ELIZA author workbench: 27 checks passed.
+Reference: ELIZA learning: 239 checks passed.
+Reference: ELIZA teacher: 133 checks passed.
+Reference: ELIZA follow-ups: 205 checks passed.
+Reference: ELIZA markdown: 307 checks passed.
+Reference: ELIZA choices: 106 checks passed.
+Reference: ELIZA evaluation: 43 checks passed.
+Compiled: ELIZA: 138 checks passed. ELIZA sentiment: 156 checks passed. ELIZA VADER detail: 161 checks passed. ELIZA chat: 85 checks passed. ELIZA trace: 173 checks passed. ELIZA validation: 79 checks passed. ELIZA profiles: 85 checks passed. ELIZA extensions: 103 checks passed. Quiet-load and original/workshop dialogue/EOF checks pass
+Compiled: ELIZA author: 169 checks passed. ELIZA author workbench: 27 checks passed.
+Compiled: ELIZA learning: 239 checks passed.
+Compiled: ELIZA teacher: 133 checks passed.
+Compiled: ELIZA follow-ups: 205 checks passed.
+Compiled: ELIZA markdown: 307 checks passed.
+Compiled: ELIZA choices: 106 checks passed.
+Compiled: ELIZA evaluation: 43 checks passed.
+Compiled CLI: live stdin, quit, EOF and oversized-input recovery checks pass
+Compiled CLI: DOCTOR selection/delegation/periodic recall/quit and extension suite pass
+Compiled CLI: optional statistics/pure panel formatting, finite example and configured VADER app pass (no drawing)
+Reference: actual-console persistent panel, resize, style, scrolling and header restoration pass (headless)
+Compiled: actual-console persistent panel, resize, style, scrolling and header restoration pass (headless); finite frame demo and live line dialogue/typing pass
+Reference: chat model/rendering, CP437 composer and screen restoration pass (headless)
+Phase26 compiled Node console 80x25: composer edit 173 cell writes, 0 full clears, fixture key-to-ready 27.2ms (includes readiness overhead, not physical latency)
+Compiled: chat model/rendering, CP437 composer and screen restoration pass (headless); configured input, resize, recovery, review, reset, debugger, single-pass why and image reattachment pass
+PASS disabled Choose refuses without selection or a turn
+PASS Tab after unrelated hover erases old group focus
+PASS Tab repairs overlay only, with no full history clear
+PASS ShiftTab after unrelated hover restores group focus
+PASS ShiftTab repairs overlay only, with no full history clear
+PASS repeated arrows select without submitting
+PASS compact viewport keeps the selected final option visible
+PASS drag-out primary release does not select or Choose
+Compiled Node 80x25: both outer-focus RGB repairs, overlay-only writes, preserved selection/draft/cursor and zero messages/trace pass; no timing oracle
+Reference render/review: literal ordinary/compact/composer/strip/panel/explanation cells and semantic counters pass
+Compiled render/review: literal ordinary/compact/composer/strip/panel/explanation cells and semantic counters pass; ignored events, cached review, stale reflow/eviction, drag/cancel/recovery/resize and explicit legacy opt-out pass
+Phase26 compiled ordinary positive: {"cells":721,"clears":1,"fullClearVisibleCells":2000,"batches":27,"batchBytes":1405,"controls":125} (controls include input/queries, not just painting)
+Phase26 compiled composer only: {"cells":173,"clears":0,"fullClearVisibleCells":0,"batches":3,"batchBytes":149,"controls":19} (controls include input/queries, not just painting)
+Phase26 ignored events: {"cells":0,"clears":0,"fullClearVisibleCells":0,"batches":0,"batchBytes":0,"controls":150} (controls include input/queries, not just painting)
+Phase26 cached keyboard review: {"cells":1813,"clears":0,"fullClearVisibleCells":0,"batches":24,"batchBytes":1237,"controls":123} (controls include input/queries, not just painting)
+Phase26 compiled VADER explanation: {"cells":1898,"clears":0,"fullClearVisibleCells":0,"batches":25,"batchBytes":1350,"controls":121} (controls include input/queries, not just painting)
+Phase26 full repair same review: {"cells":945,"clears":1,"fullClearVisibleCells":2000,"batches":32,"batchBytes":1769,"controls":145} (controls include input/queries, not just painting)
+Phase26 Node key-to-first-cell mutation: {"samples":48,"minMs":0.8042129999957979,"medianMs":1.1985300000524148,"p95Ms":14.101805999991484} (host mutation only, not compositor presentation, CPU paint time or physical latency)
+Phase26 source/host/count/cell capture: /tmp/opencode/eliza-phase26-cells-onzhpN/evidence.json
+Phase26 continuation: 6 compiled teacher arithmetic/Continue/Abort cycles; idle, queued-release and queued-recovery boundaries; retained history/draft/score and caller/input restoration pass. Not a historical root-cause proof.
+Phase26 continuation receipts: /tmp/opencode/eliza-phase26-continuation-LxTRSO/evidence.json
+Reference workbench: quiet/lazy imports, explicit copied stages, independent profile-ID association and unchanged chat data pass
+Compiled workbench: quiet/lazy imports, explicit copied stages, independent profile-ID association and unchanged chat data pass
+Compiled workbench: EDIT menu/status, keyboard/pointer Chat→Author→Chat, cancel/edit/isolated preview/install, stale refusal/explicit reset, nine non-overlapping owners across two invocations, retained stage/draft/caret/review, scorer/trace counts, caller restoration, closed images and public facade return pass
+Compiled cold startup: visible core/VADER stages, sequential loading/Chat scopes and zero history/scoring, caller/input restoration pass
+Compiled loading: disabled single-call return and preparation-error cleanup/no replay pass
+Compiled cold startup: visible core/VADER stages, Escape cancellation, caller/input restoration pass
+Compiled loading: disabled single-call return and preparation-error cleanup/no replay pass
+Compiled: fresh-VM image round trip preserves profile/session identity, rotation, periodic recall, VADER closure, chat draft/history and trace data (headless)
+Phase24 compiled console: configured startup, Enter/menu/choice routing, exactly-once scoring, Ctrl+E/D, resize/recovery, draft/caret, cleanup and warm/data-only fresh-worker adapter image/resume pass (synthetic host evidence).
+Phase28 compiled console: default ORIGINAL reply changes, legacy switch/menu, Ctrl+E/D/source IDs, exactly-once scoring, USER evaluation, resize/recovery, Continue/Abort, profile/choice isolation and warm/cold fresh-worker images pass (synthetic evidence).
+Phase14 compiled: fresh-VM study types/aliases/LIMIT/hash/queue/counters/VADER/trace and raw replay checks pass (headless)
+Compiled CLI: pure staging suite and actual detached two-turn authoring trace pass
+Compiled: fresh-VM staging image preserves identity, draft/baseline and unregistered preview
+Reference: author workbench finite console painting/screen restoration pass
+Compiled: author workbench finite console painting/screen restoration pass (single toolkit owner)
+Compiled CLI: known lesson dispatcher, independent route/trace, selected profile and quit pass
+Compiled CLI: wdos-lisp selection, fixed arithmetic, code-as-text, explicit quit pass
+Compiled CLI: numbered choice/invalid number/Cancel/canonical selection and quit pass
+Compiled CLI: explicit = evaluation, pretty result, trailing-form refusal and quit pass
+Compiled: fresh-VM lesson profile/chat/rotation/VADER/trace image preserves ordinary owned state
+Phase26 compiled Node console 80x25: radio navigation 152 cell writes, 0 full clears; fixture key-to-ready 27.9ms (not physical latency)
+Phase26 same radio state after recovery full invalidation: 4996 cell writes, 2 full clears (recovery notice differs)
+Compiled initial menus: direct profile switch/selection, zero synthetic messages/scoring, reset/Cancel and exit pass
+Compiled radio: select/Choose/Cancel, preserved draft, canonical history, recovery/reattach and cleanup pass (including debugger checks)
+Compiled =: real evaluation, pretty syntax colors, no scoring, reflow, interrupt/continue/abort/reattach do not reevaluate
+Compiled: both v2 teacher routes/activities and targeted hint/key render through unchanged chat/why ownership
+Compiled teacher: Escape / real REPL / reattach, debugger arithmetic / continue / abort / reattach preserve history/draft and release scopes
+Compiled console: existing profile selection/dialogue/why/VADER/draft/resize/reset/quit and cleanup pass
+Expert contexts: 20 warm interleaved queries, elapsed-ms=154
+Expert contexts: 60 checks passed.
+Reference: ELIZA Expert: 31 checks passed. fixture total 4235ms (includes imports, not physical latency).
+Expert contexts: 20 warm interleaved queries, elapsed-ms=100
+Expert contexts: 60 checks passed.
+Compiled: ELIZA Expert: 31 checks passed. fixture total 11327ms (includes imports, not physical latency).
+Compiled CLI: independent domain contexts pass in a disposable source package.
+Compiled image: data-only exact-version snapshots rebuild isolated contradictory contexts in a fresh worker.
+Exact app allowlist: 73 runtime files/1470106 bytes; isolated compiled CLI executes the optional adapter. No bundle or publishing.
+Reference: ELIZA topics: 131 checks passed.
+Phase27 20 bounded accepted turns, elapsed-ms=336
+Compiled: ELIZA topics: 131 checks passed.
+Phase27 20 bounded accepted turns, elapsed-ms=248
+Compiled CLI: structured topic policy checks pass in a disposable package.
+Phase27 compiled console: enabled startup, actual recall/controls, Ctrl+E/D, exactly-once scoring, draft/resize/recovery, menu, Continue/Abort and portable independent fresh-worker images pass (synthetic evidence).
+Phase27 exact allowlist/configured compiled CLI: 73 runtime files/1470106 bytes; recall/inspect/off pass. No bundle or publishing.
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA failures: 73 checks passed. Trace/extensions regression and quiet unscored imports pass.
+Compiled: ELIZA failures: 73 checks passed. Trace/extensions regression and quiet unscored imports pass.
+Compiled CLI: Phase16 tests and finite report example pass; no input/network/native sessions.
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA traditions: 39 checks passed. No external bot, data import or VADER.
+Compiled: ELIZA traditions: 39 checks passed. No external bot, data import or VADER.
+Compiled CLI: shared nine-case corpus, native feature plan and finite example pass in fresh memory; no historical executions.
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference: ELIZA personality: 118 checks passed. No VADER, historical code or default changes.
+Reference: ELIZA personality round: 1812 checks passed. All81 trait combinations, multi-turn and bounded two-bot studies.
+Reference: ELIZA personality isolation: 38 checks passed. VADER, Expert and unsupported policy ownership.
+Reference: ELIZA response policy: 136 checks passed. Existing wording-policy and injected-selector failure regression.
+Compiled: ELIZA personality: 118 checks passed. No VADER, historical code or default changes.
+Compiled: ELIZA personality round: 1812 checks passed. All81 trait combinations, multi-turn and bounded two-bot studies.
+Compiled: ELIZA personality isolation: 38 checks passed. VADER, Expert and unsupported policy ownership.
+Compiled: ELIZA response policy: 136 checks passed. Existing wording-policy and injected-selector failure regression.
+Compiled CLI: finite example and detached numeric controls pass; no historical software or service execution.
+Phase20/29 compiled Chat: numeric preview/Apply/Cancel, actual strategy, Ctrl+E/D, exactly-once VADER, draft/caret, resize/recovery, Continue/Abort, repeated attachment and fresh-worker image pass (synthetic evidence).
+Personality next round: narrow320x216 preview/recovery/Apply, midconversation defaults/Cancel, draft/caret and immutable earlier decision pass (synthetic, not physical acceptance).
+ELIZA package: inward core dependencies, separate stream adapter, no runtime host code and documentation links pass
+Reference ELIZA baseline: 61 checks passed. ELIZA baseline personality: 66 checks passed. ELIZA conversation: 52 checks passed. ELIZA PARRY: 19 checks passed. ELIZA emotion: 101 checks passed. ELIZA coherence: 229 checks passed. ELIZA response policy: 136 checks passed. ELIZA personality: 118 checks passed. ELIZA topics: 131 checks passed. ELIZA profiles: 85 checks passed. ELIZA: 138 checks passed.
+Compiled ELIZA baseline: 61 checks passed. ELIZA baseline personality: 66 checks passed. ELIZA conversation: 52 checks passed. ELIZA PARRY: 19 checks passed. ELIZA emotion: 101 checks passed. ELIZA coherence: 229 checks passed. ELIZA response policy: 136 checks passed. ELIZA personality: 118 checks passed. ELIZA topics: 131 checks passed. ELIZA profiles: 85 checks passed. ELIZA: 138 checks passed.
+Compiled fresh-VM image: BASELINE identity/traits/preferences, PARRY continuation and portable topic snapshot pass.
+Exact application allowlist: 73 files/1470106 bytes; default BASELINE controls, topics, humor and PARRY startup pass. No publishing.

@@ -1,0 +1,4 @@
+// Eligibility is a proof over reported record metadata, not a usefulness rank.
+topic-related(?topic, ?label) => topic-label(?topic, ?label)
+resumable-topic(?topic, ?label) => and(topic-related(?topic, ?label), topic-status(?topic, active), or(report-kind(?topic, user-reported), report-kind(?topic, confirmed)))
+recall-candidate(?topic, ?label) => and(resumable-topic(?topic, ?label), recall-state(?topic, unused))

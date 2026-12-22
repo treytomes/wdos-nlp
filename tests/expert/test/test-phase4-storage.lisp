@@ -1,0 +1,120 @@
+;;; G3: prevalidation, irreversible callback effects and finite provider failures.
+(require 'test)
+(require "../../../nlp/expert/domain/writer.lisp")
+(require "../../../nlp/expert/persistence.lisp")
+(define (%expert-test-storage-stage facts)
+  (expert-domain-stage (expert-domain-read-schema "s" "p(text,number)")
+                       (expert-domain-read-facts "f" facts) (expert-domain-read-rules "r" "")))
+(define (%expert-test-storage-refused thunk)
+  (guard (e (#t #t)) (thunk) #f))
+
+(define-test prevalidate-versus-failing-commit-hook
+  (expert-domain-install! (%expert-test-storage-stage "p(old,0)"))
+  (let ((old *expert-spo-kb*) (claims *expert-domain-claims*) (document *expert-domain-document*)
+        (rules *expert-rules*) (effects '())
+        (listeners (hash-table-copy %expert-kb-listeners)))
+    (expert-on-kb-event 'fact-dirty
+      (lambda (triple) (set! effects (append effects (list triple))) (error "G3 injected commit hook")))
+    (dynamic-wind
+      (lambda () #t)
+      (lambda ()
+        (check (%expert-test-storage-refused (lambda () (expert-domain-install! (%expert-test-storage-stage "p(new,1)\np(bad,text)")))) #t)
+        (check (eq? old *expert-spo-kb*) #t)
+        (check (eq? claims *expert-domain-claims*) #t)
+        (check (eq? document *expert-domain-document*) #t)
+        (check effects '())
+        (check (%expert-test-storage-refused (lambda () (expert-domain-install! (%expert-test-storage-stage "p(new,1)\np(later,2)")))) #t)
+        (check *expert-spo-kb* '(("new" p 1)))
+        (check *expert-domain-claims* '((("new" p 1) #f 1 #f)))
+        (check effects '(("new" p 1)))
+        (check (eq? rules *expert-rules*) #t)
+        (check (eq? document *expert-domain-document*) #f))
+      (lambda () (set! %expert-kb-listeners listeners)))
+    (expert-domain-install! (%expert-test-storage-stage "p(new,1)\np(later,2)"))
+    (check (reverse *expert-spo-kb*) '(("new" p 1) ("later" p 2)))
+    (check (length *expert-domain-claims*) 2)))
+
+(define-test fresh-output-write-failure-versus-prevalidation
+  (expert-domain-install! (%expert-test-storage-stage "p(a,1)"))
+  (let ((facts *expert-spo-kb*) (document *expert-domain-document*) (writes '())
+        (real (%expert-domain-output)))
+    (parameterize
+      ((%expert-domain-output
+        (lambda (path text)
+          (set! writes (append writes (list path)))
+          (if (string-suffix? "facts.kb" path) (error "G3 injected writer failure") (real path text)))))
+      (check (%expert-test-storage-refused (lambda () (expert-domain-save! "/tmp/g3-write-failure"))) #t))
+    (check writes '("/tmp/g3-write-failure/schema.kb" "/tmp/g3-write-failure/facts.kb"))
+    (check (directory? "/tmp/g3-write-failure") #f)
+    (check (file-exists? "/tmp/g3-write-failure/schema.kb") #f)
+    (check (eq? facts *expert-spo-kb*) #t)
+    (check (eq? document *expert-domain-document*) #t)
+    (set! writes '())
+    (expert-assert-spo "a" 'p 1 -1/2)
+    (parameterize ((%expert-domain-output (lambda (path text) (set! writes (cons path writes)))))
+      (check (%expert-test-storage-refused (lambda () (expert-domain-save! "/tmp/g3-prevalidate-failure"))) #t))
+    (check writes '())
+    (check (directory? "/tmp/g3-prevalidate-failure") #f))
+  (expert-domain-install! (%expert-test-storage-stage "p(a,1)"))
+  (check (%expert-test-storage-refused (lambda () (expert-domain-save! "/etc/g3-readonly"))) #t)
+  (check (directory? "/etc/g3-readonly") #f)
+  (check (%expert-test-storage-refused (lambda () (expert-legacy-save-kb "/etc/g3-readonly.sexp"))) #t)
+  (check (file-exists? "/etc/g3-readonly.sexp") #f)
+  (check (expert-domain-save! "/home/g3-success") "/home/g3-success")
+  (check (expert-domain-save! "/tmp/g3-success") "/tmp/g3-success"))
+
+(define-test cleanup-does-not-discard-unowned-callback-effects
+  (expert-domain-install! (%expert-test-storage-stage "p(a,1)"))
+  (let ((real (%expert-domain-output)))
+    (parameterize ((%expert-domain-output
+                    (lambda (path text)
+                      (if (string-suffix? "facts.kb" path)
+                          (begin (call-with-output-file "/tmp/g3-unowned/foreign.txt"
+                                   (lambda (p) (display "external callback effect" p)))
+                                 (error "G3 callback effect then failure"))
+                          (real path text)))))
+      (check (%expert-test-storage-refused (lambda () (expert-domain-save! "/tmp/g3-unowned"))) #t)))
+  (check (file-exists? "/tmp/g3-unowned/schema.kb") #f)
+  (check (directory? "/tmp/g3-unowned") #t)
+  (check (expert-domain-read-file "/tmp/g3-unowned/foreign.txt") "external callback effect"))
+
+(define-test legacy-one-interval-and-unchanged-refusals
+  (expert-reset-kb)
+  (expert-reset-rules)
+  (expert-assert-temporal 'a 'p 'b 0 10 0.7)
+  (expert-assert-temporal 'a 'p 'b 20 30 0.7)
+  (expert-set-oav 'frame 'slot 'value)
+  (let ((first (expert-fact-interval 'a 'p 'b)) (intervals (hash-table-ref/default *expert-temporal-kb* '(a p b) '())))
+    (check (length intervals) 2)
+    ;; Owner Option2: version1 cannot silently discard an independent window.
+    (check (%expert-test-storage-refused (lambda () (expert-legacy-save-kb "/tmp/g3-legacy.sexp"))) #t)
+    (check (file-exists? "/tmp/g3-legacy.sexp") #f)
+    (let ((oldest (car (reverse intervals))))
+      (expert-retract-claim 'a 'p 'b (list 'interval (car oldest) (cdr oldest))
+        (hash-table-ref *expert-base-cf-kb* '(a p b))))
+    (check (expert-legacy-save-kb "/tmp/g3-legacy.sexp") "/tmp/g3-legacy.sexp")
+    (expert-legacy-load-kb "/tmp/g3-legacy.sexp")
+    (check (expert-fact-interval 'a 'p 'b) first)
+    (check (length (hash-table-ref/default *expert-temporal-kb* '(a p b) '())) 1)
+    (check *expert-oav-kb* '())
+    (check *expert-domain-document* #f)
+    (check *expert-domain-claims* '()))
+  (let ((facts *expert-spo-kb*) (rules *expert-rules*) (clock *expert-assertion-clock*)
+        (cf *expert-base-cf-kb*) (intervals *expert-temporal-kb*))
+    (for-each
+      (lambda (text)
+        (call-with-output-file "/tmp/g3-legacy-bad.sexp" (lambda (p) (display text p)))
+        (check (%expert-test-storage-refused (lambda () (expert-legacy-load-kb "/tmp/g3-legacy-bad.sexp"))) #t))
+      '("" "(cog-lisp-kb 2 (facts ()) (rules ()) (assertion-clock 0))"
+        "(cog-lisp-kb 1 (facts (((a p b) 2 #f 0))) (rules ()) (assertion-clock 0))"
+        "(cog-lisp-kb 1 (facts (((a p b) 1 (10 0) 0))) (rules ()) (assertion-clock 0))"
+        "(cog-lisp-kb 1 (facts (((a p b) 1 #f 1))) (rules ()) (assertion-clock 0))"
+        "(cog-lisp-kb 1 (facts ()) (rules ()) (assertion-clock 0)) (set! *expert-spo-kb* 99)"
+        "(set! *expert-spo-kb* 99)"))
+    (check (eq? facts *expert-spo-kb*) #t)
+    (check (eq? rules *expert-rules*) #t)
+    (check *expert-assertion-clock* clock)
+    (check (eq? cf *expert-base-cf-kb*) #t)
+    (check (eq? intervals *expert-temporal-kb*) #t)))
+
+(when (main-module?) (run-tests/report))

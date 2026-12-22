@@ -1,8 +1,20 @@
-# wdos-nlp: TTS
+# wdos-nlp
+
+## ELIZA
+
+Start with [the agent handoff](docs/eliza/HANDOFF.md), then the
+[documentation index](docs/eliza/README.md) and
+[roadmap issues](https://github.com/treytomes/wdos-nlp/issues/20).
+Runtime code is in `nlp/eliza`; tests are in `tests/eliza`. The handoff pins a
+compatible wdos runtime and records the latest full/isolated verification state.
+No roadmap draft grants permission to implement unselected behavior.
+
+## TTS
 
 Original offline rule-based English speech synthesis for
-[wdos](https://github.com/treytomes/wdos). This first publication contains only
-the TTS project, not personal configuration, saved sessions or unrelated NLP work.
+[wdos](https://github.com/treytomes/wdos). The original publication contained only
+TTS. The ELIZA snapshot adds reviewed support, not personal configuration or
+saved sessions.
 
 - [Usage and APIs](docs/tts/README.md)
 - [Implementation, evidence and limitations](docs/tts/STATUS.md)

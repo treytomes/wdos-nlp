@@ -1,0 +1,48 @@
+(PHASE THIRTEEN INDEPENDENT MECHANISM WITNESSES)
+
+(MEMORY MY
+    (0 YOUR 0 = MONE)
+    (0 YOUR 0 = MTWO)
+    (0 YOUR 0 = MTHREE)
+    (0 YOUR 0 = MFOUR))
+
+(NONE
+    ((0)
+        (FALLBACK)))
+
+(MY = YOUR
+    ((0 YOUR 0)
+        (NOTED)))
+
+(ANCHOR 20
+    ((0 ANCHOR TIGHT 0)
+        (HIGH)))
+
+(LOOSE 10
+    ((0 LOOSE 0)
+        (LOW)))
+
+(MODE 10
+    ((0 MODE VERY 0)
+        (SPECIFIC 4))
+    ((0 MODE 0)
+        (GENERAL 3)))
+
+(PIVOT 10
+    ((0 PIVOT 0)
+        (LEFT 1 WORD 2 RIGHT 3)))
+
+(SOURCE
+    (=TARGET))
+
+(TARGET
+    ((0)
+        (TARGET 1)
+        (NEXT 1)))
+
+(CYCLE
+    ((0)
+        (A)
+        (B)))
+
+()

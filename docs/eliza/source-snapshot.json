@@ -1,0 +1,2625 @@
+{
+  "format": 1,
+  "date": "2026-12-22",
+  "issue": "treytomes/wdos-nlp#31",
+  "localSourceBase": "2d7d23444178d5386b0650ccec1ba1dc05511a4e",
+  "note": "Selected source snapshot; no personal init/images/PDFs or dirty support edits. Hand-off tooling and this manifest are outside the copied-source inventory.",
+  "files": [
+    {
+      "path": "TODO-REGEX.md",
+      "bytes": 31383,
+      "sha256": "a8419f10319b11efbcda78ac48eace547ce7abcbb649c7af9bc31a87620ce470",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/eliza/.gitignore",
+      "bytes": 94,
+      "sha256": "c0d09297f7e743917464b4e42e44cb028991c42d2fbd79ac53a40fa0b0c5e85a",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/ACCEPTANCE.md",
+      "bytes": 11055,
+      "sha256": "159e5616724340c2ee073137ddf4a0142d99b2a42bf1e5963dfe64976417cee0",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/ARCHITECTURE.md",
+      "bytes": 4862,
+      "sha256": "06b87569a6842a75ec87e217b73d4938352e050866e3f6e195985da9ca899943",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/AUTHORING-BROWSER.md",
+      "bytes": 7291,
+      "sha256": "8bc01d52fd3848f32f5a30a34fd70feed991a2de3c1d350a703cd41f923efe5e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/AUTHORING.md",
+      "bytes": 16273,
+      "sha256": "98babf3fa1a1270a46f69885ab97f895f534973bc38c28248dc42d2828c63424",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/BASELINE-PROFILE.md",
+      "bytes": 9765,
+      "sha256": "7a310bc346115f6324dccd80901de93d6b7cebc4e0005672d94d9bb49988b45d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/BASELINE.md",
+      "bytes": 3487,
+      "sha256": "e798c9c0e5884554bec5147c8c4ea19f9405004e9bc815ffe394ec7e285cfcef",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/CHARACTER-COHERENCE.md",
+      "bytes": 17924,
+      "sha256": "34c421e16a862e020ad65e93abed3bc6b6ed41b22d4bb27cb88d9e85186ccc7b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/CHOICES.md",
+      "bytes": 8008,
+      "sha256": "e777109ce930e6804e3ae997c2c380103d56909382de938b62024519a60f63d9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/COMPARISON-REVIEW.md",
+      "bytes": 14655,
+      "sha256": "f1e5f651e3f150e05e33097d7a7393a53176ff7d1d278bf6ac14b852c2b38418",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/COMPARISON.md",
+      "bytes": 13129,
+      "sha256": "d9bb7dcc15b85707f603dea58d121690906edecb41cc9cf2190cc660ac070f19",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/CONTEXT.md",
+      "bytes": 11512,
+      "sha256": "5d51ca4be1228463bad6b02e438e38efa013101e839485f3e290fd1c47893cfe",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/DOCTOR.md",
+      "bytes": 7519,
+      "sha256": "64b39dc7099764b6ac498f7a5adc1cd7f60f50642e2e0edf2c5d75b705f53850",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/EMOTION.md",
+      "bytes": 6509,
+      "sha256": "f28cc98c163c334495f54112ff3e2dda0077175e7f6be6e296be4db3c4768271",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/EVALUATION.md",
+      "bytes": 3311,
+      "sha256": "4861e094fd8d1ef4acd7c633f5307dfdf6e902508a5652b05c8dccb1482a11da",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/EXPERT.md",
+      "bytes": 13015,
+      "sha256": "01daed922f54ac42934c051b422d52f747f68c7e20d685b729ba47d9b981d665",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/FAILURES.md",
+      "bytes": 9319,
+      "sha256": "2a76f10c0bd57af84572ed654a1c95bc1d90527cd5663e7af67d26c304140c82",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/GUIDE.md",
+      "bytes": 53183,
+      "sha256": "726f9879f399520c3e866b8ccccffade9b4ee73d3b48c15378891b7d37541b90",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/HAYWARD-1967.md",
+      "bytes": 3010,
+      "sha256": "fb72254d9ca4014f4e26e89ab70e2a59a93d9f2dddceec1bde9f4e134c76245a",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/HAYWARD-READING.md",
+      "bytes": 10611,
+      "sha256": "660f74db6d868a24112f682ebe3acca1583c24b4ffb996b8c2d721364d0fcf64",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/HISTORICAL-MEMORY.md",
+      "bytes": 19929,
+      "sha256": "5dff68025f4308ff7835da2c4d37772c12e5fed1cf3fdc24bfed3e1671d27014",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/HISTORY.md",
+      "bytes": 12830,
+      "sha256": "af10d0db8614918dfb145222ef4047cebbaa8b7ad5c4f13a328c599fa0ca7ee7",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/LESSONS.md",
+      "bytes": 13724,
+      "sha256": "1b2fac46b68b066b9596ab78aca4a1c0ab7c0c166f75f2beffede2d92245a4cb",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/MARKDOWN.md",
+      "bytes": 4702,
+      "sha256": "e7bfa19e6ad0711f01666a15db62c550a0df8b3533755a073b0e394ab92e159f",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PARRY.md",
+      "bytes": 4929,
+      "sha256": "751b33ce9f0d322d2d6a09c0819e071faba26bf8524a1741a2045c737f5d3ca5",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PERSONALITY-NEXT-ROUND.md",
+      "bytes": 8259,
+      "sha256": "c8a9883ee624e1121444d0809120424198cab87f6fbd2bfaba5ccce53b4bf0a4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PERSONALITY.md",
+      "bytes": 13561,
+      "sha256": "1e1d726d55e32da4a3e921af5ac32dfda62290a312e0ada71dcdf2d79ba9ea23",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PHASE25-BROWSER.md",
+      "bytes": 7049,
+      "sha256": "6ab4e18a074a89ae53b90afaec30a3145f2cd536ff8dba4f2f2c59d0927b6beb",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PHASE26-ACCEPTANCE.md",
+      "bytes": 4250,
+      "sha256": "079a52748352615a5a7c32a8aa61decdecfe4c8394b0aaaac54d513c77f9c045",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PHASE26-QUALIFICATION.md",
+      "bytes": 9458,
+      "sha256": "6c22c50a17d7fa0bdafee0fb1fca88550d782da9dd9a0bd583f80c051c7da0dc",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PHASE26.md",
+      "bytes": 27953,
+      "sha256": "fc18798ad49d1579e64f57c20f1444b0047dab0b21a0041ae534d109d34565e8",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PHASE31.md",
+      "bytes": 13711,
+      "sha256": "d2bb6f7d884bc4622cceec32e667c69ff0fada13c8de802b63e0e6c0dd1a137d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/POLICY.md",
+      "bytes": 8421,
+      "sha256": "78a0677d92a68a449138e19b28e674959ae70835e8d139da1e4f5609e57a44ec",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/PROFILE-CATEGORIES.md",
+      "bytes": 6228,
+      "sha256": "9e18480491cfdc55d4eb8b8e4d6dc89db2a4a822c9ebd458fe161ade2a6fa13b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/README.md",
+      "bytes": 1256,
+      "sha256": "13b70d595d4e56d39f14ce7f1c1cb9a58e41731a69d6b7a1f01e367f0fc82d33",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/REFERENCE.md",
+      "bytes": 41928,
+      "sha256": "ea8c2696d3769c30471ec391ce647349528a4269faddcd54a38f5fcf32ad79ec",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/REGEX-CATEGORIES.md",
+      "bytes": 9112,
+      "sha256": "af0c17292ba2a11852667354fe4d02bbc184893440f56d1325876353dbc65c23",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/REGROUP-19-20-29.md",
+      "bytes": 4520,
+      "sha256": "54e1772bbffaebff2a2360efc93ef667cd9239ac0c193fd5b800e83c477cfc82",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/RESPONSE-POLICY.md",
+      "bytes": 14167,
+      "sha256": "b61efeff2ad44a575cd796ba3c1b041ca045ad38239e84b6e392920d5400101f",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/ROADMAP-SOURCES.md",
+      "bytes": 7451,
+      "sha256": "da66d3743e6d23d1fab9c4e3126ff823446d9384bbb2f8f000abdc7d86aa32a3",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/STATUS.md",
+      "bytes": 74454,
+      "sha256": "98456c6d1cdbce9669f6e47f810e6a4812c8b87333389d206fe9c9a9b6345f6d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/TEACHER-ACTIVITIES.md",
+      "bytes": 9577,
+      "sha256": "f2d1b0b36322829c0efb296cdf67512e50219114a5fae7263732b409aa9da99f",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/TOPICS.md",
+      "bytes": 14200,
+      "sha256": "b261812a2e7f29206f14ef4b4e6301ac6aa84ab476fa0cdecca4629d54100074",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/TRACE-ACCEPTANCE.md",
+      "bytes": 3216,
+      "sha256": "f5c8cd4b47a96b8908c86d5b39252ac0d551c680838099f26ebd0603fd29642b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/TRADITION-FEATURES.md",
+      "bytes": 9692,
+      "sha256": "454e10b08dd1be9885159c8dfd90e75f98db8d17a557261de254058eb8ea9cd0",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/TRADITIONS.md",
+      "bytes": 16121,
+      "sha256": "21f905a15980648205bb091e2c74f37716463c7edb58b6db672a2727fba1234d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/VADER-ANALYSIS.md",
+      "bytes": 11612,
+      "sha256": "ac369273c993bd2d3e5e78b2db02e91d8343f73d66f755ce7fcebd99c38d8d99",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/eliza/WDOS-LISP.md",
+      "bytes": 10114,
+      "sha256": "31e75c05aed3bbd2913e2d8909519420e0fc28905a08613ac81cb567b73e2ca1",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "docs/expert/01-getting-started.md",
+      "bytes": 3122,
+      "sha256": "b7fd80375a901f6e780cd9b952bb0dec0464ea8cf2cb5482a14e33657fc6bf01",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/02-facts-rules-questions.md",
+      "bytes": 3681,
+      "sha256": "da9419fd5677fa7b1a4887814caa0ab344daadfc4777188f6377c57c080ecebe",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/03-domains.md",
+      "bytes": 4005,
+      "sha256": "f74cc5910eef2e2582e07f6f9c7d2c9132dfdd45b9241f9b620125c1d5c57c30",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/04-inference.md",
+      "bytes": 3693,
+      "sha256": "f54c599daeba6eba581f8cfcbc30b1bcab9f2f1b0b46065fd77beb28cfc489b4",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/05-evidence.md",
+      "bytes": 4319,
+      "sha256": "6ca60743645f6ee7e814d4aa8d02a04b451d52c6b781298db68ca51985aabaeb",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/06-sessions.md",
+      "bytes": 4752,
+      "sha256": "c75f47732f4036483cdf9410f7bd116bb24272154139ad6c80d32ad0e85d8196",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/07-notebooks.md",
+      "bytes": 4384,
+      "sha256": "41dfd2f2926884a4d98ce45ed5bd3ecd8a9549a714d8e6b1e33c912c4ea3a079",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/08-vscode.md",
+      "bytes": 4204,
+      "sha256": "df56e30e72204376ceab7e006d88f51941b1115fa5c5a5bbbedc4156c6c558e5",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/09-services.md",
+      "bytes": 6851,
+      "sha256": "f5424ab1c0925363e8f0bca370c2d7286675f64bb92e64e347997a9db354bd7e",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/10-lisp-api.md",
+      "bytes": 5801,
+      "sha256": "debfab85c7da00b3c377a8d395b7393f8fc997beaa7574bb5f1f2262b0eed66a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/11-troubleshooting.md",
+      "bytes": 4610,
+      "sha256": "9e6c020fe13d32bd3ebccc313144261f52b5c370f742b29db62b281c366384d9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/12-scope.md",
+      "bytes": 3704,
+      "sha256": "cb05ba9ea21ecf924e014759fac088e2362c6dfe64d8b334cc2c64c6b2682c41",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/README.md",
+      "bytes": 2331,
+      "sha256": "e30dc2b279496d0185fc9fcc46dfee8b78784d3733ee4428860481d087e67ad6",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "docs/expert/examples/core-and-contexts.lisp",
+      "bytes": 2338,
+      "sha256": "1e7c9d87ceaed71965055bdcd247065580dc7a365dd4797d433c563b710f84bd",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/delivery/manifest.lisp",
+      "bytes": 10629,
+      "sha256": "0d0b89e8794025759cdb1c416cd6ded2eed3162e17ff11de6be6107f75f0cf8b",
+      "origin": "committed literal-import support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/delivery/sha256.lisp",
+      "bytes": 10415,
+      "sha256": "993d3f6417590e39e861911e36f6c9342bb0d1cd24efe2e1f5505cb7966bd668",
+      "origin": "committed literal-import support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/delivery/store.lisp",
+      "bytes": 4299,
+      "sha256": "5469b6f54836cea463695ceaa62ee80843ddf6b8e3ed3a2f40471458b8169434",
+      "origin": "committed literal-import support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/eliza/README.md",
+      "bytes": 15514,
+      "sha256": "536fabfb09f882b663508db61900dca78cff02e1b2088a5988d5c0863cbbf839",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/TODO.md",
+      "bytes": 2740,
+      "sha256": "dfba3f8fc9fbf12c14b84c02abc614cc6c807400cbfd4473870affe8b3c146c2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/author.lisp",
+      "bytes": 16161,
+      "sha256": "75888ca4671c6fac4f1505a2be895d3f3dbe6282a163841c62f5c297f04de8a2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/chat-actions.lisp",
+      "bytes": 13394,
+      "sha256": "5ad70bab177fbdc6d7b63ceefa890d31ce7bd92f6163ad5800c757d931726c38",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/chat-model.lisp",
+      "bytes": 605,
+      "sha256": "c03f148731d1c72a95f69c69886f0b1d99488dcbce4684b4d67ae1e069589309",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/chat-state.lisp",
+      "bytes": 26781,
+      "sha256": "186f7545772b0701d224333ad7df81aff664a0a1fb61ff4a9ed8dc42b123b780",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/chat.lisp",
+      "bytes": 26366,
+      "sha256": "a1621a7e500f53098c829aa04473b6b0dfc1f2717342e09187861f20680b3c56",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/choice-legacy.lisp",
+      "bytes": 8229,
+      "sha256": "eed9cc90ffbf9e70ec5b00af8b9bc9cdaaf08f2a5560db2eed8b520fcd7c24de",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/choice-view.lisp",
+      "bytes": 7995,
+      "sha256": "cf04f64dbedd31cb1b32a0dca04c93d893ea993bc14677b540979921f191a3f3",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/chrome.lisp",
+      "bytes": 9633,
+      "sha256": "8698f6e3cdb432d71a88d4080240883a65772b7468494292a931613ec1aa026d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/evaluate.lisp",
+      "bytes": 4817,
+      "sha256": "cf4ba4f65a2e5b4fb93073fb1241dc22dad412294b2dfa61c972f8b1ce5f2d48",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/loading.lisp",
+      "bytes": 4233,
+      "sha256": "8034b8f80d9781c21a22f07aa35c657a7be832587e53b8827a59042bdc1932a9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/markdown.lisp",
+      "bytes": 573,
+      "sha256": "abb20413bcf72c04d085aab8e2ecdcedac0217f2f335bb51cb545565f43fc153",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/panel.lisp",
+      "bytes": 10161,
+      "sha256": "a4ad82270b41889e5d292ff7340fd3cde5f0c7a09187e5cd9e8d640e3a058be2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/stream.lisp",
+      "bytes": 3880,
+      "sha256": "60c53b26a6e922519baaa8db9a6140ca0a9d1a3476b545d3873496566a428e90",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/teacher.lisp",
+      "bytes": 1432,
+      "sha256": "1226c2c00e69cc303df0433ea45bcdc29044bc89ad144f931d4d89a2364bd9a2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/app/workbench.lisp",
+      "bytes": 8149,
+      "sha256": "899ce717c36382c8f4d74e1763cf25fde44e28f1babfcfcc42adbc4e631ed322",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/categories.lisp",
+      "bytes": 813,
+      "sha256": "2449d02b83a42afc5b1cbf7846683b84d5a28e5f91870a8f7f578af88856f505",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/data.lisp",
+      "bytes": 6109,
+      "sha256": "6c64b7b7d3f9b009e9cc2463eb49e909ab09540d1096eca21bfecdfffaed77de",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/init.lisp",
+      "bytes": 298,
+      "sha256": "a718b65e58b312b7157ad57de92457d24ffaa20e21cb006dd30d67d3eb28e712",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/model.lisp",
+      "bytes": 9077,
+      "sha256": "79cbb55e2d8d99407310b077f350ba0d0000cb3dd337f312d98bf0815c5bdf0d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/profile-categories.lisp",
+      "bytes": 2240,
+      "sha256": "e8f787f6fee8598e7d7bac6ba1c9fd17a2ef99f7bf01e805b314825a44e3c502",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/regex-preflight.lisp",
+      "bytes": 7393,
+      "sha256": "527c114f63d1991595e3e56334c9e419ba5018ccaecb03fb9a80519702f9749e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/authoring/regex.lisp",
+      "bytes": 6500,
+      "sha256": "8a57fecb7aeb2d6309b980bf87bd01cff2c0456aafa808ffe65f342145338798",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/categories.lisp",
+      "bytes": 11642,
+      "sha256": "f7fae10614fa2ba1cb46faa66ab855f4671fec851fcf7fa620dea764031d7506",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/choice.lisp",
+      "bytes": 1283,
+      "sha256": "ad211135df405b90c4df9c45bfb87393f19a93a55f8da157a12f89db4f54ca37",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/data.lisp",
+      "bytes": 3344,
+      "sha256": "10b1d8e9c2055a140105974a2e227521054cd076ea5b0f48315afb691b3cc1b4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/eliza.lisp",
+      "bytes": 31023,
+      "sha256": "2a085116d60e73030984227ff3555926563ff0f5c5433ba344f0abe092806e5b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/matcher.lisp",
+      "bytes": 9831,
+      "sha256": "4bce284693741020b76490b8df6336dc74dac58555f30e737ef469ab54aa12e5",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/profile.lisp",
+      "bytes": 11891,
+      "sha256": "255afeb8c72b7c4e1171996f9f284e1dd8a140e2e1b066bf38848b3777db216c",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/rules.lisp",
+      "bytes": 333,
+      "sha256": "f9d929c7d8931e5a5b1889b87241b6b99bf61db834614289cafba37f1c186f07",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/core/validation.lisp",
+      "bytes": 18690,
+      "sha256": "3e907d1adbe8f0339920c55c36cbfc3902e831b985d0764bc96e6e53487df3d3",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/diagnostics/syntax.lisp",
+      "bytes": 261,
+      "sha256": "065c1d881ffdc7107bd9e704e2ce05a3b523a04b65c33e3493d6c3d588c1f3ba",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/diagnostics/trace.lisp",
+      "bytes": 28133,
+      "sha256": "7a5feef6b3ca77dc798d4a620335486124aaffb101fbf388d57bf6da6b74977d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/domains/recall/facts.kb",
+      "bytes": 69,
+      "sha256": "389a9064e5887084bddba7973817bf4210410f6ec37d5ce8bf98ea18a74bccc3",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/domains/recall/rules.kb",
+      "bytes": 416,
+      "sha256": "efde7d2902003651f0e250148a41300739377e6f341bc4f3ddcf17c581cbfa4e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/domains/recall/schema.kb",
+      "bytes": 683,
+      "sha256": "d6f67626e87867c509189989a93508e2dd6374bc3d35470c5dc48f0d8405a717",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/domains/topics/facts.kb",
+      "bytes": 68,
+      "sha256": "b32218711ff88d289da59ebf0d2f4bb919713347e70bbb552ef981942a124e10",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/domains/topics/rules.kb",
+      "bytes": 411,
+      "sha256": "a0728be4a9b45512e568fcc25e159651da3b705901a3c431389fbaa72f5a2c70",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/domains/topics/schema.kb",
+      "bytes": 353,
+      "sha256": "fc53c4499f24d3871c079a22b4ab692ab93be3bdd409a431aad1bab47f91c345",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/example.lisp",
+      "bytes": 2272,
+      "sha256": "93cb2fd4f4beb29075c1cf9c4d663b80fd1712d929b0db332c4bf222d7ac0151",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/author.lisp",
+      "bytes": 977,
+      "sha256": "bf10c1cfc24dbe23ffc8395f403b46475ed77076f7bbf2b8cbadffdce6ae4013",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/categories.lisp",
+      "bytes": 1586,
+      "sha256": "1ef762c17c692d424f50c08d8f137d858c531336bd469178025731d4af771fc4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/chat.lisp",
+      "bytes": 794,
+      "sha256": "1b42b5e5776b4f0e6deaa22ff83b8e444ef5223d2bdde44ae8ec6adccc8d5feb",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/context.lisp",
+      "bytes": 1155,
+      "sha256": "0052852f5325e323b1f16669ce3d979a6dd7247723880a2e89ef247f5a5f518d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/conversation.lisp",
+      "bytes": 922,
+      "sha256": "1f6dd7f4f414f8da2075d12835f0199f5246b1aa827a820018423044050829a9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/expert.lisp",
+      "bytes": 1238,
+      "sha256": "338a77886e5dcbce0faee2b5e28cfb40412dfeab80f6dcd60a1ad3df42d37864",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/failures.lisp",
+      "bytes": 623,
+      "sha256": "2ee6c00c9b0dfb48e631e72761f815203ff2e05a58478017eed6fdf3049b55e9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/historical-memory.lisp",
+      "bytes": 1566,
+      "sha256": "5c6e60659dfb2ec630204461401da0e71d47130f666485189f3c5b2a08eba95b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/learning.lisp",
+      "bytes": 1347,
+      "sha256": "ba69cac7ffbe8bf9dd69c1074a285e37592d276be721f4fb898d344b7b9b81e9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/panel.lisp",
+      "bytes": 1114,
+      "sha256": "507fbef29ec63fd92cdd1fbc8723f214cc083bfe7e1ba7ba62dc7a31bda9800e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/pattern-regex.lisp",
+      "bytes": 1443,
+      "sha256": "e1b45263a73b85f01b247fdf6e339f9b9c73208af34f01cbc1707159f3a9b9dd",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/personality-chat.lisp",
+      "bytes": 231,
+      "sha256": "dd94eb920f2274b6f4e029fa2c78fde7153a6ccf4553760b3eae5151e5b60860",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/personality-studies.lisp",
+      "bytes": 1388,
+      "sha256": "78f5ef1b9ea2f4d7536c08087a3d15da865e168e8bf9d2663777e7adc4ef9f22",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/personality.lisp",
+      "bytes": 559,
+      "sha256": "39e8c4c2fb385f57fcd309ba92e228fe33b8313701f7bbc8e253124a0ef7ca81",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/policies.lisp",
+      "bytes": 706,
+      "sha256": "734e93fba00d3294c71bb1cc2765595885dee83dd5a05da4b381f4cb93382c6e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/regex-categories.lisp",
+      "bytes": 1291,
+      "sha256": "93503b4a3baf386bf8c7f03f3f67f757b6ec6b5cc7095900df8a1b4d0ab06476",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/response-policy.lisp",
+      "bytes": 944,
+      "sha256": "80dd137a2949f95a0155da0f0772c8da4a6103ae374851826c757d6570f46c89",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/sentiment.lisp",
+      "bytes": 726,
+      "sha256": "971e0a212896ac4f2c4b899c0a045eb320024e72794e6112e2248f8b3c9d08ad",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/teacher.lisp",
+      "bytes": 601,
+      "sha256": "b4301b51e0e7af0370ee286005d89b21b6f721c3a52006968383957be6fbc4ca",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/topics-chat.lisp",
+      "bytes": 652,
+      "sha256": "994776ae6dc102027f1f72715d092022693599b8623f46384a4d2ba7f44f9a0f",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/topics.lisp",
+      "bytes": 793,
+      "sha256": "1e03c5d1eb27b5a58fde7d65d5103c7d0fd24a2438a8d47972e5d035480b1153",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/trace.lisp",
+      "bytes": 776,
+      "sha256": "a6b3edd34701d480c0bcea1f9d675991f0827d478a5cafa6ac5d08bdffe47272",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/traditions.lisp",
+      "bytes": 647,
+      "sha256": "14ee42187eca460b95ea2b3015b09c82ca003b48ccf7a43abc6ce013428ab799",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/examples/vader.lisp",
+      "bytes": 629,
+      "sha256": "b3887966ac7d63ef9ca439e81d9602cc0ae570b9886310a45c045b1769d9dcdf",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/experiments/failures.lisp",
+      "bytes": 15203,
+      "sha256": "1caa22ae2d5c000ca246e48f014140a7d0d6d7ad75275f64a6881b5e9b245ca1",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/experiments/memory-study.lisp",
+      "bytes": 19420,
+      "sha256": "de716bfb00cee85d8a4c1ff5c9d427a3091b9f741df5a540d300abbdecdd86db",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/experiments/personality-study.lisp",
+      "bytes": 3353,
+      "sha256": "919b213a94e9286ef6777b959a238f039302d399868678391db809b563657ec3",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/experiments/slip-hash.lisp",
+      "bytes": 4287,
+      "sha256": "c4eb5bb80ad8ee6a2e300f0fd2d38d2f520ceac026fe4a2030272ac2f8c86c82",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/experiments/traditions.lisp",
+      "bytes": 7932,
+      "sha256": "3ff5751c4aaffd04e7e9d70830f50122ba0257aa3960d87be3c96b3a05589699",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/init.lisp",
+      "bytes": 9428,
+      "sha256": "b2400a9b0c188afe8fca84f252c0002595da5a03725a6feac34e4a0e1abfd348",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/baseline-controls.lisp",
+      "bytes": 3469,
+      "sha256": "da8b870fc347ac31279b8c04698840505436f44bbba4ac718fb0ec257e023e3a",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/baseline-conversation.lisp",
+      "bytes": 5539,
+      "sha256": "6084b8accd64a58421e38675f6cf6cd9e37e06dd2871d9636038223fd71bd81c",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/baseline-personality.lisp",
+      "bytes": 12983,
+      "sha256": "ffce7cc4f9db833714f1a63ee1b0b19f1f35e60aa5edc3426ee275251557e1a5",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/context-chat.lisp",
+      "bytes": 8743,
+      "sha256": "18a72eda96100e03934857935304f9c0a31a9129c08127a65a99d7a20439893e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/context.lisp",
+      "bytes": 11939,
+      "sha256": "d9052e1468be68323a110e909e54edcc0d0c4b73fdcb9a9d89fa8ed48a813c40",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/dialogue.lisp",
+      "bytes": 14745,
+      "sha256": "3b10efe304ee69b028b58f2887e873bb7a95510b91ab0dd71e6c9e193c940641",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/emotion.lisp",
+      "bytes": 15945,
+      "sha256": "67ed113dbf001f59759fb1d8ca92faf56a1fdadc2954bfca947b85e453ee3c2e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/expert.lisp",
+      "bytes": 5406,
+      "sha256": "2c186f1631fb976646fab57f05fe26296b9638f3c2d1f19a4b9c57cb1a03d339",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/memory-study-sentiment.lisp",
+      "bytes": 729,
+      "sha256": "2b9a92407c300135a5477f7127f8ed608dd8306165c22e47f4423ae630a8ad21",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/parry.lisp",
+      "bytes": 5336,
+      "sha256": "69c867009ef15290ef779cf1434ccd893eb039057dd426ea05a0b6ad81d05e01",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/personality-chat.lisp",
+      "bytes": 1623,
+      "sha256": "217c096fd68e6de4353c192baf8b502688f5315d834007f8ea96d0e6a17f2ea5",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/personality-controls.lisp",
+      "bytes": 6007,
+      "sha256": "807f0c5e109401d18aa9a0760cd00a56e1a8688029927c0945214bc865893746",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/personality.lisp",
+      "bytes": 16835,
+      "sha256": "b81f2cff30af87a02df5378e7481d860663e95886542e4a2c8d998ab75103d0c",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/regex.lisp",
+      "bytes": 15767,
+      "sha256": "f937a9efd315185eaf0a8c58eb7f3a46cc60dda625b337167a6297eb1d5d5c40",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/response-chat.lisp",
+      "bytes": 8879,
+      "sha256": "d3ac65184b9a8c428773b64b6a4ed7782512eb6de40702c926695f6f54dbcbe7",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/response-policy.lisp",
+      "bytes": 19258,
+      "sha256": "d9662e45e2569533b48ff2e50a174c3750aae4173efe8175418613aff91176d1",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/sentiment.lisp",
+      "bytes": 5333,
+      "sha256": "283fe6d764728a9d1a800b90c29c166170acc8e559829c9b8e06b211327d4146",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/topics-chat.lisp",
+      "bytes": 13040,
+      "sha256": "7cccf29cda9626cc39f4c4f9c1523d3cc4e41cfb15477faae383ce3e72557aa8",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/integrations/topics.lisp",
+      "bytes": 38159,
+      "sha256": "585363f6c69582efb18a46f8d8b4c7cf087d4113e6f37145f8b127584fd3d9e4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/README.md",
+      "bytes": 11408,
+      "sha256": "9e2e165a4a41118309624046d611a207f6e30702395410eeea24de5e0cb3c075",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/baseline.lisp",
+      "bytes": 20614,
+      "sha256": "f2bdb8c61e4ba25b319b303a4bb3f4cb8b3764517be9ee3509405e4b93d300d0",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/doctor-memory.lisp",
+      "bytes": 1765,
+      "sha256": "ecc67569a60671c2f466f19ae63020f26d930b5ba6108c0c3055341e9f4a9f51",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/doctor.lisp",
+      "bytes": 9524,
+      "sha256": "dcb87268049d548603d51731eef79f298b473800cdf195ae5c7ef7504fc47f69",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/original-responses.lisp",
+      "bytes": 3548,
+      "sha256": "cc6005b50cb11b5ddd1081aee716e97eec4a4f918aad8960f9a277fcaaf07a31",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/original.lisp",
+      "bytes": 8360,
+      "sha256": "35d5ba0c243eae76ebbc02a69d4d5630fe45101bbe5ee626cfdcd885ee338a2e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/parry.lisp",
+      "bytes": 4468,
+      "sha256": "bd07b9cf49a19c05da56c762c570f986403946f311d273f2d9ce1b2f689313d4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/patterns.lisp",
+      "bytes": 12085,
+      "sha256": "218034277b30c236ed282ef9addc47e939d60042bab478c3cf4508d7fdacd4e6",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/strategy.lisp",
+      "bytes": 972,
+      "sha256": "0dee12a6f1a4e28f788adc93b548ec9d696300ce76b4f686cba104dc4c5088d0",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/wdos-lisp.lisp",
+      "bytes": 20365,
+      "sha256": "f649b151f6c520713d63c56c640a61f03f4b63a64f5b9864daecd2b405e244f2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/profiles/workshop.lisp",
+      "bytes": 3600,
+      "sha256": "785561d1b302b8a6b4d5a86ffc7c164803e99bb8d4231ff6919e65f034a00e1c",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/eliza/stream.lisp",
+      "bytes": 221,
+      "sha256": "ef5c640b331599bcb6c02101e019b6067f9c409fc96df12e2fe4d08f391d53b1",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "nlp/expert/README.md",
+      "bytes": 3791,
+      "sha256": "074657841d38a0fcbaf60bf3101814b329fcad251fa6c336dc3e2754bffc05f8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/TODO.md",
+      "bytes": 1622,
+      "sha256": "53517a3b3b3d12719aa5196e9152150994b5ec27796480fa19ecfe9c6d6a43e6",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/app/console.lisp",
+      "bytes": 1291,
+      "sha256": "a5b5cb7236e5c32393a5f2402fcfa6f30fc9508436cec72252ca0404a28094a2",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/app/init.lisp",
+      "bytes": 7792,
+      "sha256": "8319014528b04c729363dc276ff2c37bc050e307e91d9f85ca5606cf8eb1307c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/app/input.lisp",
+      "bytes": 1783,
+      "sha256": "93e3ad8a23ce12f23e421abeb045ea1b6c8b19410c099e5ac0575ec6fdf698cf",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/app/reports.lisp",
+      "bytes": 4028,
+      "sha256": "a16dbf2d905a4cba1c968799cde9f680f9b06173f282793cf232b7918a9d5972",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/backward-chaining.lisp",
+      "bytes": 56221,
+      "sha256": "b46f9d8dac0baebeee836148d2f39eae4385790378164150892e52d4362f3508",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/claim-projection.lisp",
+      "bytes": 2197,
+      "sha256": "8f823c7ccc52963af97746106400e4485c65cce7b55f16ccf13f033c3c394092",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/claim-time.lisp",
+      "bytes": 5462,
+      "sha256": "0df69096c2f1d1aa9be3a3208c14f7954fb59f38d8a93b0c1787afce1f88ab37",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/context-state.lisp",
+      "bytes": 7452,
+      "sha256": "32ecb007dec7a3d93b249ba5e3d7c2c267fd6383e043f3cd8fd2bb7e78476d07",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/core-claims.lisp",
+      "bytes": 32063,
+      "sha256": "db72136abc385daa8a7aa97fa00c150f728fdcf0972eed62992baefa00652ee3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/data.lisp",
+      "bytes": 3809,
+      "sha256": "c11b682e2ef5a253e35990dcc1725b5b7a560425339f036a97b3ff089a86b8fe",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/docs/README.md",
+      "bytes": 689,
+      "sha256": "8a7a9dd031166ddcc7e6a7de4c6e642f3ee50056501d9d9bb33328ca96e50f82",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/docs/known-gaps.md",
+      "bytes": 16230,
+      "sha256": "6514e7d22fe4c85b071f4ad5ba29ce87cf636a431c45a073dc756b7eacacda6a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/docs/physical-editor-acceptance.md",
+      "bytes": 12315,
+      "sha256": "cc21c5d8c3e7804ce3184202905d03f3f69e8f4e49fcd0cc1851ecec08ce1558",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/docs/remaining-work.md",
+      "bytes": 3781,
+      "sha256": "d2e490237850bb3e56517a0b0c014c9f0ffcc90a06155a6a5ab28febdb694680",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/annotations.lisp",
+      "bytes": 7434,
+      "sha256": "76b9009345c46bdaa6cfcfbacba37cfae53f92d7586d8d0d115081a9c9be6aac",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/consistency.lisp",
+      "bytes": 5021,
+      "sha256": "8e41b3cc68426482d95517aa9cc22a5a1ac018801cc446fc05c48c3ab47044eb",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/context.lisp",
+      "bytes": 19323,
+      "sha256": "e6f46eee6b00caa9fb9d396ac3ed80e431e70a8ff12687db9b900b045cbe7864",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/explanation.lisp",
+      "bytes": 2792,
+      "sha256": "4308f6342e28858d2ae962a2ab650b2fa56f478a6def8b76b9ae089d77e15350",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/forward.lisp",
+      "bytes": 1855,
+      "sha256": "9f2fcbe3ccea8340c61757f0f9428d68cc1b604eb4f074785ca01c0959aa2bce",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/goals.lisp",
+      "bytes": 14870,
+      "sha256": "27fff15f00790e5882190a663aadf7b53f154ca93cfd7c5c940c930ecc1b7d3d",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/init.lisp",
+      "bytes": 13181,
+      "sha256": "2645d6a8b97a00e225ae359778d3b39135d5536952038eece13ef0b120a98eca",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/reader.lisp",
+      "bytes": 14175,
+      "sha256": "74e8984d4483f048aac5da558d555785908df0bc28e4e20d88bff1bae6770b65",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/schema.lisp",
+      "bytes": 7175,
+      "sha256": "9f3fc4982b906f74114df9dc2d72688c73822c909f914fc76cc025fe48c481b3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/temporal.lisp",
+      "bytes": 5967,
+      "sha256": "f66f5a346b384b0ecd9399411467e5cdd929839a18d0e78ee0c1063958fa4900",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domain/writer.lisp",
+      "bytes": 13083,
+      "sha256": "f0a59dec02f76a51c2ea77b5ca5ab3b2c36914405768181b3ce96e38c35e50e9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domains/family/facts.kb",
+      "bytes": 2221,
+      "sha256": "f7a70e9d51b00694affec69d898bb3edef313f9c4cdc8817355ae46c9bdda4c8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domains/family/provenance.json",
+      "bytes": 569,
+      "sha256": "cab148990107fba7a66cb5d360ee47eb63aead81555e8bbbb7f30fa6b48cb463",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domains/family/rules.kb",
+      "bytes": 5781,
+      "sha256": "f309beb96c7f2249c9e98355d86bb255353f08e0878718d31e167e54171a6f40",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/domains/family/schema.kb",
+      "bytes": 5651,
+      "sha256": "91f712e95d514329ef0f7fdb4e493b32ed487f2868400e8d06566112cf9a6f85",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/explanation.lisp",
+      "bytes": 42154,
+      "sha256": "415bb34eb41d40019bec7cb3b5028f72a2d00b187c9d0de25f8144dbba56c2e8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/forward-chaining.lisp",
+      "bytes": 57963,
+      "sha256": "a094da24c3e65326360d0e7ac31cd82de3168472b9d561c129833950500f74be",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/inference-core.lisp",
+      "bytes": 26480,
+      "sha256": "4e49081d14ba37a05347ae95dbaa15d3af1de6eb166ffb9d590f247659a0b2c3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/init.lisp",
+      "bytes": 363,
+      "sha256": "c8a344ff11b7643d698f11c27f1d036a2091751509a402e96cbc8346210ed17d",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/knowledge-base.lisp",
+      "bytes": 27915,
+      "sha256": "604eedff22a39b11e84c5691894c46003159224dbfe46d1ccfa2b07ec67162e9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/names.lisp",
+      "bytes": 890,
+      "sha256": "6d72896c09b44d0d420cdb16e86f418ebb28e7155184ce13787a2dc2987f522e",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/cli.mjs",
+      "bytes": 1943,
+      "sha256": "b1161102f91767ba278544d444146cf44fe96bcb87c3f92a4938ee021c51927a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/controller.mjs",
+      "bytes": 5921,
+      "sha256": "cd5e776f906ec8413e8bd7f3c7a9a3898ae2daf9e9cf6f0aa37756c6ea10c5bd",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/file.mjs",
+      "bytes": 1917,
+      "sha256": "40c19024093a554a07b56ab73a21fb56aaae3ba40a3e7d588859b20507d6f134",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/host.mjs",
+      "bytes": 5002,
+      "sha256": "1c42c39998aced29b32bd306f51bcc8046d89e6d37436c7930d01513400ccf6a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/native-host.mjs",
+      "bytes": 11312,
+      "sha256": "94845751aed032916468be989e7b645563d276096dc53d0f1106b6d66261d882",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/native.lisp",
+      "bytes": 4971,
+      "sha256": "9f3926d711f672f4aff9b2c7d4e93cf33760f3172a3828723efae2000450a53b",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/notebook/protocol.lisp",
+      "bytes": 10505,
+      "sha256": "f890de5de9b3a890203d209ac6c1cd19845754917c22f1d45f571513026fc4aa",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/persistence.lisp",
+      "bytes": 12476,
+      "sha256": "90eb34f5ac0c78e9ba895767f72d00c4a5cb7e937842f8fa9fe4f7d5fabbc236",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/LICENSE",
+      "bytes": 1067,
+      "sha256": "4cd7487405352968a68f29a9bb6570dfe598570b4c7d1c56d67e1296ed263259",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/admission.lisp",
+      "bytes": 1967,
+      "sha256": "340c0529a58c40eaf53947f1a3851b4056d686e9b6649e16c2a38d01ed7c485b",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/cli.lisp",
+      "bytes": 4141,
+      "sha256": "68287116371cfd2ff87bacf7006cea9a21ed4c37b3e6e1dab6bce8c18b53535b",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/credentials.lisp",
+      "bytes": 1830,
+      "sha256": "bb1f6dcbbbe967d26b7f9478e1c0f2df608edc128a8289a85e8e46e4aea8dbb2",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/data.lisp",
+      "bytes": 6187,
+      "sha256": "2fe53e36d2cfa04fc689570469e430c8ef020dca466ceb41f73145f529086c38",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/document.lisp",
+      "bytes": 11785,
+      "sha256": "c73b96e45cae2c6218d2d852568810bcbe9389ea0bd376752b27e8c66d4afc8f",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/grfon.lisp",
+      "bytes": 7130,
+      "sha256": "77e2a42eb18715b287a2825dbe8674231d8d94b6820cb05443c4ad0fa7bebdb3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/init.lisp",
+      "bytes": 108,
+      "sha256": "b58016202b5239643786fb86e98d2873a3162ded1363c242a4671b73b24f6489",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/net-transport.lisp",
+      "bytes": 7857,
+      "sha256": "3f30d653a644667abaaf9f130173e706c3a0bcd9eb886b895d00c5428e122ca5",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/online.lisp",
+      "bytes": 10436,
+      "sha256": "ee62a283c930173184a16c1c7d58cca06c4294d7f645bbb60e62afb225fe58bb",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/providers.lisp",
+      "bytes": 19040,
+      "sha256": "c6b2ad96ca80a98ac97d258752481e20aa730fc3805edd44ccf3f99c6897e848",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/reply.lisp",
+      "bytes": 19803,
+      "sha256": "0df8df32e2bdcbb9402c39370d132a54f92a4c892ef47fe5a80d1ac0364281e3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/request.lisp",
+      "bytes": 8225,
+      "sha256": "4660013761f223312699c93ebb5ade12fe4f326dd5e8cee95db3febe55d43bd9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/schema.lisp",
+      "bytes": 3632,
+      "sha256": "0d033d6e0e5814ea5d512271f81f48b4e9002c2f067f3dade56777d5784e07af",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/services/uid.lisp",
+      "bytes": 6230,
+      "sha256": "370ed2c047955c521c1516a2c638c3a86c35373baec747ea6712b7a755ef27fa",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/asking.lisp",
+      "bytes": 6257,
+      "sha256": "586f7fbe595b6977a7d6e5cd33480971a8fc7efded589224390b64c03d3012a6",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/claims.lisp",
+      "bytes": 22064,
+      "sha256": "b922e78d71f3e62127494b236e71f98a890d04410284badc9c3ca242bd57d638",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/cli.lisp",
+      "bytes": 5584,
+      "sha256": "047b5637da1375d054646fda65511f08268801ce8da78f84fe628225d4a6715c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/diagnostics.lisp",
+      "bytes": 18128,
+      "sha256": "a3dbf4bd4b2c1667a5ef933042568f95919462052a7b57978b9afacf1ed0151c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/diagram.lisp",
+      "bytes": 19115,
+      "sha256": "0f98723d0e4a791122ac103809db82c480d94aa4a6819895902ee53096e79084",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/init.lisp",
+      "bytes": 10394,
+      "sha256": "2efb116a0e799944d57eabf48c68d214661bfc1dcb381f503192415c32016688",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/network.lisp",
+      "bytes": 11855,
+      "sha256": "a56323756a2d16f1040b25d7d19335dc2daf2cd3379a3fd22c3598329cb9d12e",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/reports.lisp",
+      "bytes": 6947,
+      "sha256": "0af5677f586f0b663fa34c8820421dc7d3a47107595cd573c2e3a1cc398c08f9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/expert/session/session.lisp",
+      "bytes": 18492,
+      "sha256": "b920c9b5774b0cd0bc1ce10b5c8f903d215e443e5a9d9d661a833a5f76c7a784",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/lemma/data-reader.lisp",
+      "bytes": 1362,
+      "sha256": "0598137bbdafe662ce44206d1897b33a1cfb25fdcdc95d844885a91a2cd29ce2",
+      "origin": "committed literal-import support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/lemma/wordnet-lemma.lisp",
+      "bytes": 6697,
+      "sha256": "3f8b78264dd49a94a672c0e70ba166224f2d4847c42dc38d052e76414918fe60",
+      "origin": "committed literal-import support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/LICENSE.txt",
+      "bytes": 1076,
+      "sha256": "b78925304c567623f14677bad66b8e305e7ddcaf7982c8d8411ce51c55a8bf51",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/README.md",
+      "bytes": 15883,
+      "sha256": "b220be6f2ca6f8c6b846e32d566f8b278611936af9b2c8074083d3a62959eb9c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/benchmarks.lisp",
+      "bytes": 1792,
+      "sha256": "8197bf4a2707be574cf925e25800427798e88c03c278aebab42f67a312956813",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/constants.lisp",
+      "bytes": 3031,
+      "sha256": "f5c9a5742dbafbfa95f8be466bcadb8816d98b339d63799143dbd62f8c1e755b",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/demo.lisp",
+      "bytes": 678,
+      "sha256": "68ab6148f3c949043e955ffa23de748f360c4f00a14334f8049d0d5d0dcc9edf",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/emoji_utf8_lexicon.txt",
+      "bytes": 118417,
+      "sha256": "25b217601fb59d4ed8f89360b719ddb4f352a40df0743f1cfb6f8150d02eb83a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/fixtures.lisp",
+      "bytes": 67739,
+      "sha256": "0a08d1d523bb2d820d71563e638622b52aeaff3e56f8a95a33a3ea7a75f064ec",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/maintenance-tests.lisp",
+      "bytes": 11612,
+      "sha256": "4fb56a294a7173338554dcab3f042e71208f7a31cde7d218b9b924eb8f8f470e",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/refresh-data.lisp",
+      "bytes": 12053,
+      "sha256": "59a28db9b07d8bf072c1bd12a4c3fac541a92ea8cc7a225d8c5e34f7275fc59f",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/sources.json",
+      "bytes": 993,
+      "sha256": "a7ef34708c6f0324d862535be07e521281f638143ea93f11c4cec592887c8a20",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/tests.lisp",
+      "bytes": 8504,
+      "sha256": "44032ef31f6fb18cf147f2b2ce82f5f22430992fd5727649e83f9bb0a2e3b070",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/trace-tests.lisp",
+      "bytes": 11883,
+      "sha256": "077f84a011c9d86cf5a9f0e22929e7ff15b93e1dc46d3a5eb381812870f85334",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/vader.lisp",
+      "bytes": 39478,
+      "sha256": "dfb1a674dabe29206a95778d05c6d3e62ee9da11fd393833612cf9d8bd4c5ac1",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "nlp/vader/vader_lexicon.txt",
+      "bytes": 426786,
+      "sha256": "ec636f884f36b5de6a4d681b2f61c08c2ec90eeb440472033f3307d0d6fa8bc9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/eliza/README.md",
+      "bytes": 1674,
+      "sha256": "65c7db48e54a88a52c3cd7982eaeebce0bed0900ba45db5256194e7688806ef2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/author-workbench.lisp",
+      "bytes": 4758,
+      "sha256": "c3e9f099eb39b4f8c949c578fb0b7e3049461f00beb7d0d15a8eb68a6a8a679e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/authoring.lisp",
+      "bytes": 23061,
+      "sha256": "b0e239bfeda7e392334ea9e7b13eaed0cdd3aa804596ca83464aadceeeda99ed",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/baseline-conversation.lisp",
+      "bytes": 8066,
+      "sha256": "6bd53641a00100ffc7430d97a24448ec26f9c12d65771180c7def6899e44f288",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/baseline-personality.lisp",
+      "bytes": 10782,
+      "sha256": "0e19aa694dd0a1e48b951d22e42c96c63a17dec92a83e2ad8b9c0c252a99ecb0",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/baseline.lisp",
+      "bytes": 6884,
+      "sha256": "27b1bc6824ace129a360519bcecd053f507b4e4f43ed048cb5b9392f3c8f25ce",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/categories.lisp",
+      "bytes": 18633,
+      "sha256": "75ea887646d38d8f42f45c6d5b6425310cb0fa9a5d041bb0646874fac891e61d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/chat.lisp",
+      "bytes": 9626,
+      "sha256": "0fc45bb559672cca6f2888e8a114138af557bc19cfc787f321e1c4229754f7ad",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/choices.lisp",
+      "bytes": 14691,
+      "sha256": "1dbae751428bd8adaf3c6330e73aa2055c511f7b87deaba3fb29284968a09090",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/coherence.lisp",
+      "bytes": 13265,
+      "sha256": "cc41b936e471e15059b94da6102a6120f6a38678d21912a1e555007f5f86e00d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/comparison.lisp",
+      "bytes": 6911,
+      "sha256": "a45b1372e4f445a292f1eff88149f2253d2bbddac3ad16e8c3c79e4c18f45df8",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/context-chat.lisp",
+      "bytes": 7335,
+      "sha256": "00b71fa70e076a03496a42287aa904b28e4aa88991da14b130cd611fad769ea2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/context.lisp",
+      "bytes": 9524,
+      "sha256": "3510798ab38b0f8edee52f88e46ef803dcfa5fa4b2732ebe77f6162b349e4b00",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/core.lisp",
+      "bytes": 14807,
+      "sha256": "eada1f037b567dd06f322d03f44dc81944f32420eecec501d4ba23e5c094c8dc",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/emotion.lisp",
+      "bytes": 11041,
+      "sha256": "f666946389b47f604176eb1eb0c38bf1118ca861ac8715a18f3ed64182e30532",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/evaluate.lisp",
+      "bytes": 6307,
+      "sha256": "a6b722bbc98d4b7592d06fe77197961801de29ef7e6c7c5b2b7eea70318896ac",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/expert.lisp",
+      "bytes": 4454,
+      "sha256": "0a80b10eaeadca4734ae900c9cd4994acd7a45649f0d79e931eeb2ff51789375",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/extensions.lisp",
+      "bytes": 16138,
+      "sha256": "7dc86ecba2f6d6d5f8eb9fffcee92f777765548eff52db2b38990464f40e4ea8",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/failures.lisp",
+      "bytes": 12604,
+      "sha256": "da35ae4814ef4bae9cdff3f33840ebd883d3d05fcc71b47da0b6abc736f0ffc3",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/followups.lisp",
+      "bytes": 7636,
+      "sha256": "48102bab6a1d5c80f7679485e366827ca8d4be43e910ce531cc35e42897ecbed",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/author-browser.html",
+      "bytes": 717,
+      "sha256": "56a01d981a542dee0a46094174e07491460c90521b6d3dc97e0df390a5f8cff4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/author-browser.mjs",
+      "bytes": 7657,
+      "sha256": "0a4966d5c386a38a0fd8b77e9e1a10a19ee8b293736d5d410b70e17e0eecea32",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/author-checks.mjs",
+      "bytes": 12891,
+      "sha256": "27c94b1759258f6b1a852375aa8424aaa4714f7c253818e62d91cb6a20563d5b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/browser-phase26.html",
+      "bytes": 471,
+      "sha256": "2f6dc3598adcc71e6a31972ef99c77262656fb9911ff658020442e846e1ef503",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/browser-phase26.js",
+      "bytes": 7022,
+      "sha256": "7cd85c714a81828d2f5554f3a182e2888e8f01161f937de5e5f3c4745321499d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/category-checks.mjs",
+      "bytes": 4227,
+      "sha256": "8d2392e4fb2695982a2e7820520aeee08d571fc19af7d2735fc8beed5840dc44",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/chat-checks.mjs",
+      "bytes": 24821,
+      "sha256": "44582533023cfe210bdf7861596e821d24eb225b73f7d97d496a500cfc414846",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/choice-focus-checks.mjs",
+      "bytes": 9940,
+      "sha256": "6f4335448bc8de5a78f4c8e41b77122471b36ac68897256636bf392acbbfa5bb",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/comparison-checks.mjs",
+      "bytes": 10406,
+      "sha256": "31e85ca42d8a1dd42476c39e50bc0ebdbc7c133ddb264a438dcd085a01d63764",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/context-checks.mjs",
+      "bytes": 14131,
+      "sha256": "de11adf132a6f31fcd6c9ce1219326cb91d954e3bea966be2458581a3b32b8a0",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/continuation-checks.mjs",
+      "bytes": 9421,
+      "sha256": "787eb0c31d1fc366af15142672eed62996de4d477a004f9770ee84e88306d9db",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/expert-images.mjs",
+      "bytes": 3323,
+      "sha256": "e37b5a07dfce34e00143e7009e430a9248b1135c08d174c2747e9c0fad3b69f1",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/files.mjs",
+      "bytes": 6582,
+      "sha256": "41765b534fdcd9802ee921e8fabe174340140402143accd21e9ac1a82210577a",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/image-checks.mjs",
+      "bytes": 5961,
+      "sha256": "675bd91314a1fa32c6a9fb6d02327fbb4b65b0af8dcbaf1482b9bd06f90b77b9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/learning-checks.mjs",
+      "bytes": 30803,
+      "sha256": "fbba01bca9107cebb981e6db45a1fbda52bde7c17b9e4ef4bcaa1614dfc81609",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/loading-checks.mjs",
+      "bytes": 8080,
+      "sha256": "05894c8af5a247bb228d9e720893f817e3de5be0deddba7ccb28fc10f4caea2c",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/memory-study-images.mjs",
+      "bytes": 4642,
+      "sha256": "1a4507a0cbc39f05d73744b2d43231e26877d450d35d2c10395480684a61ce8e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/panel-checks.mjs",
+      "bytes": 11854,
+      "sha256": "ab06aaa72c7ecd7a440a95cc8da3b787ecbc6ae96c1303f6debdd55afd530144",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/personality-checks.mjs",
+      "bytes": 12591,
+      "sha256": "dd02b8dcba4a611a2dec71a18904ed71e351938fb2709421e2f728511cbffcff",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/phase13-corpus.json",
+      "bytes": 9059,
+      "sha256": "e5b20eb07f26668dbf7e3192dcbc8806b1b4855039f154306f635c25f9c522ed",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/phase13-synthetic.txt",
+      "bytes": 613,
+      "sha256": "9e044194a292b70a7ca7732f3a284e503e74ad59b606ac341dc25fd1eeb13b30",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/phase26-checks.mjs",
+      "bytes": 7206,
+      "sha256": "8a59928baec628d594b089e830225b9b23cace609dafd0f611b23021f0c3f910",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/profile-category-checks.mjs",
+      "bytes": 5478,
+      "sha256": "df1556ef726568f437f4774577a77aa30ab00ade95430f36c31efa5e695f9b18",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/regex-adapter-checks.mjs",
+      "bytes": 4789,
+      "sha256": "be458008246351609c868e7b2150273ed643f4c1835659e4f925cc46f295eb91",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/regex-preflight-checks.mjs",
+      "bytes": 4661,
+      "sha256": "5fefbd8597af89049653ad9f870766f7878353211f7c88c832106138d9088274",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/relocation-checks.mjs",
+      "bytes": 2923,
+      "sha256": "57448f20e32e50f69d7612d1df1a7a2e51cd7c46145ff4c6d33762bff662ab0d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/render-review-checks.mjs",
+      "bytes": 23782,
+      "sha256": "ecab5a728e96b0579e84440c575c61088d193585005cb24636f481831df5acd5",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/response-checks.mjs",
+      "bytes": 12912,
+      "sha256": "7ebc4b9809cf301b11f3562dcd0d499d70635fc8908f4218cd03aec2fd909ef7",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/serve-author-browser.mjs",
+      "bytes": 2350,
+      "sha256": "ba05fa574fae8a93e098c50fd2b7fb065c90b5ca8693c3a8c04965edcaae2445",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/serve-vader-browser.mjs",
+      "bytes": 4071,
+      "sha256": "bea75c75a9589590491644c34e64dc365136d231683417704ee44012bd0d9a67",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/topics-checks.mjs",
+      "bytes": 17078,
+      "sha256": "dbd41d5816b1b5535f48b2f67653c56af9d883773df0ba45727c30da2656fd01",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/vader-browser-probe.lisp",
+      "bytes": 2168,
+      "sha256": "a222e6172b5a5fae155cd0bc3513153cceb014e1e33c30bbf30b32f2efbb2414",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/vader-browser.html",
+      "bytes": 835,
+      "sha256": "dd2aeb6f9ed3bf7dc3347dd6f2b22452d97a596cc553e604f9e1e66327acb3d4",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/vader-browser.mjs",
+      "bytes": 16440,
+      "sha256": "f70ebbc40db69ad0f275caa942479ee491fdd86fc957928b0d7e075c6465d289",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/host/workbench-checks.mjs",
+      "bytes": 17308,
+      "sha256": "2fbf0e6859eb190908f9af8ddcdfae8deb87aaf90594e724803e9473166f04b2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/learning.lisp",
+      "bytes": 12893,
+      "sha256": "e2e4f17f4fc81c83a1306831a6f49e3d0eb1009438e2a7f0b32fdee1ec6315a6",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/lesson-corpus.lisp",
+      "bytes": 2863,
+      "sha256": "9bea1ee26237a8f97b52268359d8a5827c67c28e1a096ca0a522c0bb030a2bed",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/markdown.lisp",
+      "bytes": 6013,
+      "sha256": "82784bffa6c254667f4029d3b0dbf0e44c3947f4b44c6f4ceb91a099dc263ad1",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/memory-study.lisp",
+      "bytes": 12215,
+      "sha256": "1c07c1f84afac70f063f533f16e49115d87a34deea7d6c78fcc5828f0b3d7fb5",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/parry.lisp",
+      "bytes": 2663,
+      "sha256": "accd7ebc73a60e431aadedafa5e3e0683af8494f93b3438d0ab0455d9204fa10",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/personality-isolation.lisp",
+      "bytes": 4570,
+      "sha256": "5c525345b2748c9a487413955089c4bda74b4945665ff520807804462bdf9a54",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/personality-round.lisp",
+      "bytes": 8007,
+      "sha256": "89d473d5921e424b371d58ed2dd0dfee2fcccea8989d65c7030659bcb3bf5bb2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/personality.lisp",
+      "bytes": 11934,
+      "sha256": "517e66ca5072f10f90bed55d3c2e08de9d220e4414ef74e5bf0cbb96c8e08ade",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/profile-categories.lisp",
+      "bytes": 7791,
+      "sha256": "054603f44d71ed288b793fbb5bdfe5fa21c21239f7df8f3444f2c037501d691a",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/profiles.lisp",
+      "bytes": 12866,
+      "sha256": "a2894ee2e45ee3ae73f92131e36c71dfabc9546d2d4432c4e2eda2d4cb5b66e6",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/regex-adapter.lisp",
+      "bytes": 14795,
+      "sha256": "d2430faa806ae162a49069e8723f9de7d001de3da2c33e14578d1cb8759b42aa",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/regex-authoring.lisp",
+      "bytes": 6217,
+      "sha256": "976f092ccd3d3af429074a4acee0d4a8c06fe5a9d3cf6abee3270849dd2e3a7b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/regex-preflight.lisp",
+      "bytes": 11771,
+      "sha256": "2b7821c1a35b2cf538a7dfdd5631c429bbc0fc9d83c24882174d5cb6ee16e7ce",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/response-policy.lisp",
+      "bytes": 12871,
+      "sha256": "c8efb0d6d935c5791f35c3345fffbaba08969d1e51b216783f2fbfe0700fccdf",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-baseline-tests.mjs",
+      "bytes": 10770,
+      "sha256": "dae65a7087ee4a45c94ecaa82855f30eaf7386943d5a83ef935738da64a1f085",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-comparison.mjs",
+      "bytes": 423,
+      "sha256": "5107e6e2a24528e9cc14a5b6d9bb33c5715d3b5010e34f4b0294ef28db736e90",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-context-tests.mjs",
+      "bytes": 5173,
+      "sha256": "69f6ad1e7019baefa9460bb786a7be242f103283443e22883f2b79b48aa30dad",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-expert-tests.mjs",
+      "bytes": 5524,
+      "sha256": "d9997ccf244f83cd513fba094f25656443e03dcc0573c7661fdefb2c9e114598",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-failure-tests.mjs",
+      "bytes": 2932,
+      "sha256": "8b21acf9949577282c545ae2f77e5f0cbfa57cbcdf2f2020fc9de40d62557020",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-memory-tests.mjs",
+      "bytes": 3210,
+      "sha256": "a5978c7ce32b5472754abe64eedd02516fe2948b2317132bfaad881035434fd6",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-personality-tests.mjs",
+      "bytes": 5751,
+      "sha256": "c85d37a664e60d097c2b2e17db51363db2937e6362a11fb97bf7a21b487ebbdc",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-phase26-tests.mjs",
+      "bytes": 2781,
+      "sha256": "08ef9eea5b7a1dbb3fbd02982c9c9f90a6f5b985ce8e09d47b88c380fda848c2",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-response-tests.mjs",
+      "bytes": 4314,
+      "sha256": "b158104af327b799d9c555552ad45cf2d4b2aea8435de9bcb2e9dcb86456e5d9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-tests.mjs",
+      "bytes": 21157,
+      "sha256": "679ac220635355538e15a92f0709d853b584847cc226416eb39785a68fca16b0",
+      "origin": "ELIZA working-tree snapshot plus #31 copied-source verification"
+    },
+    {
+      "path": "tests/eliza/run-eliza-topics-tests.mjs",
+      "bytes": 6598,
+      "sha256": "c5d1cb4ef03ce8c96b10de3887e96aabb4b79248aec7b6eed4d20b1cebf1099c",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-tradition-tests.mjs",
+      "bytes": 2874,
+      "sha256": "d4519df48856d1445b78fe54bfe8271ac87cf919feadde56013aaffe477c3354",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/run-eliza-vader-browser.mjs",
+      "bytes": 5167,
+      "sha256": "80d43e457726d8ecce504d5dda09dc952cd1bee281a3de43965d48323365cd2b",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/sentiment.lisp",
+      "bytes": 16467,
+      "sha256": "4315c9bb4abb16118a858096b68b38e827ac5a18281ec9040202af75274b9c8f",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/serve-eliza-phase26.mjs",
+      "bytes": 2087,
+      "sha256": "9f72dbff9e294c1b907f2f4488058b09e24b96b4cb093569ff1342b243dc7484",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/slip-hash.lisp",
+      "bytes": 5720,
+      "sha256": "7037f22c1ed156d7f3e90daa8d99a93c1f8d9dff2747bb3696fca63b4243b9cc",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/teacher.lisp",
+      "bytes": 8460,
+      "sha256": "c7b4d34e0730a2b36270c894649f91119630aed17e36fb63331af1ceefcb166d",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/tests.lisp",
+      "bytes": 3295,
+      "sha256": "4a98d2991f2f332ce1c0e7553320e55f9e1009dd5623cc58a658c4b54f61377e",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/topics.lisp",
+      "bytes": 22281,
+      "sha256": "c666b9abc3b3b124af92ed3471697f4d71a05b52d71bd1168947f69316d62c25",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/trace.lisp",
+      "bytes": 15883,
+      "sha256": "b434348857743ebfb3e1e84fc7028e8001340dd50b8a071499f183aef6d87507",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/traditions.lisp",
+      "bytes": 6554,
+      "sha256": "48e1c25ad02d6599dd36c299acb50787aa79b449f1f869cee9750599b6b96196",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/vader-detail.lisp",
+      "bytes": 11779,
+      "sha256": "d12aa5db83830034671b523e7d4e5f634539ef76fa85aa4b71811497a1ddbff9",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/eliza/validation.lisp",
+      "bytes": 10446,
+      "sha256": "d59a7900f159b97f504e613174ce61811b5c94f974c7c33c7708a4a8c310483f",
+      "origin": "ELIZA working-tree snapshot"
+    },
+    {
+      "path": "tests/expert/README.md",
+      "bytes": 1334,
+      "sha256": "0f0945670fdbfb875dab56c713c0a08a011e85442d10a877fac0cf0c7d11dab2",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/backward-family.lisp",
+      "bytes": 1126,
+      "sha256": "6c6963e256175b47e0c0f6e6d0f859385933752ed3a16c8fe8791e805c260c60",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/cf.lisp",
+      "bytes": 580,
+      "sha256": "9bbca5e8222deda88fab5d9ed11e05c08170bca2dcecbca302fe252f22090f6c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/family-forward.lisp",
+      "bytes": 611,
+      "sha256": "4f048c214268c32674cfca7038417ebc0e117c03a363c38a9153348ce40a02b7",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/family.lisp",
+      "bytes": 1010,
+      "sha256": "5e1b37eaf4bee578ca343d120398586899ab6a37a37e6b86be11edd56b8c3743",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/medical.lisp",
+      "bytes": 757,
+      "sha256": "b74320a77bc729fcda7a061328aff8043e03977d47c38e77f7acfa6849cb4005",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/persistence.lisp",
+      "bytes": 712,
+      "sha256": "e55ba30264a5b46280c11a231627d429b9beab4564b127c5c2028a2b07e2794a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-acceptance.lisp",
+      "bytes": 9976,
+      "sha256": "e97a1f7bf6e4149c65b9ce542ab8c9d9a2faf0d2acd204ab947e7d27af028aff",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-ip.json",
+      "bytes": 175,
+      "sha256": "1750283bae7e7caa56e90dd9fe084b0be36a9c1941fda5312a5d8b908f4dc8b7",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-native-acceptance.lisp",
+      "bytes": 6652,
+      "sha256": "426837d8260e7c9b9e591ee59ce29a30fa2ad0ca4211df0666649fcace60856e",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-native-debugger.lisp",
+      "bytes": 8768,
+      "sha256": "4c2a1174dd1be6e6e9f15af65cd175d285e7250c01d969e5d199dee9b8dbf000",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-native-forecast.lisp",
+      "bytes": 7587,
+      "sha256": "ac3f3e3fe8cc6b76ddc37cefc3f415af850eb74a319076fbbdb4bf1c6a663e11",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-native-geocode.lisp",
+      "bytes": 6742,
+      "sha256": "abea2e66df40569650defaf476d36aec7d7670c84b48ad611af0f8195f40ba42",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-network-acceptance.lisp",
+      "bytes": 7148,
+      "sha256": "d6f3d301489b2ae2a3e64ccdb091da4ef81c3700a3f4f723af87d4b9c0f51fdc",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-network-pending.lisp",
+      "bytes": 10596,
+      "sha256": "027792dc51535bf34abb9720ae95cf37fc9d8ea8e1da9c76f8d709917e4e0b0c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-tour.lisp",
+      "bytes": 2739,
+      "sha256": "92e9c8712b7589143e7e2ffadecfccd081d1429ae2af18c0953916e2733864a8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/provider-weather.json",
+      "bytes": 303,
+      "sha256": "47b1cbd299dcc1d8fee5ec3112d1e6689faebb594f284b77c0aaca0f47450c83",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/examples/temporal.lisp",
+      "bytes": 655,
+      "sha256": "786f1ea77fc926ce00a09963a5c437a107cb02bc95d80365897f742fb5a3715d",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/parity/phase9/init.lisp",
+      "bytes": 396,
+      "sha256": "4c84c0456ac2c88beeab52a52694d0d8438972a2e6c291f1180748b7fc1cef45",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/probes/checks.lisp",
+      "bytes": 4576,
+      "sha256": "c809ef13cb2a3d607e0d8b7c5f95086bffa7ba0d83f33d1149a53a3c06f9dcb3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/probes/declaration.lisp",
+      "bytes": 202,
+      "sha256": "78f4225f6863849c1bb996e87a2f9d330a81919429bf8c2b2c4e1f8b9329689c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/probes/forward.lisp",
+      "bytes": 199,
+      "sha256": "d66451de79d66dacb46e07f70922bae7cede315fd2f6859d6f4356a9e209bead",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/probes/kb.lisp",
+      "bytes": 588,
+      "sha256": "7f8896208235fd99e06b3c9665b72ba9cd6f95598df7a00da4a36d6efc2ec958",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/deferred-explanation.lisp",
+      "bytes": 724,
+      "sha256": "44f66cb034d6e8424cb0f5d76e735a257243730ac46e34e763db98767e964849",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/domain-fixtures/annotations.kb",
+      "bytes": 172,
+      "sha256": "325f12763ab01c3044c3c32df556f8a91e14d97f05b18537a031a02c0a5c1be8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/domain-fixtures/late-failure.kb",
+      "bytes": 104,
+      "sha256": "e0bc55aa46cf7f29ae8b212f69accce94f98295f5407b26805ad0694ba814460",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/domain-fixtures/rule-annotation.kb",
+      "bytes": 92,
+      "sha256": "93200ad60139374ea5fd7f21c8d7c7418aca6e956fd6934f952fec84cb7bce3c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/g4-vectors.lisp",
+      "bytes": 5091,
+      "sha256": "98340a473c425fbdebacec963c16ed9d35107176ae3906c08b447f5d5657afd9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/phase11-empty-services/README.txt",
+      "bytes": 57,
+      "sha256": "f14ced4cf83e7697db0f0dab7c4c1790b1ff86875d2982a9fe30b0fa3f879411",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/phase6-diagnostics.lisp",
+      "bytes": 4412,
+      "sha256": "796eda882aa0db7cff5495092cc937440e49db24f315771439fc4666b1bdd8d0",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-backward-chaining.lisp",
+      "bytes": 23077,
+      "sha256": "def397d2f06350c060a9775b84a8607c52c9592a40688a4f43d7fd6b6bddfc6d",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-contexts.lisp",
+      "bytes": 12215,
+      "sha256": "eda9ee047b4d73b286305251e1848c423291662d5368d124b1bf5f9996643b03",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-data.lisp",
+      "bytes": 2086,
+      "sha256": "5ab7fa3415d2fa285e779f3e0f84dcaadf4db7e873ca8a698189607a48465aa6",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-deferred-explanation.lisp",
+      "bytes": 297,
+      "sha256": "aab37157bc491a89513f9741bcb91f2e82d36a641da6629ff6e5a9ae931816bd",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-domain-forward.lisp",
+      "bytes": 9851,
+      "sha256": "42d7aa6fea9d2bc6aa9d634f522fed35859356337a279cb1cf8a3ff16a5dbd08",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-domain.lisp",
+      "bytes": 18036,
+      "sha256": "195489876012382f74d55b9501140278995476b5555d79f51c0cf06a26b50e4e",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-example.lisp",
+      "bytes": 739,
+      "sha256": "b5d41614ba5f79fd710fd7d4ef0824338005357319d2dc6ea12d03c072d0da07",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-explanation.lisp",
+      "bytes": 24418,
+      "sha256": "bd614a043a976c9e33d8843a94783408a8576d25bc753ecbe726d6250f91d02c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-forward-chaining.lisp",
+      "bytes": 25645,
+      "sha256": "72c52ef82101f5b051fed3002e983dc365fb4797bcfdfeef9b2cb23f991f3afb",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-forward-family.lisp",
+      "bytes": 3409,
+      "sha256": "ed26f9db8f3398230097652587a66ad1e487e15f57bd414164fa4112f137af17",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-forward-migration.lisp",
+      "bytes": 7093,
+      "sha256": "28cdf47c1945188f5bbe271ba296d88c65319845ffed275b45ed997fad33b521",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-g1-recovery.lisp",
+      "bytes": 11271,
+      "sha256": "797d3bc13191c30aadb2e015ffa5f4a8a2ce17c4aec7f3fa63343bec32582bae",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-g2-family.lisp",
+      "bytes": 1799,
+      "sha256": "975f6aa067ef11c94c00166611351d1afbba553ae3d07430b6d1eb2426389778",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-g2-regression.lisp",
+      "bytes": 9308,
+      "sha256": "f796b787b62276a66d9d46179d572c7ba6a111d0e29255d956d3b01dd230dc25",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-g4-vectors.lisp",
+      "bytes": 4351,
+      "sha256": "1f2252379ac1cd0f66450c716d6da76410a335df8754f8e47547302cf08b3250",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-indexing.lisp",
+      "bytes": 15658,
+      "sha256": "1e9748996e0f9147f5bd9c918b7d46724ae24d5cff8e07446144abf0f6c33b25",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-inference-core.lisp",
+      "bytes": 13400,
+      "sha256": "6790d42bf9416b40c5f6df1ff895bf16a7502f547a6c787598ed984298253707",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-knowledge-base.lisp",
+      "bytes": 14038,
+      "sha256": "00f3f43488e30322062d86051e8fcf4ed986af6a9668343562025fffc55100d2",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-load-order.lisp",
+      "bytes": 1599,
+      "sha256": "20664ca952de8e3c9e525aa36df431d46b612d951683d3d9cffaea0f785bcbe5",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-migration.lisp",
+      "bytes": 6364,
+      "sha256": "91245bbfe4b192cdd42cbf941f47528081603d984a301f0d2e3909fdfe0bca16",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-names.lisp",
+      "bytes": 745,
+      "sha256": "d363fb17e41c6adf792044f4425d3c514c6079c15cad25cd036142196f09de36",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-persistence.lisp",
+      "bytes": 9263,
+      "sha256": "905faf15032e59e08b4f38b4c0c4c3f25749df9fbbdb44c03f68ec810db9a674",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase10-diagram.lisp",
+      "bytes": 4721,
+      "sha256": "367fabf68e66db95ce27821c1c86ce3a45e72166783b168468ba1e0ec7071d1d",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase10-export.lisp",
+      "bytes": 5929,
+      "sha256": "75897ffb42f6bfd7f4711a58c179daf12c1993dde34e09935c24ca4007503b26",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase10-network.lisp",
+      "bytes": 10843,
+      "sha256": "63d5354e4ed060db48af568df47bb9e6882420d2dbe682f574441c743e1aea11",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase11-admission.lisp",
+      "bytes": 5319,
+      "sha256": "55e0fab31c3c92f55620b22f9c07af597fdcf5e2cb594dabd566bab1b8951325",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase11-documents.lisp",
+      "bytes": 4697,
+      "sha256": "738e5feed4c86e6e3de6b29216f27fe84fee5df7760cbfe349130b6bd0fb72e3",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase11-replies.lisp",
+      "bytes": 6608,
+      "sha256": "90c212b4b714189f5f6a260be84d6658b3ab2318af22e0becfacdb4ccd216778",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase11-requests.lisp",
+      "bytes": 3963,
+      "sha256": "42e8f3f775306d2367165458194c523c697a90831f0f94943aa012666f5fde95",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase11-uid.lisp",
+      "bytes": 3812,
+      "sha256": "c53a2fd2ee3c5ae345142fc5b5f784fc1334ff085e71568ec3401c8887f0da4c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase12-endpoints.lisp",
+      "bytes": 7478,
+      "sha256": "c782b08da45cfa08fb9216af83a7760f937fa54a0cc186383ab77ba987137ed4",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase12-online.lisp",
+      "bytes": 14164,
+      "sha256": "76f4e7aa4d3624bacc33c763088ce641315f4a850fff061ad1ebff0fe0e17339",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase12-providers.lisp",
+      "bytes": 14108,
+      "sha256": "e073e8f59c1d2e1fbde62642618993f4fe1b067bb26f269b72a378e43be8cc5a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase12-transport.lisp",
+      "bytes": 5424,
+      "sha256": "bdb6579e8bfc9c29b6541ec8652ed7c968626ab231cac65949077e5d58cb6db5",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase13-native.lisp",
+      "bytes": 4941,
+      "sha256": "d7ac02247534e16bbc5d49e89a4fe83469bd1342de8fbcc6c12de8b46e7e4f3c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase13-protocol.lisp",
+      "bytes": 4801,
+      "sha256": "0f771a87332c5df4d05bc8e522d6757d93cafdb2b70439bfebd97d8e01409222",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase14-notebook.lisp",
+      "bytes": 2370,
+      "sha256": "6386fa067bb75c5406fa28d5617036bd9c03a208778c3f0de152fac473b3674a",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase4-domain.lisp",
+      "bytes": 11387,
+      "sha256": "a1242cbf71d99bf59ba9ede3bd7dfdd0c65d16066dea6c0b24bcb3aff107c311",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase4-provider.lisp",
+      "bytes": 1297,
+      "sha256": "e142df3111f0f806434fc38071b3431487ca2a307437d49af90b97b590b2a1ea",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase4-storage.lisp",
+      "bytes": 6924,
+      "sha256": "82b67f095b5ee17d937d22a5588ef0fedf4e322cc2c24eb8996d1092a3660924",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase5-entry.lisp",
+      "bytes": 1278,
+      "sha256": "cf4f62aeb83fd6fb75079bb64d23301316ad44db0f829b9019e9571f7d8dac62",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase5-examples.lisp",
+      "bytes": 1328,
+      "sha256": "f650833c8b6252a58a9d276d59653ea06d7d15f2323f3e5bca8fb380ada1bcf8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase5-family-forward.lisp",
+      "bytes": 817,
+      "sha256": "14d5351376e5658df3654a345ed8738314401b57874e9ebaa4e4895ccc66c782",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase5-family.lisp",
+      "bytes": 683,
+      "sha256": "cb0f1c575c64a67e3ebd676f76cb9292b0bcd7bb27b7663cd56ee9776f81edd4",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase5.lisp",
+      "bytes": 7014,
+      "sha256": "d36ecf1d9e330ba95b72e014cf905101e63cbb98d9f66871d0c293e0a0dbffdf",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase6-coexistence.lisp",
+      "bytes": 1226,
+      "sha256": "969407a6347d38c63e46953032522ae331ec2d872f8dff016e997fc0a659c7e8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase6-recovery.lisp",
+      "bytes": 3570,
+      "sha256": "a25aaa3946c7820a1e537a80000d5811ea4515b210f985c277dc73ea54516ed4",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase8-asking.lisp",
+      "bytes": 3524,
+      "sha256": "362ee8baac9de1838462a723d37c62ff92e4a27d03b744d91b9157255bf30820",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase8-bounds.lisp",
+      "bytes": 2929,
+      "sha256": "016bbed8520eba6b22f35fac89c13ad31f13dec1f52792badfb6449fa4bd61e9",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase8-options.lisp",
+      "bytes": 2597,
+      "sha256": "a109cca894a32fcc45e158b97c8ae5e13ccf6111236299d014646412a244fda5",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase8.lisp",
+      "bytes": 9965,
+      "sha256": "1637392a9aca3abee2461e1f59ac1a117b169b837de64074a137682bb758929b",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-claims.lisp",
+      "bytes": 4372,
+      "sha256": "4905793001013b038c644cc9cacd52d9fc54ed20ba1b61029ff2f18115933669",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-consensus.lisp",
+      "bytes": 16383,
+      "sha256": "87b2e8fccd1cb7d66c03905fd9c7976b4ae0459dfe04df995ddf2de17880b2c8",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-core.lisp",
+      "bytes": 9534,
+      "sha256": "b154d1413b8bbf536b3ab37a22ed41b9f1af0e3678b903e168206d7850501bb4",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-identity.lisp",
+      "bytes": 11681,
+      "sha256": "2f2d0e97a87fd6d532d4b5e1942dab89d1c591bf2769788d069bd95773c49ee2",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-provenance.lisp",
+      "bytes": 3248,
+      "sha256": "b2566ca8d6f3a3a6e27daafbf7375ffbc0505932b4f2610e6ab61284d8ef1455",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-scope.lisp",
+      "bytes": 7428,
+      "sha256": "33297cfdf594d130db39b4dd062bc285a3b7fcd7847fdbddd88a91061c3d1242",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-phase9-temporal.lisp",
+      "bytes": 3186,
+      "sha256": "528c60fa0aff9fafd172983ea992c8fe089f72ece91cda8c5e2a9de7a52bf948",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/test/test-temporal.lisp",
+      "bytes": 3011,
+      "sha256": "c4b3d1be28d8a7229c5bb59c6e659b4cef9b2ebda53a1f4bef7399ba9c163b18",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/tours/README.md",
+      "bytes": 1986,
+      "sha256": "c1404453717d179aa9734409958478a08bbc64e5abae531ffaa6150c14d8a359",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    },
+    {
+      "path": "tests/expert/tours/conflicts.lisp",
+      "bytes": 915,
+      "sha256": "13c8d0ff29294b9f84874922f0483c307018c481b8ae141b3a0260808277288c",
+      "origin": "committed support at 2d7d23444178d5386b0650ccec1ba1dc05511a4e"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+;;; Explicit local credential boundary. No automatic .env lookup, export, or shell evaluation.
+(require "data.lisp")
+(define (expert-provider-env-credentials path)
+  "Read only GEOCODE_MAPS_API_KEY from an explicitly selected local file. Return a thunk, never a printed map."
+  (let ((text (%svc-file-text path)) (credentials (make-hash-table)))
+    (for-each (lambda (line)
+      (let* ((line (%svc-trim line))
+             (line (if (%svc-start line "export ") (%svc-trim (substring line 7 (string-length line))) line))
+             (equals (string-index line #\=)))
+        (when (and equals (string=? (%svc-trim (substring line 0 equals)) "GEOCODE_MAPS_API_KEY"))
+          (when (%svc-has credentials "GEOCODE_MAPS_API_KEY") (error "provider duplicate credential"))
+          (let* ((value (%svc-trim (substring line (+ equals 1) (string-length line))))
+                 (n (string-length value))
+                 (quote? (and (> n 0) (memv (string-ref value 0) '(#\" #\')))))
+            (when quote?
+              (unless (and (>= n 2) (char=? (string-ref value 0) (string-ref value (- n 1))))
+                (error "provider quoted credential"))
+              (set! value (substring value 1 (- n 1))))
+            (unless quote?
+              (let ((comment (string-search value " #")))
+                (when comment (set! value (%svc-trim (substring value 0 comment))))))
+            (unless (and (> (string-length value) 0) (<= (string-length value) 4096)
+              (every (lambda (c) (and (> (char->integer c) 32) (< (char->integer c) 127)
+                (not (memv c '(#\$ #\`))))) (string->list value)))
+              (error "provider invalid credential"))
+            (hash-table-set! credentials "GEOCODE_MAPS_API_KEY" value)))))
+      (string-split text #\newline))
+    (lambda () (%svc-copy credentials))))

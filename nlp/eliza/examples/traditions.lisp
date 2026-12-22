@@ -1,0 +1,13 @@
+(require "../experiments/traditions.lisp")
+(require "../profiles/workshop.lisp")
+(define (eliza-tradition-example)
+  (display "Local ELIZA evidence only; PARRY/Jabberwacky/A.L.I.C.E. not observed.") (newline)
+  (display "Native feature plan: design only, not implemented or AIML-compatible.") (newline)
+  (for-each (lambda (line) (display line) (newline))
+    (eliza-trace-pretty (eliza-tradition-features) 80))
+  (for-each
+    (lambda (profile)
+      (for-each (lambda (line) (display line) (newline))
+        (eliza-trace-pretty (eliza-tradition-baseline profile) 80)))
+    '(original workshop)))
+(when (main-module?) (eliza-tradition-example))

@@ -1,0 +1,2 @@
+// Phase 4 syntax: Phase 2b MUST refuse, not erase metadata.
+has-temperature-2m(place, 10.4) @ [2026-12-16 09:00:00, 2026-12-16 10:00:00] ~ 80% # weather/hourly 2026-12-16

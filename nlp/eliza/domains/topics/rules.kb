@@ -1,0 +1,4 @@
+// A confirmed message supplies a confirmed relation; quoted/unconfirmed do not.
+confirmed-topic(?message, ?topic) => and(mentions-topic(?message, ?topic), report-kind(?message, confirmed))
+// This is an authored eligibility experiment, not a conversational usefulness rank.
+eligible-topic(?message, ?label) => and(confirmed-topic(?message, ?topic), topic-preference(?topic, like), topic-label(?topic, ?label))

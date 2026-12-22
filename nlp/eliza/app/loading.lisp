@@ -1,0 +1,67 @@
+;;; Lightweight preparation UI, loaded BEFORE ELIZA core/UI/lexicons.
+;;; Standard boot console/input/color procedures only; no model or heavy imports.
+(library eliza-loading (export eliza-with-loading))
+(define (eliza-with-loading prepare enabled?)
+  "(eliza-with-loading prepare enabled?) -- call prepare once with a progress logger.
+When supported/enabled, own one temporary restoring screen and general key/resize
+scope. Keep latest8 stage labels; flush/wait a fresh frame BEFORE CPU/file work.
+Escape cancels at stage boundaries and returns#f; imports already completed remain.
+Release both scopes before the caller launches Chat/Author/line input. Headless/
+disabled paths get a no-op logger. Acquisition-only refusal falls back before
+prepare starts; later failures propagate without replay. No scoring/history/file writes."
+  (unless (and (procedure? prepare) (boolean? enabled?))
+    (error "ELIZA loading: expected preparation procedure and boolean"))
+  (let ((cancel-token (vector 'eliza-loading-cancelled)) (started? #f))
+    (define (plain) (set! started? #t) (prepare (lambda (message) #f)))
+    (define (run)
+      (with-console-screen
+        (lambda ()
+          (with-input-events '(key resize)
+            (lambda ()
+              (let ((history '()) (stage 0) (previous-size #f)
+                    (background (color 24 36 56)))
+                (define (poll!)
+                  (let loop ((remaining 64))
+                    (when (> remaining 0)
+                      (let ((event (input-read-event 0)))
+                        (when event
+                          (if (input-event-matches? event 'escape '() 'down)
+                              (raise cancel-token) (loop (- remaining 1))))))))
+                (define (progress message)
+                  (unless (string? message) (error "ELIZA loading: expected stage text"))
+                  (poll!)
+                  (set! stage (+ stage 1))
+                  (set! history (append (if (= (length history) 8) (cdr history) history)
+                                       (list (substring message 0 (min 128 (string-length message))))))
+                  (let* ((size (console-size)) (columns (car size)) (rows (cadr size))
+                         (width (max 0 (min 72 (- columns 4))))
+                         (room (max 0 (min 8 (- rows 5))))
+                         (x (max 0 (quotient (- columns width) 2)))
+                         (lines (list-tail history (max 0 (- (length history) room)))))
+                    (when (not (equal? size previous-size))
+                      (console-clear!) (set-console-cursor-visible! #f) (set! previous-size size))
+                    (when (and (> width 0) (> rows 0))
+                      (console-write-at! x 0 (substring "ELIZA - preparing" 0 (min width 17))
+                                        color:white background))
+                    (when (and (> width 0) (> rows 1))
+                      (let ((status (string-append "Stage " (number->string stage) " | Esc cancels at a stage boundary")))
+                        (console-write-at! x 1 (substring status 0 (min width (string-length status)))
+                                          color:yellow background)))
+                    (let show ((rest lines) (at 3))
+                      (when (and (pair? rest) (< at rows) (> width 0))
+                        (let* ((last? (null? (cdr rest)))
+                               (text (string-append (if last? "> " "  ") (car rest)))
+                               (text (substring text 0 (min width (string-length text)))))
+                          (console-write-at! x at
+                            (string-append text (make-string (- width (string-length text)) #\space))
+                            (if last? color:light-cyan color:light-gray) background))
+                        (show (cdr rest) (+ at 1)))))
+                  (console-flush)
+                  (wait-frame)
+                  (poll!))
+                (set! started? #t)
+                (prepare progress)))))))
+    (guard (e ((eq? e cancel-token) #f)
+              ((and (not started?) (error-object? e)) (plain)))
+      (if (and enabled? (guard (e ((error-object? e) #f)) (console-size) #t))
+          (run) (plain)))))

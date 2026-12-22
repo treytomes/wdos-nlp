@@ -1,0 +1,8 @@
+// ELIZA topics v1: explicit structured disclosures, not sentence-to-truth extraction.
+mentions-topic(text, unique(text))
+has-turn(text, unique(number))
+report-kind(text, unique(user-reported|quoted|unconfirmed|confirmed))
+topic-label(text, unique(text))
+topic-preference(text, unique(like|avoid))
+confirmed-topic(text, text)
+eligible-topic(text, text)

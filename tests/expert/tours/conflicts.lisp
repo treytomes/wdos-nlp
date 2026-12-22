@@ -1,0 +1,16 @@
+;;; Finite offline signed-evidence tour. Import is quiet; no file/network/UI IO.
+(require "../../../nlp/expert/session/init.lisp")
+(define (expert-tour-conflicts output)
+  (let ((s (expert-session-open)))
+    (dynamic-wind (lambda () #f)
+      (lambda ()
+        (expert-session-network-hold! s
+          '((add (("a" p "b") #f 1/2 #f)) (add (("a" p "b") #f -1/2 #f))))
+        (expert-session-network-rules! s '((("a" q "b") (("a" p "b")) 1 0)))
+        (expert-session-network-advance! s)
+        (display "Signed evidence is not probability; each support remains distinct.\n" output)
+        (write (expert-session-conflicts s) output) (newline output)
+        (write (expert-session-network-explain s '("a" q "b")) output) (newline output)
+        (display "EXPERT_CONFLICT_TOUR_DONE\n" output))
+      (lambda () (expert-session-close! s)))))
+(when (main-module?) (expert-tour-conflicts (current-output-port)))

@@ -1,0 +1,23 @@
+;;; Independently authored finite teaching example. Quiet load; no Chat/input loop.
+(require "../authoring/regex.lisp")
+(require "../profiles/workshop.lisp")
+(define (demo-eliza-regex-categories)
+  (let* ((data (eliza-profile-settings (eliza-profile 'workshop))) (stage #f) (context #f))
+    ;; Fresh explicit id/version; repeat installation refuses rather than silently replacing.
+    (set-cdr! (assq 'id data) 'regex-category-example)
+    (set-cdr! (assq 'version data) 1)
+    (set! stage (make-eliza-regex-author data
+      '((category greeting (priority 50) (pattern (regex "hi|hello|howdy"))
+          (templates ("Hello.") ("Howdy.")))
+        (category feeling (priority 40)
+          (pattern (regex "i feel (?<feeling>.+)")) (required feeling)
+          (templates ("You said " (capture feeling) ".")
+                     ("What makes you feel " (reflect feeling) "?"))))))
+    (set! context (eliza-regex-author-install! stage))
+    (dynamic-wind (lambda () #f)
+      (lambda ()
+        (for-each (lambda (input)
+          (display input) (display " -> ") (display (eliza-regex-reply context input)) (newline))
+          '("hello" "howdy" "I feel my worry" "I feel my worry")))
+      (lambda () (eliza-regex-release! context)))))
+(when (main-module?) (demo-eliza-regex-categories))
