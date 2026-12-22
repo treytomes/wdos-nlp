@@ -1,0 +1,13 @@
+// Six acyclic, data-only rules. head => body means every body condition holds;
+// or(and(...),and(...)) supplies entry or retained-state support, not two actions.
+// ?p is the subject; ?n the measurement; ?t entry; ?r release.
+// Enter hunger inclusively, retain it strictly above release. At release it clears.
+hungry(?p,true) => or(and(hunger(?p,?n),hunger-threshold(?p,?t),greater-than-or-equal(?n,?t)),and(prior-hungry(?p,true),hunger(?p,?n),hunger-release(?p,?r),greater-than(?n,?r)))
+// Enter exhaustion inclusively, retain it strictly below release. At release clear.
+exhausted(?p,true) => or(and(energy(?p,?n),energy-threshold(?p,?t),less-than-or-equal(?n,?t)),and(prior-exhausted(?p,true),energy(?p,?n),energy-release(?p,?r),less-than(?n,?r)))
+// Need plus actual observed candidate, never invented food/bed or world effects.
+feeding-opportunity(?p,?food) => hungry(?p,true),observes-food(?p,?food)
+resting-opportunity(?p,?bed) => exhausted(?p,true),observes-bed(?p,?bed)
+// Goals are candidates only. They do not choose objects, start actions or rank needs.
+goal(?p,feed) => feeding-opportunity(?p,?food)
+goal(?p,rest) => resting-opportunity(?p,?bed)

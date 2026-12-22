@@ -44,6 +44,23 @@ https://github.com/treytomes/wdos-nlp/issues/20.
 - Fixtures intentionally retain package-local virtual test aliases; real source
   lives only in `tests/eliza`. Read its README before changing the inventory.
 
+## Pet start here
+
+Read `docs/pet/HANDOFF.md` and accepted issue
+https://github.com/treytomes/wdos-nlp/issues/12 before Pet changes.
+Runtime: `pet/`; guides: `docs/pet/`; tests: `tests/pet/`.
+Use Node24+ and the immutable wdos pin from that handoff.
+The authoritative command is
+`WDOS_ROOT=/absolute/path/to/wdos node tests/pet/run-tests.mjs`.
+Supplementary attribution is `node tests/pet/run-coverage.mjs` with the same
+`WDOS_ROOT`; it does not replace uninstrumented behavioral checks.
+For Pet delivery use `SDD_REQUIRED_WORKFLOWS='Pet CI,ELIZA CI'` and verify
+target-branch push runs. Use `Refs #12`, not automatic closure.
+The reference near-limit publication caveat is deferred to Expert issue #33.
+Do not widen limits, change shared Expert, launch a personal app or infer
+authorization for M2. Preserve deterministic Lisp physiology, Expert reasoning,
+ephemeral copies, exclusive ownership and existing M0 behavior.
+
 ## Other projects and support
 
 Keep existing TTS guidance and evidence under `docs/tts`/`tests/tts`. Do not infer

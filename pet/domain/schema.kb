@@ -1,0 +1,41 @@
+// Pet M0 cognition vocabulary. This is Expert domain data, not executable Lisp.
+// cognition.lisp installs schema, rules and baseline facts in one owned session.
+//
+// Each declaration names a binary predicate: predicate(subject-type,value-type).
+// text denotes identifiers; the adapter uses the fixed subject "pet" and quoted
+// observed object IDs. unique(number) permits one numeric value per subject for
+// that predicate, not one value shared by every subject.
+// Schema types do not enforce the adapter's exact-integer 0..100 level bounds.
+//
+// Inputs below are world measurements and perception supplied by Lisp. A changed
+// observation replaces the complete facts snapshot; omitted observations are
+// absent, not retained from an earlier tick. Rules never manufacture these inputs.
+
+// Current hunger level: larger values mean greater hunger.
+hunger(text,unique(number))
+// Current energy level: smaller values mean greater exhaustion.
+energy(text,unique(number))
+
+// Authored policy cutoffs, supplied by facts.kb and preserved in each snapshot.
+// Hunger triggers at or above its cutoff; energy triggers at or below its cutoff.
+hunger-threshold(text,unique(number))
+energy-threshold(text,unique(number))
+
+// Perceived food/bed object IDs, not promises of availability or accessibility.
+// The schema allows multiple objects; the M0 adapter supplies at most one of each.
+// Adapter #f means no observation and emits no claim, rather than a false object.
+observes-food(text,text)
+observes-bed(text,text)
+
+// Derived needs. Rules assert only true; no proof is not an explicit false fact.
+hungry(text,boolean)
+exhausted(text,boolean)
+
+// Derived matches between a current need and a perceived candidate object.
+// These are reasoning opportunities, not reservations or legal-action checks.
+feeding-opportunity(text,text)
+resting-opportunity(text,text)
+
+// The complete authored goal vocabulary. Goals carry no selected object,
+// priority, duration or action effects; those belong to the future controller.
+goal(text,feed|rest)

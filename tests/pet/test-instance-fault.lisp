@@ -1,0 +1,80 @@
+(require 'test)
+(require "../../pet/instance.lisp")
+(define (pet-test-refused? thunk) (guard (e (else #t)) (thunk) #f))
+
+(define-test owned-cleanup-and-admission
+  (check-error (call-with-pet-instance 42 (lambda (i) (error "primary fixture failure")))
+    "primary fixture failure")
+  (check (expert-base-claims) '())
+  (check (directory-list "/tmp") '())
+  (expert-assert-spo "caller" 'owns "state")
+  (check (pet-test-refused? (lambda () (pet-instance-open 42))) #t)
+  (check (directory-list "/tmp") '())
+  (check (map car (expert-base-claims)) '(("caller" owns "state")))
+  (expert-retract-fact "caller" 'owns "state")
+  (let* ((i (pet-instance-open 42)) (path (pet-instance-domain i)))
+    (call-with-output-file (string-append path "/unknown.txt") (lambda (p) (display "keep" p)))
+    (check (pet-test-refused? (lambda () (pet-instance-close! i))) #t)
+    (check (pet-instance-close! i) #f)
+    (check (file-read-utf8 (string-append path "/unknown.txt") 4) "keep")
+    (check (directory-list path) '("unknown.txt"))
+    (check (expert-base-claims) '())
+    (delete-file (string-append path "/unknown.txt")) (delete-file path)))
+
+(define-test primary-plus-cleanup-is-not-hidden
+  (let* ((path #f)
+         (failure (guard (e (else e))
+           (call-with-pet-instance 42 (lambda (i)
+             (set! path (pet-instance-domain i))
+             (call-with-output-file (string-append path "/keep") (lambda (p) (display "keep" p)))
+             (error "primary body failure"))))))
+    (check (error-object-message failure) "pet instance primary and cleanup failures")
+    (check (error-object-message (car (error-object-irritants failure))) "primary body failure")
+    (check (file-read-utf8 (string-append path "/keep") 4) "keep")
+    (delete-file (string-append path "/keep")) (delete-file path)))
+
+(define-test inference-fault-and-visible-quarantine
+  ;; Inject a real registered engine extension through the public owned-session
+  ;; data API, as M0 does. The token getter is a test seam, not an app API.
+  ;; Source .kb syntax cannot encode an arbitrary registered operator.
+  (expert-register-goal-validator! 'pet-instance-test-fault (lambda (g b) '()))
+  (expert-register-backward-goal! 'pet-instance-test-fault
+    (lambda (g env depth visited time) (error "instance inference failure")))
+  (let ((i (pet-instance-open 42)))
+    (expert-session-rule-data! (%pet-instance-session i)
+      '(("pet-v1-43" failure "true") ((domain-not (pet-instance-test-fault 1 2))) 1/2 0))
+    (check-error (pet-instance-reconcile! i) "instance inference failure")
+    (check (pet-test-refused? (lambda () (pet-instance-reasoning i))) #t)
+    (check (pet-test-refused? (lambda () (pet-instance-replace-component! i 'rules ""))) #t)
+    (check (cdr (assq 'identity (pet-instance-model i))) "pet-v1-43")
+    (check (string-prefix? "/tmp/" (pet-instance-domain i)) #t)
+    (check (pet-instance-close! i) #t))
+  (check (directory-list "/tmp") '()))
+
+(define-test arbitrary-raised-values-are-preserved
+  (check (guard (e (else (list 'raised e)))
+    (call-with-pet-instance 42 (lambda (i) (raise #f))) 'returned)
+    '(raised #f))
+  (check (directory-list "/tmp") '())
+  (let* ((path #f) (failure (guard (e (else e))
+      (call-with-pet-instance 42 (lambda (i)
+        (set! path (pet-instance-domain i))
+        (call-with-output-file (string-append path "/keep") (lambda (p) (display "keep" p)))
+        (raise #f))))))
+    (check (and (error-object? failure) (error-object-message failure))
+      "pet instance primary and cleanup failures")
+    (check (and (error-object? failure) (car (error-object-irritants failure))) #f)
+    (delete-file (string-append path "/keep")) (delete-file path)))
+
+(define-test foreign-mutation-residue-is-not-reset
+  ;; Last fixture deliberately leaves an unreleasable lease in a disposable VM.
+  (let* ((i (pet-instance-open 42)) (path (pet-instance-domain i)))
+    (expert-assert-spo "caller" 'owns "foreign")
+    (check (pet-test-refused? (lambda () (pet-instance-reconcile! i))) #t)
+    (check (pet-test-refused? (lambda () (pet-instance-close! i))) #t)
+    (check (pet-instance-close! i) #f)
+    (check (directory? path) #f)
+    (check (any (lambda (c) (equal? (car c) '("caller" owns "foreign")))
+      (expert-base-claims)) #t)
+    (check (pet-test-refused? (lambda () (pet-instance-open 42))) #t)))
+(when (main-module?) (run-tests/report))

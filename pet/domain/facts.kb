@@ -1,0 +1,17 @@
+// Pet M0's two baseline policy facts, not initial physiology or world state.
+// "pet" is the adapter's fixed text subject. These timeless facts have the default
+// certainty 1 and unspecified source; no tick/calendar interval is attached.
+//
+// cognition.lisp captures this baseline and includes it in every complete
+// current-facts snapshot, alongside measured hunger/energy and optional perceived
+// food/bed IDs. Updating observations must not discard the policy thresholds.
+// No measurements, objects, needs, opportunities or goals are seeded here.
+
+// Hunger is on the adapter's 0..100 scale, larger meaning hungrier.
+// The hungry rule uses >=: 60 qualifies, 59 does not.
+hunger-threshold(pet,60)
+
+// Energy is on the same 0..100 scale, smaller meaning more exhausted.
+// The exhausted rule uses <=: 30 qualifies, 31 does not.
+// These are authored reasoning cutoffs, not metabolic rates or action effects.
+energy-threshold(pet,30)
