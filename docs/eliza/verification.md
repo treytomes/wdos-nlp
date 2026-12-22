@@ -51,7 +51,15 @@ is not counted as a runtime check.
 - Initial [hosted CI](https://github.com/treytomes/wdos-nlp/actions/runs/51139997835)
   failed on missing `/tmp/opencode` and synthetic-merge commit reference checking.
   Setup now creates the fixture root and checks only actual PR-head commits.
-  Hosted verification after those corrections is pending, not a passed gate.
+  [Corrected hosted CI](https://github.com/treytomes/wdos-nlp/actions/runs/51142083383)
+  **PASS**: reference job5s, complete tests14m39s, no retries/skips.
+  This independently runs the complete current entry point on GitHub's Node24
+  runner at source `c39e2aaf634d9429f75c04dc22e86c5a75998af5`.
+- That successful run did not upload its hidden evidence directory because
+  upload-artifact excludes hidden files by default. Hidden-file upload is now
+  explicit; artifact retention on the updated workflow needs a fresh run.
+  Successful hosted logs remain available at the linked run. The Node20 action
+  deprecation annotations do not negate the pass; actions ran on Node24.
 
 ## Known prior outcomes
 

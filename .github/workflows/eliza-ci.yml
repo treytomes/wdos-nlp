@@ -72,5 +72,6 @@ jobs:
         with:
           name: eliza-regression-${{ github.sha }}
           path: .handoff-evidence/
+          include-hidden-files: true
           if-no-files-found: warn
           retention-days: 30
