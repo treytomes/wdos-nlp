@@ -33,6 +33,8 @@ is not counted as a runtime check.
 - Real root-level imports/category tests passed in both evaluators and compiled
   CLI before clean-snapshot verification. Legacy isolated fixture aliases remain.
 - Source link/boundary checks pass in the clean review checkout.
+- Copied-source hash check:436 inputs pass. Host syntax:44 scripts pass.
+  Commit-hook positive and negative controls pass.
 - The immutable clean-snapshot full regression is **RUNNING** at preparation time.
   Its final result/log and GitHub CI record must replace this provisional entry
   before declaring a green baseline. Historical or isolated passes do not suffice.

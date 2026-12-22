@@ -57,6 +57,10 @@ Run heavy suites serially. The full runner invokes its focused children and fail
 nonzero. Do not silently retry until green, widen deadlines/VM budgets, suppress
 capability refusals, or count omitted suites as passes. A wrong pace module is a
 command error, not a runtime defect; runtime regex gates use `--module wasm --check regex`.
+The copied-source hash gate is an intentional freeze for this handoff. Future
+authorized edits must update the corresponding manifest entries with reviewed
+hashes and provenance; do not bypass the gate or describe changed files as the
+original snapshot.
 
 ## Code map
 
@@ -132,7 +136,7 @@ Read root `AGENTS.md` and SDD. Existing phase issues are migration drafts, not
 accepted behavior contracts. Maintenance #31 covers this source/test/tooling
 handoff; the owner selects any further behavior work.
 
-`ELIZA CI` runs on PRs and main pushes against the immutable runtime and retains
+`ELIZA CI` runs on PRs, this review branch and main pushes against the immutable runtime and retains
 logs. No branch protection is configured, no merge has been authorized, and no
 main push/Pages deployment is inferred from a branch or PR. Use `Refs #31`; never
 auto-close. Only after merge, required target-branch checks, delivery evidence and

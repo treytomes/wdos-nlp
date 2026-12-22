@@ -3,7 +3,7 @@ name: ELIZA CI
 on:
   pull_request:
   push:
-    branches: [main]
+    branches: [main, feature/31_eliza_handoff]
   workflow_dispatch:
 
 permissions:
