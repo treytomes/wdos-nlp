@@ -20,13 +20,14 @@ jobs:
       - name: Check authored commit and PR references
         env:
           BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           TITLE: ${{ github.event.pull_request.title }}
         shell: bash
         run: |
           file="$RUNNER_TEMP/issue-reference.txt"
           printf '%s\n' "$TITLE" > "$file"
           sh .githooks/commit-msg "$file"
-          for commit in $(git rev-list "$BASE"..HEAD); do
+          for commit in $(git rev-list "$BASE".."$HEAD_SHA"); do
             git show -s --format=%s "$commit" > "$file"
             sh .githooks/commit-msg "$file"
           done
@@ -49,6 +50,8 @@ jobs:
         run: |
           npm ci
           npm run atlas
+      - name: Prepare isolated fixture root
+        run: mkdir -p /tmp/opencode
       - name: Check host syntax
         shell: bash
         run: |

@@ -35,9 +35,23 @@ is not counted as a runtime check.
 - Source link/boundary checks pass in the clean review checkout.
 - Copied-source hash check:436 inputs pass. Host syntax:44 scripts pass.
   Commit-hook positive and negative controls pass.
-- The immutable clean-snapshot full regression is **RUNNING** at preparation time.
-  Its final result/log and GitHub CI record must replace this provisional entry
-  before declaring a green baseline. Historical or isolated passes do not suffice.
+- The clean-snapshot full regression completed with **exit0**, with no retry or
+  widened VM limits. [Complete output](evidence/clean-full-2026-12-22.log), SHA256
+  `e3ee2a2993a70dd182b99b95b1c82a73e7f1e3297687c757ddddf199e46edbe7`.
+  It includes both-VM/CLI checks, compiled UI/recovery/images, Expert/Topics,
+  personality and final BASELINE/application allowlists.
+- The run started on copied ELIZA source before the separately verified
+  copied-source hash precheck was added to the unified runner. ELIZA application
+  and all other suite code were unchanged. The hash precheck subsequently passed
+  on the published source; hosted CI reruns the complete current entry point.
+- Personality:118 checks, round:1812, isolation:38 and response-policy:136 pass
+  in each evaluator. Final BASELINE suites pass in each evaluator; the explicit
+  application allowlist contains73 files/1470106 bytes. No aggregate unique
+  assertion count is claimed because suites intentionally overlap.
+- Initial [hosted CI](https://github.com/treytomes/wdos-nlp/actions/runs/51139997835)
+  failed on missing `/tmp/opencode` and synthetic-merge commit reference checking.
+  Setup now creates the fixture root and checks only actual PR-head commits.
+  Hosted verification after those corrections is pending, not a passed gate.
 
 ## Known prior outcomes
 

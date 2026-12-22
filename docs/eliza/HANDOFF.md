@@ -32,6 +32,7 @@ npm --prefix wdos ci
 npm --prefix wdos run atlas
 cd wdos-nlp
 git config core.hooksPath .githooks
+mkdir -p /tmp/opencode
 WDOS_ROOT="$(realpath ../wdos)" node tests/eliza/run-eliza-tests.mjs
 ```
 
