@@ -1,0 +1,2 @@
+// Rule annotations are forbidden, not merely deferred.
+q(?x, ?y) => p(?x, ?y) @ 2026-12-16

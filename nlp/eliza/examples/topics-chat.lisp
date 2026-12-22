@@ -1,0 +1,11 @@
+;;; Explicit interactive workbench, separate from the default initializer.
+(require "../integrations/topics-chat.lisp")
+(define (eliza-topics-chat-example)
+  (let* ((session (make-eliza)) (topics (make-eliza-topics session)) (chat (make-eliza-chat session)))
+    (dynamic-wind (lambda () #f)
+      (lambda ()
+        (eliza-topics-enable! topics) (eliza-chat-set-tracing! chat #t)
+        (%eliza-chat-set-notice! chat "Structured topics on. /topics list/why/forget/correct/resume; Ctrl+E explains.")
+        (eliza-topics-chat-resume! topics chat))
+      (lambda () (eliza-topics-release! topics)))))
+(when (main-module?) (eliza-topics-chat-example))

@@ -1,0 +1,25 @@
+;;; Explicit mapped-answer admission through the unchanged existing group policy.
+(require "reply.lisp")
+(require "../session/init.lisp")
+(define (expert-service-admit! session decl endpoint json asked about stamp)
+  "Map and completely validate one <=32-fact answer, then one existing provider history group. No acquisition/automatic forward."
+  (%expert-phase9-check session)
+  (when (expert-session-asking session) (error "service admission while asking refused"))
+  (unless (and (string? stamp) (%expert-domain-moment stamp)
+               (eq? (car (%expert-domain-moment stamp)) 'calendar)) (error "service explicit calendar source stamp"))
+  (let* ((held (list->vector (map (lambda (c) (vector (caar c) (symbol->string (cadar c)) (caddar c)
+                    (or (cadr c) '()) (* 100 (caddr c)) (if (cadddr c) (list->vector (cadddr c)) '()))) (%expert-session-claims session))))
+         (mapped (expert-service-map decl endpoint json asked held about)))
+    (unless (%svc-get mapped "ok") (error (%svc-get mapped "error")))
+    (let* ((source (list (string-append (%svc-get decl "service") "/" endpoint) stamp))
+           (claims (map (lambda (f)
+             (let ((predicate (vector-ref f 1)))
+               (unless (%expert-domain-name? predicate #f) (error "service canonical predicate name"))
+               (list (list (vector-ref f 0) (string->symbol predicate) (vector-ref f 2))
+                 (if (null? (vector-ref f 3)) #f (vector-ref f 3)) (/ (vector-ref f 4) 100) source)))
+             (%svc-list (%svc-get mapped "facts"))))
+           (texts (map (lambda (c) (%expert-domain-write-fact (cons 'domain-claim c))) claims)))
+      (unless (<= (length texts) 32) (error "service admission group limit 32"))
+      ;; Existing provider group handles lease/state/history/schema/units/authored
+      ;; protection, individual identity and no-op/older-stamp semantics.
+      (if (null? texts) #f (expert-session-provider-group! session texts)))))

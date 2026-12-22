@@ -1,0 +1,117 @@
+{
+  "api": 1,
+  "reviewDate": "2026-12-18",
+  "reviewer": "OpenCode agent source review; not independent human sign-off",
+  "historicalExecutionPerformed": false,
+  "reference": {
+    "repository": "rupertl/eliza-ctss",
+    "revision": "3af426b7da48224a55af682d0de1562c1af666ea",
+    "script": "eliza/src/ELIZA/tape.100",
+    "build": "normal SLIP build specified for future execution; not built here"
+  },
+  "sources": [
+    {"id":"T100","path":"eliza/src/ELIZA/tape.100","bytes":6098,"sha256":"a4d216d155b49e7d3953b19b49d99a9d357df87deb38b64243b69472f5d2cf3c"},
+    {"id":"E","path":"eliza/src/ELIZA/eliza.mad","bytes":18270,"sha256":"737e99d5bb37b03686c28e159896c2eb922cf8de592eaa1f14ba0b088706e334"},
+    {"id":"Y","path":"eliza/src/SLIP/SLIP-eliza/ymatch.mad","bytes":4089,"sha256":"18a87645cc1fc7f765ef9a93c9d41d53303f534ee94e9b976f5666bb7e125f96"},
+    {"id":"X","path":"eliza/src/SLIP/SLIP-eliza/xmatch.mad","bytes":7656,"sha256":"0fd098ba567cf160575a33c1d0e10bbc5f573283921798ecf5688043569db081"},
+    {"id":"P","path":"eliza/src/SLIP/SLIP-eliza/partn.mad","bytes":2610,"sha256":"f0441d5a7fbe2859101a4434a41495d54143dd0182bfd8308709849ab52c23a2"},
+    {"id":"A","path":"eliza/src/SLIP/SLIP-eliza/assmbl.mad","bytes":2175,"sha256":"cc283c5de230db4eba27d51e676af6022d51087d889eec59a41f38e659082e86"},
+    {"id":"T","path":"SCRIPTS.md","bytes":1378,"sha256":"2bd8efdc7b9735c2ccf295cd63b62fb441d3e7d7c7a4c44ab156f1f6aced06c9"},
+    {"id":"K","path":"KNOWN-ISSUES.md","bytes":1134,"sha256":"c170a76de5093349182a53cc6d420371daf1556d744c8a2d4fb63f4fdaa902d3"},
+    {"id":"R","path":"RECONSTRUCTION-CARD.md","bytes":17726,"sha256":"cd33e60a5cf6b314dd3eb34d675484fc0ea21784d66c68db31ad86a96090293a"},
+    {"id":"L","path":"README.md","bytes":6779,"sha256":"39b85fac7257446976921dae9b49bf1ce28b9dda6dc5101018b2caf81f57a3b6"},
+    {"id":"MIT","path":"ctss/LICENSE.txt","bytes":1088,"sha256":"ec2107bb76a2443da2f8f7e7d50314ff8dec25b49934e1df09e4d2a4ec40abf9"}
+  ],
+  "mechanisms": [
+    {"id":"C01","layer":"engine","classification":"difference","evidence":[["E","000980-001100;001490-001500"]]},
+    {"id":"C02","layer":"engine","classification":"difference","evidence":[["E","000660-000740"]]},
+    {"id":"C03","layer":"engine","classification":"shared-mechanism","evidence":[["E","001300-001500"]]},
+    {"id":"C04","layer":"engine","classification":"difference","evidence":[["P","008750-008960"],["X","009600-009820"],["Y","010240-010340"],["A","010410-010540"]]},
+    {"id":"C05","layer":"engine","classification":"difference","evidence":[["E","001310-001440"],["K","Missing features item3"]]},
+    {"id":"C06","layer":"engine","classification":"unsupported","evidence":[["K","Missing features item1"]]},
+    {"id":"C07","layer":"engine","classification":"unsupported","evidence":[["K","Missing features item2"],["E","001380;001490;002200-002270"]]},
+    {"id":"C08","layer":"engine","classification":"difference","evidence":[["E","000860-000970"],["T100","I/YOU/MY substitutions"]]},
+    {"id":"C09","layer":"engine","classification":"shared-mechanism","evidence":[["E","001550-001690"]]},
+    {"id":"C10","layer":"engine","classification":"difference","evidence":[["E","001220-001240"],["T100","IF3;MEMORY MY"]]},
+    {"id":"C11","layer":"engine","classification":"difference","evidence":[["E","000120;000510-000520;001130-001240"],["T100","four MEMORY transformations"]]},
+    {"id":"C12","layer":"script","classification":"difference","evidence":[["T100","complete script inspection: no favorite Bible verse rule"]]},
+    {"id":"C13","layer":"engine","classification":"reference-bug","evidence":[["K","Bugs item1: numeric input may crash/hang"]]},
+    {"id":"C14","layer":"presentation","classification":"difference","evidence":[["E","000550-000590;001770-001960"]]}
+  ],
+  "cases": [
+    {
+      "id":"H01","profile":"doctor","classification":"equal-words","state":"fresh session",
+      "inputs":["if I leave"],
+      "modernExpected":["Do you think its likely that you leave?"],
+      "historicalPredictedWords":["DO YOU THINK ITS LIKELY THAT YOU LEAVE"],
+      "historicalObserved":null,
+      "basis":"IF rank3 wins over I; I becomes YOU; (0 IF 0) suffix is historical component3, modern capture2.",
+      "evidence":[["T100","IF and I substitution; scan p14 000030"],["E","000860-001060;001500;001730"],["A","010410-010540"]]
+    },
+    {
+      "id":"H02","profile":"doctor","classification":"equal-words","state":"fresh session",
+      "inputs":["how now"],
+      "modernExpected":["Why do you ask?"],
+      "historicalPredictedWords":["WHY DO YOU ASK"],
+      "historicalObserved":null,
+      "basis":"HOW transformation-level link chooses WHAT's whole-input decomposition and first response; modern delegation yields the same words here.",
+      "evidence":[["T100","HOW and WHAT; scan p14 000050,p15 001000"],["E","001310-001440;001550-001730"]]
+    },
+    {
+      "id":"H03","profile":"doctor","classification":"equal-words","state":"one fresh session, retain rotation for all five inputs",
+      "inputs":["I feel hopeful","I feel hopeful","I feel hopeful","I feel hopeful","I feel hopeful"],
+      "modernExpected":["Tell me more about such feelings.","Do you often feel hopeful?","Do you enjoy feeling hopeful?","Of what does feeling hopeful remind you?","Tell me more about such feelings."],
+      "historicalPredictedWords":["TELL ME MORE ABOUT SUCH FEELINGS","DO YOU OFTEN FEEL HOPEFUL","DO YOU ENJOY FEELING HOPEFUL","OF WHAT DOES FEELING HOPEFUL REMIND YOU","TELL ME MORE ABOUT SUCH FEELINGS"],
+      "historicalObserved":null,
+      "basis":"I becomes YOU; FEEL decomposition precedes general I; suffix historical4 maps to modern2. Four responses then wrap.",
+      "evidence":[["T100","I/FEEL; scan p15 000630-000660"],["E","000860-001060;001500-001730"]]
+    },
+    {
+      "id":"H04","profile":"doctor","classification":"equal-words","state":"fresh session; compares response words only, not stored memory",
+      "inputs":["my mother worries me"],
+      "modernExpected":["Tell me more about your family."],
+      "historicalPredictedWords":["TELL ME MORE ABOUT YOUR FAMILY"],
+      "historicalObserved":null,
+      "basis":"MY becomes YOUR; MOTHER has FAMILY DLIST; family decomposition precedes generic MY. Modern and historical memory transformations are not asserted equal.",
+      "evidence":[["T100","MY/FAMILY and MOTHER DLIST; scan p14 000420,p15 000880-000940"],["E","000880-001060;001220-001240;001500"]]
+    },
+    {
+      "id":"H05","profile":"doctor","classification":"difference-state","state":"fresh session",
+      "inputs":["my notebook if I leave"],
+      "modernExpected":["Do you think its likely that you leave?"],
+      "modernMemory":[1],
+      "historicalPredictedWords":["DO YOU THINK ITS LIKELY THAT YOU LEAVE"],
+      "historicalObserved":null,
+      "basis":"IF rank3 outranks MY; historical MEMORY trigger requires selected MY, so stores0. Modern MY independently stores1. Equal words do not mean equal behavior.",
+      "evidence":[["T100","IF3 and MEMORY MY"],["E","001030-001060;001220-001240"]]
+    },
+    {
+      "id":"H06","profile":"doctor","classification":"difference-words","state":"fresh session",
+      "inputs":["if I leave, everyone waits"],
+      "modernExpected":["Do you think its likely that you leave everyone waits?"],
+      "historicalPredictedWords":["DO YOU THINK ITS LIKELY THAT YOU LEAVE"],
+      "historicalObserved":null,
+      "basis":"Historical comma truncates after selected IF. Modern comma separates words; IF outranks EVERYONE and captures the whole remaining clause.",
+      "evidence":[["T100","IF3 and EVERYONE2"],["E","000660-000740;001030-001060"]]
+    },
+    {
+      "id":"H07","profile":"doctor","classification":"difference-words","state":"fresh session",
+      "inputs":["I feel calm. if I leave"],
+      "modernExpected":["Do you think its likely that you leave?"],
+      "historicalPredictedWords":["TELL ME MORE ABOUT SUCH FEELINGS"],
+      "historicalObserved":null,
+      "basis":"Historical I selects before period, so IF is not scanned. Modern ranks successful topics across both clauses and IF wins.",
+      "evidence":[["T100","IF3 and I/FEEL"],["E","000660-000740;001000-001060;001500"]]
+    },
+    {
+      "id":"H08","profile":"doctor","classification":"unknown-words","state":"one fresh session, retain memory and LIMIT across four inputs",
+      "inputs":["my notebook","table","chair","lamp"],
+      "modernExpected":["Your notebook.","I am not sure I understand you fully.","Please go on.","Lets discuss further why your notebook."],
+      "modernMemory":[1,1,1,0],
+      "historicalPredictedWords":["YOUR NOTEBOOK","I AM NOT SURE I UNDERSTAND YOU FULLY",null,null],
+      "historicalObserved":null,
+      "basis":"Historical LIMIT starts1 then advances before input: 2,3,4,1; chair recalls on3rd input. Which of four stored transformations is selected is left unknown pending Phase14 HASH vectors. Modern periodic-4 recalls on4th.",
+      "evidence":[["T100","MY, NONE and MEMORY MY"],["E","000120;000510-000520;001130-001240"]]
+    }
+  ]
+}

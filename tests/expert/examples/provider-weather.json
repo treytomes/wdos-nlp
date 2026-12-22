@@ -1,0 +1,1 @@
+{"latitude":32.75,"longitude":-97.25,"timezone":"America/Chicago","utc_offset_seconds":-21600,"hourly":{"time":["2026-12-18T10:00","2026-12-18T11:00"],"temperature_2m":[12,13],"precipitation":[0.5,0],"precipitation_probability":[40,60]},"hourly_units":{"temperature_2m":"\u00b0C","precipitation":"mm"}}

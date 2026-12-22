@@ -1,0 +1,20 @@
+{
+  "source": "micro-expert",
+  "revision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "sourceDirectory": "data",
+  "license": "MIT; see LICENSE.micro-expert",
+  "files": {
+    "schema.kb": {
+      "sha256": "91f712e95d514329ef0f7fdb4e493b32ed487f2868400e8d06566112cf9a6f85",
+      "bytes": 5651
+    },
+    "facts.kb": {
+      "sha256": "f7a70e9d51b00694affec69d898bb3edef313f9c4cdc8817355ae46c9bdda4c8",
+      "bytes": 2221
+    },
+    "rules.kb": {
+      "sha256": "f309beb96c7f2249c9e98355d86bb255353f08e0878718d31e167e54171a6f40",
+      "bytes": 5781
+    }
+  }
+}

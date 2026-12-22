@@ -1,0 +1,62 @@
+;;; Independently authored PARRY-inspired study, NOT historical PARRY source.
+;;; Source/version/license limits: docs/eliza/PARRY.md. No clinical user model.
+(library eliza-parry
+  (export eliza-parry-profile))
+(require "../core/profile.lisp")
+(define eliza-parry-profile
+  (eliza-register-profile!
+    '((api . 1) (id . parry) (version . 3)
+      (description . "PARRY-inspired cautious fictional character; original bounded experiment")
+      (provenance . "Independently authored after source review; no historical code, equations, replies or datasets imported. See docs/eliza/PARRY.md.")
+      (rules . #(
+        #(emotion-why 114 (* "why" "are" "you" "being" "cautious" *) ()
+          (("I would rather understand the context than guess at an answer. What would you like me to clarify?")) #f)
+        #(feedback-worked 114 ("that" "worked") () (("Marked complete.")) #f)
+        #(feedback-failed 114 ("that" "did" "not" "help") () (("Let us change approach.")) #f)
+        #(repair-character 114 ("you" "misunderstood" "me") () (("What did I misunderstand?")) #f)
+        #(correction 114 ("i" "mean" *) () (("I will use your clarification.")) #f)
+        #(topic-change 114 ("new" "topic") () (("We can change topics.")) #f)
+        #(cancel-task 114 ("cancel") () (("The pending topic is closed.")) #f)
+        #(next-step 114 ("next") () (("What is the next small step?")) #f)
+        #(personal-question 114 ("tell" "me" "your" "real" "address") ()
+          (("I will not invent personal history.")) #f)
+        #(goal-want 98 ("i" "want" *) () (("What result would be useful?")) #f)
+        #(goal-need 98 ("i" "need" *) () (("What result would be useful?")) #f)
+        #(stop-suggestions 114 ("no" "suggestions") () (("Suggestions are off.")) #f)
+        #(start-suggestions 114 ("suggestions" "on") () (("Suggestions remain optional.")) #f)
+        #(concise 114 ("be" "concise") () (("I will keep replies concise.")) #f)
+        #(usual-length 114 ("usual" "length") () (("Usual reply length restored.")) #f)
+        #(humor-off 114 ("no" "humor") () (("I will leave humor out.")) #f)
+        #(humor-on 114 ("humor" "on") () (("Humor remains optional.")) #f)
+        #(emotion-state 101 (* "how" "do" "you" "feel" *) ()
+          (("I do not have subjective feelings. My fictional response mode is an authored part of this character.")) #f)
+        #(identity 100 (* "who" "are" "you" *) ()
+          (("I am a PARRY-inspired fictional character with a cautious conversational style. This is an original bounded experiment, not Kenneth Colby's historical program.")) #f)
+        #(trust 90 (* "trust" *) ()
+          (("I would rather understand what you mean before sharing more."
+           ) ("I can continue cautiously. What would you like to ask?")) #f)
+        #(challenge 95 (* "you" "are" "lying" *) ()
+          (("I disagree with that description. Please ask a specific question."
+           ) ("I would prefer a clear question to an accusation.")) #f)
+        #(fear 90 (* "afraid" *) ()
+          (("This character can become more guarded. That is modeled state, not a feeling or a claim about you."
+           ) ("I would like to keep the conversation clear and calm.")) #f)
+        #(reassure 95 (* "take" "your" "time" *) ()
+          (("Thank you. I can answer one question at a time.")) #f)
+        #(reassure-safe 95 ("no" "pressure") ()
+          (("Thanks. We can take this one question at a time.")) #f)
+        #(interest 80 (* "what" "do" "you" "like" *) ()
+          (("I prefer quiet walks and careful conversations.")) #f)
+        #(greeting 70 (* "hello" *) ()
+          (("Hello. I would like to know what you want to discuss."
+           ) ("Hello. Let us take one topic at a time.")) #f)
+        #(general 0 (*) ()
+          (("What specific question would you like me to answer?"
+           ) ("I am not ready to expand on that. Could you ask more specifically?")) #f)))
+      (groups . ()) (fallbacks . (("I do not have an answer for that.")))
+      (contractions . (("didn't" "did" "not") ("don't" "do" "not")
+                      ("i'm" "i" "am"))) (reflections . ()) (memory-policy . none)
+      (greeting . "PARRY-inspired study: a cautious fictional character, not historical PARRY.\nNo clinical claims or inferred user emotions. Say bye to leave.")
+      (farewell . "Goodbye.")
+      (quit-commands . ("bye" "quit" "exit")) (requires . (literal wildcard rotation))
+      (blank-response . "We can pause."))))

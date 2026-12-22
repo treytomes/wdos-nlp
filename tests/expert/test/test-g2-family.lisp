@@ -1,0 +1,36 @@
+;;; Runner loads the complete frozen family and runs explicit forward in separate
+;;; datums before this file. These groups are independent authored expectations.
+(require 'test)
+(require "../../../nlp/expert/domain/explanation.lisp")
+(define-test full-rule-post-forward-independent-pairs
+  (let ((rules *expert-rules*) (facts *expert-spo-kb*) (wm *expert-working-memory*)
+        (groups '(("anna" "bill" "diane" "doris" "george" "henry" "rachel" "susan" "tim" "walter")
+                  ("clara" "jack" "mark" "nina" "oliver")))
+        (start (get-internal-real-time)))
+    (check (length facts) 54)
+    (check (length rules) 18)
+    (check (length wm) 250)
+    (let* ((results (expert-domain-query "shares-age-group-with(?x,?y)" "2026-12-16"))
+           (pairs (map (lambda (e) (list (expert-walk '?x e) (expert-walk '?y e))) results)))
+      (check (length results) 110)
+      (check (length (delete-duplicates pairs)) 110)
+      (for-each
+        (lambda (group)
+          (for-each
+            (lambda (x)
+              (for-each (lambda (y)
+                          (unless (equal? x y) (check (and (member (list x y) pairs) #t) #t)))
+                        group))
+            group))
+        groups)
+      (check (every (lambda (e) (= (expert-env-cf e) 1)) results) #t)
+      (check (length (expert-domain-prove "shares-age-group-with(?x,?y)" "2026-12-16"
+                                        (list (car results)))) 1))
+    (check (eq? rules *expert-rules*) #t)
+    (check (eq? facts *expert-spo-kb*) #t)
+    (check (eq? wm *expert-working-memory*) #t)
+    (check (hash-table-count %expert-backward-state-memo-table) 0)
+    (display "G2 FAMILY query/check/selected-proof ms: ")
+    (write (- (get-internal-real-time) start))
+    (newline)))
+(when (main-module?) (run-tests/report))
