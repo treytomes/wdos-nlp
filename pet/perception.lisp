@@ -1,0 +1,82 @@
+;;; M2 private observation adapter. No inference, action selection or I/O.
+(require "world.lisp")
+
+(define (%pet-reading key value tick source state location)
+  (list (cons 'key (string-copy key)) (cons 'value value) (cons 'observed-tick tick)
+        (cons 'source source) (cons 'strength (and tick 1)) (cons 'state state)
+        (cons 'last-location (%pet-copy location))))
+(define (%pet-unknown key) (%pet-reading key #f #f #f 'unknown #f))
+(define (%pet-visible? p q)
+  (and q (<= (+ (abs (- (car p) (car q))) (abs (- (cadr p) (cadr q)))) 2)))
+(define (%pet-previous readings key)
+  (cond ((null? readings) #f)
+        ((string=? key (%pet-get (car readings) 'key)) (car readings))
+        (else (%pet-previous (cdr readings) key))))
+
+;; Outside the sensed area only the original observation can establish age.
+(define (%pet-remember key old tick)
+  (let ((stamp (and old (%pet-get old 'observed-tick))))
+    (if (or (not stamp) (>= (- tick stamp) 16)) (%pet-unknown key)
+        (let* ((fresh (< (- tick stamp) 4)) (positive (and fresh (%pet-get old 'value))))
+          (%pet-reading key positive stamp (%pet-get old 'source)
+            (cond (positive 'remembered-unverified) (fresh 'absent) (else 'unknown))
+            (%pet-get old 'last-location))))))
+
+;; The optional outcome is a verified (resource-id available? position),
+;; not an inferred failure or a proposed destination. A direct sighting wins.
+(define (%pet-sense-resource w old outcome key kind)
+  (let* ((tick (%pet-get w 'tick)) (p (%pet-get w 'position))
+         (r (%pet-get w kind)) (cell (and r (%pet-get r 'position)))
+         (prior (%pet-previous old key)) (last (and prior (%pet-get prior 'last-location)))
+         (matched (and outcome (string=? (car outcome) key))))
+    (cond
+      ((%pet-visible? p cell)
+       (let ((yes (or (eq? kind 'bed) (= 1 (%pet-get r 'quantity)))))
+         (%pet-reading key yes tick 'environment-v1 (if yes 'present 'absent) cell)))
+      ;; Seeing a known cell empty reveals nothing about a hidden new location.
+      ((and matched (%pet-visible? p (caddr outcome)))
+       (%pet-reading key #f tick 'environment-v1 'absent (caddr outcome)))
+      ((%pet-visible? p last) (%pet-reading key #f tick 'environment-v1 'absent last))
+      (matched (%pet-reading key (cadr outcome) tick 'action-outcome-v1
+                 (if (cadr outcome) 'present 'absent) (caddr outcome)))
+      (else (%pet-remember key prior tick)))))
+
+(define (%pet-perceive w model prior old outcome)
+  (let* ((s (pet-model-state model)) (tick (%pet-get w 'tick)) (traits (%pet-get s 'traits))
+         (h (%pet-get traits 'hunger-entry)) (e (%pet-get traits 'energy-entry))
+         (band (%pet-get %pet-configuration 'hysteresis-band)))
+    (define (measure key value) (%pet-reading key value tick 'interoception-v1 'present #f))
+    (unless (and (= tick (%pet-get s 'tick)) (%pet-world-keys? prior '(hungry exhausted))
+                 (boolean? (%pet-get prior 'hungry)) (boolean? (%pet-get prior 'exhausted))
+                 (or (> tick 0) (and (not (%pet-get prior 'hungry)) (not (%pet-get prior 'exhausted))))
+                 (%pet-world-size old 12)
+                 (or (not outcome)
+                     (and (eqv? 3 (%pet-world-size outcome 3))
+                          (member (car outcome) '("bed-1" "food-1")) (boolean? (cadr outcome))
+                          (%pet-world-point? (caddr outcome))
+                          (%pet-integer-range? (car (caddr outcome)) 0 (- (%pet-get w 'width) 1))
+                          (%pet-integer-range? (cadr (caddr outcome)) 0 (- (%pet-get w 'height) 1)))))
+      (error "pet: inconsistent perception inputs"))
+    ;; Fixed key order; rebuild rather than extending the evidence history.
+    (list (%pet-sense-resource w old outcome "bed-1" 'bed)
+          (measure "energy" (%pet-get s 'energy))
+          (measure "energy-release" (+ e band)) (measure "energy-threshold" e)
+          (%pet-sense-resource w old outcome "food-1" 'food)
+          (measure "hunger" (%pet-get s 'hunger))
+          (measure "hunger-release" (- h band)) (measure "hunger-threshold" h)
+          (measure "prior-exhausted" (%pet-get prior 'exhausted))
+          (measure "prior-hungry" (%pet-get prior 'hungry)))))
+
+;; Project the canonical sensor output into timeless claims. An absent or
+;; expired resource contributes no triple, not even a negative assertion.
+(define (%pet-base-claims subject readings)
+  (define (eligible? r) (memq (%pet-get r 'state) '(present remembered-unverified)))
+  (define (claim r)
+    (let* ((key (%pet-get r 'key)) (v (%pet-get r 'value))
+           (pred (cond ((string=? key "bed-1") 'observes-bed)
+                       ((string=? key "food-1") 'observes-food)
+                       (else (string->symbol key))))
+           (value (cond ((memq pred '(observes-bed observes-food)) key)
+                        ((boolean? v) (if v "true" "false")) (else v))))
+      (%pet-copy (list (list subject pred value) #f 1 #f))))
+  (map claim (filter eligible? readings)))

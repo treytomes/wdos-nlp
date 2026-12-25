@@ -10,6 +10,8 @@ permissions:
   contents: read
 
 jobs:
+  # Each gate gets a fresh runner. Keep the expensive suites sequential and
+  # preserve the existing process, VM and per-trial limits inside each job.
   tests:
     runs-on: ubuntu-latest
     timeout-minutes: 30
@@ -41,6 +43,40 @@ jobs:
         run: |
           set -o pipefail
           node tests/pet/run-tests.mjs 2>&1 | tee .handoff-evidence/pet-full.log
+      - name: Retain outputs and source fingerprints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pet-regression-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            .handoff-evidence/
+            /tmp/opencode/pet-cognition-*/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+
+  coverage:
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Obtain immutable wdos runtime
+        uses: actions/checkout@v4
+        with:
+          repository: treytomes/wdos
+          ref: ada94ca2da7548049b071f3218b218fcb2996ddb
+          path: .runtime/wdos
+      - name: Prepare runtime
+        working-directory: .runtime/wdos
+        run: |
+          npm ci
+          npm run atlas
+      - name: Prepare evidence directories
+        run: mkdir -p /tmp/opencode .handoff-evidence
       - name: Run supplementary actual-VM line attribution
         env:
           WDOS_ROOT: ${{ github.workspace }}/.runtime/wdos
@@ -52,11 +88,51 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pet-verification-${{ github.sha }}
+          name: pet-coverage-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            .handoff-evidence/
+            /tmp/opencode/pet-coverage-*/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30
+
+  survival:
+    needs: coverage
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Obtain immutable wdos runtime
+        uses: actions/checkout@v4
+        with:
+          repository: treytomes/wdos
+          ref: ada94ca2da7548049b071f3218b218fcb2996ddb
+          path: .runtime/wdos
+      - name: Prepare runtime
+        working-directory: .runtime/wdos
+        run: |
+          npm ci
+          npm run atlas
+      - name: Prepare evidence directories
+        run: mkdir -p /tmp/opencode .handoff-evidence
+      - name: Run six continuous survival trials and compare paired traces
+        env:
+          WDOS_ROOT: ${{ github.workspace }}/.runtime/wdos
+        shell: bash
+        run: |
+          set -o pipefail
+          node tests/pet/run-tests.mjs --vm compiled --suite survival 2>&1 | tee .handoff-evidence/pet-survival.log
+      - name: Retain outputs and source fingerprints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pet-survival-${{ github.sha }}-${{ github.run_attempt }}
           path: |
             .handoff-evidence/
             /tmp/opencode/pet-cognition-*/
-            /tmp/opencode/pet-coverage-*/
           include-hidden-files: true
-          if-no-files-found: warn
+          if-no-files-found: error
           retention-days: 30

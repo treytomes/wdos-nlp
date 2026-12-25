@@ -2,8 +2,8 @@
 
 Pet is a deterministic virtual-pet project built with WDOS Lisp and Expert.
 It provides M0's owned observation/inference/query adapter and M1's seeded model,
-pure physiology and ephemeral editable domains, **not an autonomous pet
-simulation**. World/actions and the console laboratory are later milestones.
+pure physiology and ephemeral editable domains, and the M2 headless simulation.
+The console laboratory remains separate. Survival requires a separate gate.
 
 1. [Getting started](01-getting-started.md) — run a finite reasoning cycle.
 2. [Cognition and ownership](02-cognition.md) — understand observations, goals,
@@ -13,8 +13,10 @@ simulation**. World/actions and the console laboratory are later milestones.
 4. [Model, physiology and instances](04-model-and-instances.md) — seeded integer
    state, controlled tick effects and editable per-pet domain copies.
 
+5. [M2 simulation](05-simulation.md) — public lifecycle, receipts, failure handling and survival checks.
+
 Lisp examples run inside WDOS. Shell commands run on your computer from the
-`lisp-wdos` repository root. `/home` and `/tmp` in Lisp examples are **virtual
+`wdos-nlp` repository root. `/home` and `/tmp` in Lisp examples are **virtual
 WDOS paths**, not the host filesystem.
 
 The [runtime overview](../../pet/README.md) is the short entry point.
