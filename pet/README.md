@@ -2,8 +2,9 @@
 
 **Owned cognition, seeded generation and pure integer physiology.**
 M0's adapter remains unchanged; M1 adds generated data-only models and private
-editable version1 domain instances. There is no autonomous world/action loop,
-habitat or console application yet; this is not survival acceptance.
+editable version1 domain instances. The [M2 headless simulator](../docs/pet/05-simulation.md)
+connects a habitat, actions, observations and decision-making. It has no console
+application. Finite qualification is not survival acceptance.
 The [roadmap](ROADMAP.md) links the specifications and work records.
 
 Read the [Pet guide](../docs/pet/README.md) for getting started, the cognition API
@@ -16,7 +17,7 @@ pure APIs, generation units, ephemeral copies and edit/failure policy.
 Lisp owns world truth and physiology. An observation adapter injects measured
 hunger/energy and perceived food/bed affordances. Expert rules derive needs and
 opportunities, and backward queries support the authored `feed`/`rest` goals.
-The future controller will choose and execute actions; no rule reads sensors,
+The M2 controller selects actions for the executor; no rule reads sensors,
 mutates physiology or invents an observation.
 
 `cognition.lisp` uses **public owned-session APIs with non-retained domain
@@ -82,14 +83,14 @@ Proof identities are transient and rebuilt. Persistent memory/action history
 belongs in the Pet model, not Expert Undo. Initial evidence is certainty1 with
 unspecified source; annotated perception/learning remains later work.
 
-## Tick contract for the future simulator
+## M2 simulation tick contract
 
 Tick zero observes and reasons without metabolic advance. Each later integer tick
 completes due action effects once, advances physiology/world time, observes,
 replaces superseded evidence, reconciles, queries/ranks goals, then starts at most
 one new legal action. New actions take at least one tick. Death stops action
 selection; pause advances no ticks. Metabolic rates, health, age and hysteresis
-are M1 work, not implemented by this adapter.
+are supplied by M1 physiology, not by the M0 adapter.
 
 ## Headless tests
 
@@ -98,6 +99,7 @@ WDOS checkout:
 
 ```sh
 WDOS_ROOT=/absolute/path/to/wdos node tests/pet/run-tests.mjs
+WDOS_ROOT=/absolute/path/to/wdos node tests/pet/run-tests.mjs --vm compiled --suite survival
 WDOS_ROOT=/absolute/path/to/wdos node tests/pet/run-tests.mjs --suite long-run
 WDOS_ROOT=/absolute/path/to/wdos node tests/pet/run-tests.mjs --suite long-run-batch
 ```

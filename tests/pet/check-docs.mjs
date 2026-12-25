@@ -27,3 +27,10 @@ for(const kind of ['schema','rules','facts']) {
   assert.match(text,/^\/\/ /mu,'template commentary required');
 }
 console.log(`Pet documentation: ${links} local links, 14 M1 APIs and three commented templates verified`);
+const simulation=readFileSync(resolve(root,'docs/pet/05-simulation.md'),'utf8');
+for(const [module,apis] of Object.entries({world:['pet-world-create','pet-world-state','pet-world-path'],
+  simulation:['pet-simulation-open','pet-simulation-step!','pet-simulation-state','pet-simulation-close!','call-with-pet-simulation']})) {
+  const source=readFileSync(resolve(root,`pet/${module}.lisp`),'utf8');
+  for(const api of apis){assert.ok(source.includes(`(define (${api} `),api);assert.ok(simulation.includes(api),api);}
+}
+console.log('Pet M2: 8 documented public APIs matched to source');

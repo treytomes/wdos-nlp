@@ -123,7 +123,7 @@ Need symbols are hungry/exhausted in that order only when a generated-subject
 query for `"true"` succeeds. False support alone is not a need. Goal strings are
 sorted/unique feed/rest. Dirty/quarantined/closed reasoning refuses, not an empty
 answer. Initial M1 instance readings remain fixed: pure physiology does not
-implicitly edit the instance. M2 will publish current observations/prior proofs.
+implicitly edit the instance. The separate [M2 simulator](05-simulation.md) publishes current observations and prior needs.
 
 ## Editing policy and failures
 

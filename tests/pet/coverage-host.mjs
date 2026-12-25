@@ -31,7 +31,7 @@ export async function runCoverage(runtime, project, vm) {
   for(const name of ['coverage-instrument.mjs','coverage-host.mjs','run-coverage.mjs','test-coverage-instrument.mjs'])
     sourceHashes['tests/pet/'+name]=createHash('sha256')
       .update(readFileSync(resolve(project,'tests/pet',name))).digest('hex');
-  for(const module of ['model','generation','physiology','instance']) {
+  for(const module of ['model','generation','physiology','world','actions','perception','reasoning','controller','effects','simulation','instance']) {
     const path=`/home/pet/${module}.lisp`,filename=`pet/${module}.lisp`;
     const result=instrumentCoverage(files[path],filename,readSource,points.length);
     files[path]=result.source;points.push(...result.points);
@@ -41,7 +41,7 @@ export async function runCoverage(runtime, project, vm) {
     ...COG_LIBRARY.map(path=>['/'+path,readFileSync(resolve(runtime,path),'utf8')]),
     ...Object.entries(files)];
   const covered=new Set(),runs=[];
-  for(const [suite,expected] of [['generation',25],['physiology',30],['instance',47],['instance-fault',31]]) {
+  for(const [suite,expected] of [['generation',25],['physiology',30],['world',33],['actions',73],['perception',44],['reasoning',73],['controller',79],['simulation',73],['simulation-fault',64],['instance',47],['instance-fault',31]]) {
     const testPath=`/home/tests/pet/test-${suite}.lisp`,original=files[testPath];
     const parsed=readSource(original),chars=Array.from(original);
     assert.equal(parsed.error,null);
@@ -89,7 +89,7 @@ export async function runCoverage(runtime, project, vm) {
       'no branch coverage; no host JS coverage; unchanged VM limits'],
     covered:covered.size,total:points.length,
     percent:Math.round(10000*covered.size/points.length)/100,exclusions,runs,
-    files:['model','generation','physiology','instance'].map(module=>{
+    files:['model','generation','physiology','world','actions','perception','reasoning','controller','effects','simulation','instance'].map(module=>{
       const filename=`pet/${module}.lisp`,entries=points.filter(point=>point.filename===filename);
       return {filename,covered:entries.filter(point=>covered.has(point.id)).length,total:entries.length,
         uncovered:entries.filter(point=>!covered.has(point.id)).map(point=>point.line).sort((a,b)=>a-b)};

@@ -1,12 +1,12 @@
 # Getting started
 
-Pet currently answers a narrow question: which authored goals are supported by
+The M0 example answers a narrow question: which authored goals are supported by
 the pet's measured hunger/energy and observed food/bed affordances?
-It does not yet eat, sleep, move or advance physiology.
+For actions and physiology use the [M2 simulator](05-simulation.md) in a separate fresh VM.
 
 ## Prepare a fresh VM
 
-Use a compatible WDOS checkout and mount the **whole `lisp-wdos` repository**
+Use a compatible WDOS checkout and mount the **whole `wdos-nlp` repository**
 at virtual `/home`. Pet's relative imports need `nlp/expert/` alongside `pet/`;
 mounting only the `pet` folder is insufficient.
 
