@@ -110,7 +110,10 @@
             (else (progress "Loading text adapter") (require "app/stream.lisp")))
             (when (and eliza-app-topics? (memq eliza-app-profile '(original baseline)))
              (progress "Loading explicit Expert topic memory and controls")
-             (require "integrations/topics-chat.lisp")
+             ;; Keep the renderer out of plain CLI and panel-only sessions.
+             (if (and eliza-app-chat? console?)
+                 (require "integrations/topics-chat.lisp")
+                 (begin (require "app/stream.lisp") (require "integrations/topics.lisp")))
              (set! topics (make-eliza-topics session))
              (eliza-topics-enable! topics))
            (progress "Ready")

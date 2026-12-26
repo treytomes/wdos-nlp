@@ -1,0 +1,55 @@
+{
+  "issue": "treytomes/wdos-nlp#38",
+  "baseCommit": "2e9bb645a89bb37f66ea8ecd34fa7e16dcc31a77",
+  "snapshotSha256": "5a8f74bef206e5162efde23f7dc4151406df93acbf7ff36d449eb8b7972b2de2",
+  "changes": [
+    {
+      "path": "nlp/eliza/app/stream.lisp",
+      "previousSha256": "60c53b26a6e922519baaa8db9a6140ca0a9d1a3476b545d3873496566a428e90",
+      "bytes": 4972,
+      "sha256": "a33709ef665ab9e4cb6499f508beaa7a5bfa01bf1a964e310e96c35ebb2cd098"
+    },
+    {
+      "path": "nlp/eliza/init.lisp",
+      "previousSha256": "b2400a9b0c188afe8fca84f252c0002595da5a03725a6feac34e4a0e1abfd348",
+      "bytes": 9647,
+      "sha256": "6ed5428753d0e9ed701ca64a96ca35d2833285bf71cc6a3e94202a64c3f7701a"
+    },
+    {
+      "path": "nlp/eliza/integrations/response-chat.lisp",
+      "previousSha256": "d3ac65184b9a8c428773b64b6a4ed7782512eb6de40702c926695f6f54dbcbe7",
+      "bytes": 9204,
+      "sha256": "aaae23c21edc7cb05a853eb1abddb58a2b393cea56c2af261bcfe09caf04a2cb"
+    },
+    {
+      "path": "nlp/eliza/integrations/topics-chat.lisp",
+      "previousSha256": "7cccf29cda9626cc39f4c4f9c1523d3cc4e41cfb15477faae383ce3e72557aa8",
+      "bytes": 7310,
+      "sha256": "0f3f71459d5e065d44c7ebc9ca7fb07e95356d8cc59a0b43ca017fb93fe2fd83"
+    },
+    {
+      "path": "nlp/eliza/integrations/topics.lisp",
+      "previousSha256": "585363f6c69582efb18a46f8d8b4c7cf087d4113e6f37145f8b127584fd3d9e4",
+      "bytes": 43354,
+      "sha256": "df7bdf9625ad2f34b31f287b5a3da2aac20fb89cc805839a4e8ff94e99139be2"
+    },
+    {
+      "path": "tests/eliza/run-eliza-baseline-tests.mjs",
+      "previousSha256": "dae65a7087ee4a45c94ecaa82855f30eaf7386943d5a83ef935738da64a1f085",
+      "bytes": 10937,
+      "sha256": "a79b8fff77c965fa4370307d84f78ffa99a4109bf7fd523d346e7d742925b1db"
+    },
+    {
+      "path": "tests/eliza/run-eliza-topics-tests.mjs",
+      "previousSha256": "c5d1cb4ef03ce8c96b10de3887e96aabb4b79248aec7b6eed4d20b1cebf1099c",
+      "bytes": 6762,
+      "sha256": "df5065cf1abca526368ad56b973626782f51e8ce836fc53b12fd5ee2e751ad01"
+    },
+    {
+      "path": "tests/eliza/topics.lisp",
+      "previousSha256": "c666b9abc3b3b124af92ed3471697f4d71a05b52d71bd1168947f69316d62c25",
+      "bytes": 23161,
+      "sha256": "6ef11d092be7a897473963702ce7cb06530979cd67884ed188727789c55fc0f4"
+    }
+  ]
+}

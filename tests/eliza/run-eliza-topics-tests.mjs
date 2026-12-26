@@ -50,7 +50,10 @@ for(const compiled of cliOnly?[]:[false,true]) {
     '(with-input-from-file "/home/empty-topics.txt" (lambda () (run-file "/home/nlp/eliza/topics-unsupported.lisp")))',
     '(unless (guard (e ((error-object? e) #t)) make-eliza-topics #f) (error "unsupported startup attached topic policy"))',
     '(unless (guard (e ((error-object? e) #t)) vader-polarity-scores #f) (error "disabled startup loaded VADER"))',
-    '(run-file "/home/nlp/eliza/tests/topics.lisp")',
+    // Same VM, independent sessions. Each datum keeps the original budget.
+    '(load "/home/nlp/eliza/tests/topics.lisp")',
+    '(define topics-first-count (topics-first))',
+    '(topics-second topics-first-count)',
     '(eliza-topics-benchmark)',
     '(run-file "/home/nlp/eliza/examples/topics.lisp")',
   ],{compiled,vfs:root,files,lib:true});

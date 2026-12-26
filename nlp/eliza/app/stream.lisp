@@ -59,3 +59,22 @@ This adapter installs no custom keyboard handler."
                                       (eliza-reply session source))) (newline))))))
                (unless quit? (loop)))))))
     (if #f #f)))
+
+;;; The caller supplies an enabled topic adapter. Importing the stream alone
+;;; must not start a reader or import topic policy, Expert or graphical Chat.
+(define (eliza-topics-stream-run adapter)
+  "Existing stream loop with the same bounded controls; no competing input owner."
+  (%eliza-topics-check adapter)
+   (let ((controls (and (eq? (eliza-profile-id (eliza-session-profile (eliza-topics-session adapter))) 'baseline)
+                        (guard (e ((error-object? e) #f)) (make-eliza-baseline-controls (eliza-topics-session adapter))))))
+   (parameterize
+    ((%eliza-stream-command-handler
+      (lambda (session text)
+         (and (eq? session (eliza-topics-session adapter))
+           (or (eliza-topics-command! adapter text)
+               (and controls (eliza-baseline-control! controls text))))))
+     (%eliza-stream-reply-handler
+       (lambda (session text)
+         (unless (eq? session (eliza-topics-session adapter)) (%eliza-topics-error "foreign stream submission"))
+         (eliza-topics-reply adapter text))))
+     (eliza-run (eliza-topics-session adapter)))))

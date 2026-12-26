@@ -1,72 +1,13 @@
-;;; Controls/facades on the existing Chat/workbench and stream loops.
+;;; Chat facade. Preserve the direct import contract for existing callers.
 (require "topics.lisp")
 (require "../app/stream.lisp")
 (unless (guard (e ((error-object? e) #f)) (procedure? eliza-chat-resume!))
-  (require "../app/chat.lisp"))
-(define (eliza-topics-decision-lines adapter)
-  (let ((d (eliza-topics-decision adapter)))
-    (if (not d) (list "No retained topic decision.")
-      (list (string-append "Topics: " (symbol->string (%eliza-topic-get d 'reason))
-        (if (%eliza-topic-get d 'selected-id) (string-append " / " (%eliza-topic-get d 'selected-id)) "")
-        (if (%eliza-topic-get d 'source-id) (string-append " / source " (%eliza-topic-get d 'source-id)) ""))
-        "Expert proves record eligibility; the authored relevance policy selects a reminder."
-        "Stored reports are not verified world facts; no sentiment supplies recall authority."))))
-(define (eliza-topics-command! adapter text)
-  "Recognize /topics controls; return a notice or#f. Never submit/score a command."
-  (let* ((parts (filter (lambda (s) (not (string=? s ""))) (string-split (string-trim text) #\space)))
-         (name (and (pair? parts) (string-downcase (car parts)))))
-    (and (equal? name "/topics")
-      (let ((verb (if (null? (cdr parts)) "status" (string-downcase (cadr parts))))
-            (id (and (>= (length parts) 3) (caddr parts))))
-        (%eliza-topics-check adapter)
-        (cond
-          ((member verb '("on" "off" "status" "why" "list" "clear" "recover"))
-           (unless (<= (length parts) 2) (%eliza-topics-error "unexpected command arguments"))
-           (cond
-              ((string=? verb "on") (eliza-topics-enable! adapter) "Structured topics on; matched rules still take precedence.")
-             ((string=? verb "off") (eliza-topics-disable! adapter) "Structured topics off and cleared; legacy FIFO resumes.")
-             ((string=? verb "clear") (eliza-topics-clear! adapter) "Structured topics cleared; conversation/scoring unchanged.")
-             ((string=? verb "recover") (eliza-topics-recover! adapter) "Backend explicitly rebuilt from published topics; no replay/scoring.")
-             ((string=? verb "why") (car (eliza-topics-decision-lines adapter)))
-             ((string=? verb "list")
-              (let ((records (eliza-topics-inspect adapter)))
-                (if (null? records) "No structured topics."
-                  (string-join (map (lambda (r) (string-append (%eliza-topic-get r 'id) ":"
-                    (%eliza-topic-get r 'label) " [" (symbol->string (%eliza-topic-get r 'status))
-                    "/" (symbol->string (%eliza-topic-get r 'recall-state)) "]")) records) "; "))))
-             (else (string-append "Structured topics " (if (%eliza-topics-enabled adapter) "on" "off")
-                       "; count " (number->string (length (%eliza-topics-records adapter))) "."))))
-          ((member verb '("forget" "confirm" "resume" "intent" "show"))
-           (unless (= (length parts) 3) (%eliza-topics-error "one topic id/intent required"))
-           (cond
-             ((string=? verb "show")
-              (let ((r (%eliza-topic-find (eliza-topics-inspect adapter) id)))
-                (unless r (%eliza-topics-error "unknown topic id"))
-                (string-append "Topic " id " | " (%eliza-topic-get r 'label) " | "
-                  (symbol->string (%eliza-topic-get r 'kind)) "/" (symbol->string (%eliza-topic-get r 'status))
-                  "/" (symbol->string (%eliza-topic-get r 'recall-state))
-                  "\nContent: " (%eliza-topic-get r 'content)
-                  "\nOrigin: " (%eliza-topic-get r 'source-id) " | "
-                  (symbol->string (%eliza-topic-get r 'extraction-rule))
-                  " | created " (number->string (%eliza-topic-get r 'created-turn))
-                  ", mentioned " (number->string (%eliza-topic-get r 'last-mentioned))
-                  "\nExcerpt: " (%eliza-topic-get r 'source-excerpt)
-                  "\nConfirmed: " (or (%eliza-topic-get r 'confirmed-by) "-")
-                  " | superseded by " (or (%eliza-topic-get r 'superseded-by) "-"))))
-             ((string=? verb "forget") (eliza-topics-forget! adapter id) "Topic forgotten; copies already returned are not securely erased.")
-             ((string=? verb "confirm") (eliza-topics-confirm! adapter id) "Explicit confirmation recorded; no scoring.")
-             ((string=? verb "resume") (eliza-topics-resume-topic! adapter id) "Topic selected for the next accepted turn; useful rules/tasks still win.")
-             (else
-               (let ((intent (find (lambda (s) (string=? id (symbol->string s)))
-                               '(unspecified debugging factual-answer continue clarify))))
-                 (unless intent (%eliza-topics-error "unsupported intent"))
-                 (eliza-topics-intent! adapter intent)
-                 "Explicit next-turn intent recorded; no scoring."))))
-          ((string=? verb "correct")
-           (unless (>= (length parts) 4) (%eliza-topics-error "use /topics correct ID explicit-statement"))
-           (eliza-topics-correct! adapter id (string-join (cdddr parts) " "))
-           "Correction superseded the old topic; inspect /topics list for its new id.")
-          (else (%eliza-topics-error "use /topics on/off/status/list/show/why/forget/confirm/correct/resume/clear/recover/intent")))))))
+  ;; Finite command callers can explicitly request state and dispatch only.
+  ;; Direct imports retain the full Chat facade. Never catch a failed import.
+  (let ((mode (guard (e ((error-object? e) #f)) %eliza-command-only?)))
+    (if (and (procedure? mode) (eq? (mode) #t))
+        (require "../app/chat-model.lisp")
+        (require "../app/chat.lisp"))))
 (define (eliza-topics-chat-inspect adapter chat)
   "Copied records plus stable-id availability; history eviction never rebinds an origin."
   (%eliza-chat-check chat)
@@ -165,19 +106,3 @@
   (%eliza-topics-with-chat adapter chat
     (lambda () (apply eliza-chat-resume! (append (list chat) flags))))
   (if #f #f))
-(define (eliza-topics-stream-run adapter)
-  "Existing stream loop with the same bounded controls; no competing input owner."
-  (%eliza-topics-check adapter)
-   (let ((controls (and (eq? (eliza-profile-id (eliza-session-profile (eliza-topics-session adapter))) 'baseline)
-                        (guard (e ((error-object? e) #f)) (make-eliza-baseline-controls (eliza-topics-session adapter))))))
-   (parameterize
-    ((%eliza-stream-command-handler
-      (lambda (session text)
-         (and (eq? session (eliza-topics-session adapter))
-           (or (eliza-topics-command! adapter text)
-               (and controls (eliza-baseline-control! controls text))))))
-     (%eliza-stream-reply-handler
-       (lambda (session text)
-         (unless (eq? session (eliza-topics-session adapter)) (%eliza-topics-error "foreign stream submission"))
-         (eliza-topics-reply adapter text))))
-     (eliza-run (eliza-topics-session adapter)))))
