@@ -32,7 +32,11 @@ for(const compiled of [false,true]){
   }
   for(const d of [...dirs].sort((a,b)=>a.length-b.length))root.mkdir(d);
   const suites=['baseline','baseline-personality','baseline-conversation','parry','emotion','coherence','response-policy','personality','topics','profiles','core'];
-  const output=await typeLines(suites.map(n=>`(run-file "/home/nlp/eliza/tests/${n}.lisp")`),
+  const output=await typeLines(suites.flatMap(n=>n==='topics'?[
+    '(load "/home/nlp/eliza/tests/topics.lisp")',
+    '(define topics-first-count (topics-first))',
+    '(topics-second topics-first-count)',
+  ]:[`(run-file "/home/nlp/eliza/tests/${n}.lisp")`]),
     {compiled,vfs:root,files,lib:true});
   assert.ok(!/error:|FAIL/u.test(output),output);
   for(const label of ['baseline','baseline personality','conversation','PARRY','emotion','coherence','response policy','personality','topics','profiles'])

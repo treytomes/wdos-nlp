@@ -4,7 +4,12 @@
 (unless (guard (e ((error-object? e) #f)) (procedure? eliza-enable-response-policy!))
   (require "response-policy.lisp"))
 (unless (guard (e ((error-object? e) #f)) (procedure? eliza-chat-resume!))
-  (require "../app/chat.lisp"))
+  ;; Finite command callers can explicitly request state and dispatch only.
+  ;; Direct imports retain the full Chat facade. Never catch a failed import.
+  (let ((mode (guard (e ((error-object? e) #f)) %eliza-command-only?)))
+    (if (and (procedure? mode) (eq? (mode) #t))
+        (require "../app/chat-model.lisp")
+        (require "../app/chat.lisp"))))
 
 (define (eliza-response-selection-lines session)
   "(eliza-response-selection-lines session) -- inspect actual last selected reply
