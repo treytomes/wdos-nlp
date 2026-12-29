@@ -1,0 +1,161 @@
+PASS  date, time and datetime are field types
+##TEST {"name":"date, time and datetime are field types","status":"pass","file":"temporal.ms","line":20}
+PASS  a calendar date fits
+##TEST {"name":"a calendar date fits","status":"pass","file":"temporal.ms","line":21}
+PASS  a date is not a value list
+##TEST {"name":"a date is not a value list","status":"pass","file":"temporal.ms","line":23}
+PASS  a day the calendar does not have is refused
+##TEST {"name":"a day the calendar does not have is refused","status":"pass","file":"temporal.ms","line":26}
+PASS  a date written another way is refused
+##TEST {"name":"a date written another way is refused","status":"pass","file":"temporal.ms","line":29}
+PASS  a clock time fits
+##TEST {"name":"a clock time fits","status":"pass","file":"temporal.ms","line":32}
+PASS  a time is written to the second
+##TEST {"name":"a time is written to the second","status":"pass","file":"temporal.ms","line":34}
+PASS  there is no minute 60
+##TEST {"name":"there is no minute 60","status":"pass","file":"temporal.ms","line":37}
+PASS  a date and a time together fit a datetime
+##TEST {"name":"a date and a time together fit a datetime","status":"pass","file":"temporal.ms","line":40}
+PASS  a date alone is not a datetime
+##TEST {"name":"a date alone is not a datetime","status":"pass","file":"temporal.ms","line":42}
+PASS  unique(...) wraps a date as it wraps any type
+##TEST {"name":"unique(...) wraps a date as it wraps any type","status":"pass","file":"temporal.ms","line":45}
+PASS  a date without its day is not one a fact stores
+##TEST {"name":"a date without its day is not one a fact stores","status":"pass","file":"temporal.ms","line":49}
+PASS  a fitting text is read into a DateTime
+##TEST {"name":"a fitting text is read into a DateTime","status":"pass","file":"temporal.ms","line":57}
+PASS  it keeps its shape and its parts
+##TEST {"name":"it keeps its shape and its parts","status":"pass","file":"temporal.ms","line":58}
+PASS  it formats itself in the type's form
+##TEST {"name":"it formats itself in the type's form","status":"pass","file":"temporal.ms","line":61}
+PASS  and in any format asked for
+##TEST {"name":"and in any format asked for","status":"pass","file":"temporal.ms","line":62}
+PASS  it moves by seconds
+##TEST {"name":"it moves by seconds","status":"pass","file":"temporal.ms","line":63}
+PASS  a time moves around midnight
+##TEST {"name":"a time moves around midnight","status":"pass","file":"temporal.ms","line":64}
+PASS  a date before 1970 keeps the shape it was written in
+##TEST {"name":"a date before 1970 keeps the shape it was written in","status":"pass","file":"temporal.ms","line":69}
+PASS  an older date moves by seconds
+##TEST {"name":"an older date moves by seconds","status":"pass","file":"temporal.ms","line":70}
+PASS  a step back over 1970 does not stop at it
+##TEST {"name":"a step back over 1970 does not stop at it","status":"pass","file":"temporal.ms","line":71}
+PASS  and the two sides order by their dates
+##TEST {"name":"and the two sides order by their dates","status":"pass","file":"temporal.ms","line":73}
+PASS  an old datetime keeps its day and its clock
+##TEST {"name":"an old datetime keeps its day and its clock","status":"pass","file":"temporal.ms","line":80}
+PASS  the last second of 1969 crosses into the host's year
+##TEST {"name":"the last second of 1969 crosses into the host's year","status":"pass","file":"temporal.ms","line":82}
+PASS  and the first second of 1970 steps back out of it
+##TEST {"name":"and the first second of 1970 steps back out of it","status":"pass","file":"temporal.ms","line":84}
+PASS  an older datetime moves by seconds where it stands
+##TEST {"name":"an older datetime moves by seconds where it stands","status":"pass","file":"temporal.ms","line":86}
+PASS  it orders against its own kind
+##TEST {"name":"it orders against its own kind","status":"pass","file":"temporal.ms","line":88}
+PASS  a bare time has no date
+##TEST {"name":"a bare time has no date","status":"pass","file":"temporal.ms","line":91}
+PASS  a datetime is written with a space, not a T
+##TEST {"name":"a datetime is written with a space, not a T","status":"pass","file":"temporal.ms","line":93}
+PASS  another kind is not compared
+##TEST {"name":"another kind is not compared","status":"pass","file":"temporal.ms","line":95}
+PASS  the kind is read off the text
+##TEST {"name":"the kind is read off the text","status":"pass","file":"temporal.ms","line":96}
+PASS  a text of no kind is refused
+##TEST {"name":"a text of no kind is refused","status":"pass","file":"temporal.ms","line":98}
+PASS  a date written to the month is read as its first day
+##TEST {"name":"a date written to the month is read as its first day","status":"pass","file":"temporal.ms","line":104}
+PASS  and prints in the calendar's full shape
+##TEST {"name":"and prints in the calendar's full shape","status":"pass","file":"temporal.ms","line":107}
+PASS  it is the same value the full date is
+##TEST {"name":"it is the same value the full date is","status":"pass","file":"temporal.ms","line":108}
+PASS  a month the year does not have is refused
+##TEST {"name":"a month the year does not have is refused","status":"pass","file":"temporal.ms","line":110}
+PASS  a year of three digits is not a date
+##TEST {"name":"a year of three digits is not a date","status":"pass","file":"temporal.ms","line":111}
+PASS  a clock time without its seconds reads from the minute's start
+##TEST {"name":"a clock time without its seconds reads from the minute's start","status":"pass","file":"temporal.ms","line":113}
+PASS  there is still no minute 60
+##TEST {"name":"there is still no minute 60","status":"pass","file":"temporal.ms","line":116}
+PASS  a datetime reads with a short clock
+##TEST {"name":"a datetime reads with a short clock","status":"pass","file":"temporal.ms","line":117}
+PASS  and with a short date
+##TEST {"name":"and with a short date","status":"pass","file":"temporal.ms","line":119}
+PASS  or with both short
+##TEST {"name":"or with both short","status":"pass","file":"temporal.ms","line":121}
+PASS  a short text moved by seconds prints the full shape
+##TEST {"name":"a short text moved by seconds prints the full shape","status":"pass","file":"temporal.ms","line":123}
+PASS  space around a value is not part of it
+##TEST {"name":"space around a value is not part of it","status":"pass","file":"temporal.ms","line":128}
+PASS  but a fact does not store that padding
+##TEST {"name":"but a fact does not store that padding","status":"pass","file":"temporal.ms","line":130}
+PASS  a month and a day may be one digit
+##TEST {"name":"a month and a day may be one digit","status":"pass","file":"temporal.ms","line":137}
+PASS  a month on its own may be one digit
+##TEST {"name":"a month on its own may be one digit","status":"pass","file":"temporal.ms","line":140}
+PASS  so may an hour
+##TEST {"name":"so may an hour","status":"pass","file":"temporal.ms","line":142}
+PASS  and an hour of one digit reads in a datetime
+##TEST {"name":"and an hour of one digit reads in a datetime","status":"pass","file":"temporal.ms","line":143}
+PASS  a part wider than its shape is still refused
+##TEST {"name":"a part wider than its shape is still refused","status":"pass","file":"temporal.ms","line":145}
+PASS  a minute is still two digits
+##TEST {"name":"a minute is still two digits","status":"pass","file":"temporal.ms","line":147}
+PASS  a short spelling is still not one a fact stores
+##TEST {"name":"a short spelling is still not one a fact stores","status":"pass","file":"temporal.ms","line":148}
+PASS  a span between two values is a TimeSpan
+##TEST {"name":"a span between two values is a TimeSpan","status":"pass","file":"temporal.ms","line":157}
+PASS  it counts the seconds between them
+##TEST {"name":"it counts the seconds between them","status":"pass","file":"temporal.ms","line":158}
+PASS  and reads as a duration
+##TEST {"name":"and reads as a duration","status":"pass","file":"temporal.ms","line":160}
+PASS  a date's span counts whole days
+##TEST {"name":"a date's span counts whole days","status":"pass","file":"temporal.ms","line":162}
+PASS  a month of dates is whole days across a daylight-saving step
+##TEST {"name":"a month of dates is whole days across a daylight-saving step","status":"pass","file":"temporal.ms","line":167}
+PASS  the same span the other way is negative
+##TEST {"name":"the same span the other way is negative","status":"pass","file":"temporal.ms","line":169}
+PASS  whole units round toward zero
+##TEST {"name":"whole units round toward zero","status":"pass","file":"temporal.ms","line":172}
+PASS  only one kind is measured
+##TEST {"name":"only one kind is measured","status":"pass","file":"temporal.ms","line":175}
+PASS  a span is between values, not text
+##TEST {"name":"a span is between values, not text","status":"pass","file":"temporal.ms","line":178}
+PASS  a span reads from two values in brackets
+##TEST {"name":"a span reads from two values in brackets","status":"pass","file":"temporal.ms","line":184}
+PASS  the later value may come first, and the span is negative
+##TEST {"name":"the later value may come first, and the span is negative","status":"pass","file":"temporal.ms","line":186}
+PASS  the values inside may be written short
+##TEST {"name":"the values inside may be written short","status":"pass","file":"temporal.ms","line":188}
+PASS  a month to a month counts the days between them
+##TEST {"name":"a month to a month counts the days between them","status":"pass","file":"temporal.ms","line":190}
+PASS  a span with no brackets is refused
+##TEST {"name":"a span with no brackets is refused","status":"pass","file":"temporal.ms","line":192}
+PASS  a span needs both values
+##TEST {"name":"a span needs both values","status":"pass","file":"temporal.ms","line":194}
+PASS  and needs a comma between them
+##TEST {"name":"and needs a comma between them","status":"pass","file":"temporal.ms","line":195}
+PASS  a span of two kinds is refused
+##TEST {"name":"a span of two kinds is refused","status":"pass","file":"temporal.ms","line":197}
+PASS  a span keeps its two ends
+##TEST {"name":"a span keeps its two ends","status":"pass","file":"temporal.ms","line":203}
+PASS  a value gathered from text keeps them too
+##TEST {"name":"a value gathered from text keeps them too","status":"pass","file":"temporal.ms","line":205}
+PASS  a value between the ends is inside
+##TEST {"name":"a value between the ends is inside","status":"pass","file":"temporal.ms","line":207}
+PASS  both ends are inside
+##TEST {"name":"both ends are inside","status":"pass","file":"temporal.ms","line":209}
+PASS  a value outside either end is not
+##TEST {"name":"a value outside either end is not","status":"pass","file":"temporal.ms","line":210}
+PASS  the same span written the other way round holds the same instants
+##TEST {"name":"the same span written the other way round holds the same instants","status":"pass","file":"temporal.ms","line":213}
+PASS  a span of dates holds a day between them and their last day
+##TEST {"name":"a span of dates holds a day between them and their last day","status":"pass","file":"temporal.ms","line":216}
+PASS  a value of another kind is not asked about
+##TEST {"name":"a value of another kind is not asked about","status":"pass","file":"temporal.ms","line":220}
+PASS  nor is a text
+##TEST {"name":"nor is a text","status":"pass","file":"temporal.ms","line":222}
+PASS  a value that does not read is what the span says is wrong
+##TEST {"name":"a value that does not read is what the span says is wrong","status":"pass","file":"temporal.ms","line":223}
+
+79 passed, 0 failed
+##END {"passed":79,"failed":0,"skipped":0}

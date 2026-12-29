@@ -1,0 +1,151 @@
+{
+  "date": "2026-12-17",
+  "scope": "Exact bounded expert candidate indexing; no general tabling, runtime/compiler changes, budget increases or physical native certification.",
+  "runtime": {
+    "runtimeSHA256": "e76b1ce568e1661fed8315a08c173372597dec9b89d1bc04fc58046ac7ec1a05",
+    "compilerSHA256": "8719ccb178b37dafc2a5c2356b3d0a7b8b830398edcd3d137bf05ca59e1c53ae",
+    "interpreterSHA256": "0bef98efa13f99471355583489f6ef911c58346c755e44522c8a87304a9461c8",
+    "node": "v25.8.2",
+    "note": "Same adjacent working-tree runtime before/after, never edited by this work; Linux x64 host high-water RSS is not Lisp allocation."
+  },
+  "engineSHA256": {
+    "backward-chaining.lisp": "16fe796650b431983e850f03751c2886b2c2d25834e70ac7c0a6ce4116d8565e",
+    "forward-chaining.lisp": "ac06dd0e2cebb136c8f6f171871cb8e4dce62c1510265d06fa2bf9501c497b5e",
+    "domain/goals.lisp": "ee8ccc9d4b889628bf17a206f24a923801d58b04d5c1f0199bd9cf6b3b30dd05"
+  },
+  "bounds": {
+    "reteOldProvenanceInputsAlphaEach": 65536,
+    "predicateSourceEntries": 4096,
+    "predicateMergedEntriesTotalPerSource": 4096,
+    "finalExactScalarDedupKeys": 4096,
+    "overflow": "Full original matching/comparison fallback, never a new refusal or answer cap",
+    "ownership": "Update-local Rete tables, outer-query-local candidate tables, final-call-local exact result keys; no persistent index or image authority promise"
+  },
+  "before": {
+    "snapshot": "/tmp/opencode/expert-index-before-em3G6V",
+    "capture": "/tmp/opencode/expert-benchmark-j98KiQ",
+    "command": "WDOS_ROOT=/home/trey/projects/wdos node dev/nlp/expert/benchmark.mjs",
+    "status": 1,
+    "pass": 17,
+    "total": 20,
+    "failures": ["reference/rete-16 datum budget", "reference/rete-24 datum budget", "compiled/rete-24 transcript60s"],
+    "reference": {"fullRuleQueryMs":3271,"recursive16Ms":null,"recursive24Ms":null},
+    "compiled": {"fullRuleQueryMs":5306,"recursive16Ms":4493,"recursive24Ms":null},
+    "note": "Initial missing WDOS_ROOT ENOENT retained separately; no workload ran in that refused invocation. Failed recursive timings are unavailable, not synthesized."
+  },
+  "intermediateAfter": [
+    {"capture":"/tmp/opencode/expert-benchmark-NJkw73","status":0,"pass":20,"total":20,"note":"Before bounded merged-cache refinement and scalar result dedup"},
+    {"capture":"/tmp/opencode/expert-benchmark-xVOPS1","status":0,"pass":20,"total":20,"note":"Before scalar result dedup"}
+  ],
+  "finalBenchmark": {
+    "command": "node dev/nlp/expert/benchmark.mjs",
+    "capture": "/tmp/opencode/expert-benchmark-YufAjN",
+    "status": 0,
+    "pass": 20,
+    "total": 20,
+    "sourceRuntimeSHAUnchanged": true,
+    "reference": {
+      "fullRulePhasesMs":[523,3494,1748],
+      "recursive16PhasesMs":[2,32,27,693,7],
+      "recursive24PhasesMs":[4,38,34,3671,11],
+      "fullRuleWallMs":6278,
+      "recursive24WallMs":4222,
+      "fullRuleMaxRSSKiB":252116,
+      "recursive24MaxRSSKiB":246196
+    },
+    "compiled": {
+      "fullRulePhasesMs":[151,3768,5191],
+      "recursive16PhasesMs":[1,14,12,509,14],
+      "recursive24PhasesMs":[1,19,28,3104,14],
+      "fullRuleWallMs":15746,
+      "recursive24WallMs":10063,
+      "fullRuleMaxRSSKiB":381812,
+      "recursive24MaxRSSKiB":379304
+    },
+    "note": "All20 records/status/stdout/stderr and metadata retained. Small/control timing regressions and host variation are documented; no statistically robust or physical performance claim."
+  },
+  "profiling": {
+    "command": "node dev/nlp/expert/profile-indexing.mjs [--snapshot PATH] [--workload g2-full-rule]",
+    "beforeReteCapture":"/tmp/opencode/expert-structural-profile-PtvIfa",
+    "afterReteCapture":"/tmp/opencode/expert-structural-profile-m9L4s6",
+    "beforeQueryCapture":"/tmp/opencode/expert-structural-profile-XXsmww",
+    "finalQueryCapture":"/tmp/opencode/expert-structural-profile-NGFxGH",
+    "bothVMsAgree": true,
+    "recursive8": {
+      "pairLookups":[1648,1648],
+      "legacyLinearPairComparisons":[206976,0],
+      "membershipLookups":[2688,1400],
+      "legacyLinearMembershipComparisons":[25200,0],
+      "hashDefaultReads":[3956,8342],
+      "hashWrites":[72,1704],
+      "hashContains":[892,2236],
+      "normalizations":[44,44],
+      "normalizationInputCells":[172,172]
+    },
+    "fullRuleQueryOnly": {
+      "walkCalls":[145754,148685],
+      "supportAdds":[4080,4080],
+      "supportInputCells":[89430,89430],
+      "finalDedupInputs":[1100,1100],
+      "finalDedupValueComparisons":[132650,0],
+      "hashDefaultReads":[12720,14026],
+      "hashWrites":[10961,11433],
+      "hashContains":[10961,2084]
+    },
+    "note": "Targeted actual legacy/value comparisons and public hash API calls, not all VM internal hashing/equality. Input cells are not allocated bytes. Diagnostic equality wrapper explicitly recognized as unchanged pure original comparison; real overrides still fall back."
+  },
+  "diagnostics": {
+    "capture":"/tmp/opencode/expert-benchmark-2YU6n2",
+    "status":0,"pass":2,"total":2,
+    "bothVMQueryCounters":{"calls":10961,"memoHits":0,"ruleCandidates":2930,"freshenings":2930,"fullFactAttempts":44060,"metadataReads":4080,"visitedRejects":0,"memoAfterCleanup":0},
+    "beforeRuleCandidates":52758,
+    "retainedForwardReteJoins":2462,
+    "note":"Forward reported/reset first; instrumented timing is not a speed comparison."
+  },
+  "validation": {
+    "command":"node dev/nlp/expert/validate-indexing.mjs",
+    "capture":"/tmp/opencode/expert-index-validation-A7CR42",
+    "status":0,
+    "checks":7020,
+    "isolatedRuns":70,
+    "lispChecksPerVM":3481,
+    "consoleChecksPerVM":16,
+    "compiledCLIChecks":14,
+    "compiledG3Checks":12,
+    "newIndexingChecksPerVM":120,
+    "preservedPreviousChecks":6780,
+    "preservedMappedSourceAssertionsPerVM":752,
+    "inventoriedInputs":116,
+    "SHAUnchanged":true,
+    "wallMs":417234,
+    "note":"Before/after SHA inventories cover package/tool/runtime inputs. This evidence JSON is an output written after validation, not an inference input. G1/G3/G4 and the earlier failed/passing evidence remain unchanged."
+  },
+  "staged": {
+    "command":"node dev/nlp/expert/stage-g2.mjs",
+    "capture":"/tmp/opencode/expert-g2-stage-TBsGt6",
+    "status":0,
+    "checks":582,
+    "workloads":6,
+    "manifestFiles":105,
+    "fullRuleCapture":"/tmp/opencode/expert-benchmark-Z3KmXO",
+    "recursive16Capture":"/tmp/opencode/expert-benchmark-ll9L1R",
+    "recursive24Capture":"/tmp/opencode/expert-benchmark-TCGdzF",
+    "sourceRuntimeSHAUnchanged":true,
+    "reference":{"fullRulePhasesMs":[453,2594,1262],"recursive16PhasesMs":[1,21,14,533,5],"recursive24PhasesMs":[1,23,24,2679,8],"fullRuleMaxRSSKiB":251540,"recursive24MaxRSSKiB":245952},
+    "compiled":{"fullRulePhasesMs":[144,3462,4760],"recursive16PhasesMs":[1,11,15,476,9],"recursive24PhasesMs":[1,15,24,2703,10],"fullRuleMaxRSSKiB":384216,"recursive24MaxRSSKiB":376004},
+    "note":"Focused fresh source-free validation, not a new full7020 staged run. Only staged package/tools/fixtures and external WDOS_ROOT; no original source, personal init/images, peers, network or Git checkout dependency."
+  },
+  "finalCodeTwoSampleRangesMs": {
+    "samples":"Final full20 run plus source-free staged key-workload repetition; two samples are not a statistical certification",
+    "reference":{"fullRule":[1262,1748],"recursive16":[533,693],"recursive24":[2679,3671]},
+    "compiled":{"fullRule":[4760,5191],"recursive16":[476,509],"recursive24":[2703,3104]}
+  },
+  "staticChecks": {
+    "actualReaderPackageFiles":68,
+    "actualReaderDiagnosticFiles":1,
+    "nodeSyntaxTools":7,
+    "selectorRefusals":7,
+    "scopedWhitespace":"pass",
+    "note":"No VM bootstrap or source fixture regeneration"
+  }
+}

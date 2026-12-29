@@ -1,0 +1,57 @@
+{
+  "wordnet": "3.0",
+  "nltk": "3.9.2",
+  "source": "https://raw.githubusercontent.com/nltk/nltk_data/96f9b3252457a2b97e52aec64c3dfceeb5c312d5/packages/corpora/wordnet.zip",
+  "archive_sha256": "cbda5ea6eef7f36a97a43d4a75f85e07fccbb4f23657d27b4ccbc93e2646ab59",
+  "parts": {
+    "n": {
+      "lemmas": 117798,
+      "exceptions": 2050,
+      "index_sha256": "a490d99d93d017bf4822fe2f0ffa51fd73911ce271dc7535fade21f8814b5a04",
+      "exceptions_sha256": "2b5d675c380b39ecf595af9fa9d4e7feb1d58c643b0bff08c40ed5bfe41fab7a",
+      "words_file": "data/wordnet-noun.words",
+      "words_sha256": "ebf14b793739b01333feddd2e298ff4ab23552f4af383fc7d1fbe420188d53d4",
+      "exception_records_file": "data/wordnet-noun.exceptions",
+      "exception_records_sha256": "8141b7d39150a40d67d454b2f4b0cfd375fceb53584024aae12f68cdb241dd39"
+    },
+    "v": {
+      "lemmas": 11529,
+      "exceptions": 2401,
+      "index_sha256": "c7c79b558d787f1e31c6f8b3eeadb8fcbb26a64545ecc1241e21d9b61f95ee8e",
+      "exceptions_sha256": "dbbcf9a601b2d77e934e413b91d90e88ec7f933a8b77cfc00602a923b891b42c",
+      "words_file": "data/wordnet-verb.words",
+      "words_sha256": "bd6aa73359f526f00f81055a759862ef71ca552e541300be2652cf71e1c3caa4",
+      "exception_records_file": "data/wordnet-verb.exceptions",
+      "exception_records_sha256": "dbbcf9a601b2d77e934e413b91d90e88ec7f933a8b77cfc00602a923b891b42c"
+    },
+    "a": {
+      "lemmas": 21479,
+      "exceptions": 1489,
+      "index_sha256": "42f58dda2c7cff66eb8fa55ba62e0a873a9b3f43c878e8201108f5dab6dcff28",
+      "exceptions_sha256": "8824cc24bbedd797b9702316b27f07cd4c2b76b629539f0a1276f03926758016",
+      "words_file": "data/wordnet-adj.words",
+      "words_sha256": "d563311b495dd1e9faa585fd5464d4cdd3c388349e4a2e3ef1a0028cb25fb04f",
+      "exception_records_file": "data/wordnet-adj.exceptions",
+      "exception_records_sha256": "5476ba1bd40777caf2c12101dd23cc1d95eda71abfc2b0047da132557e9ada52"
+    },
+    "r": {
+      "lemmas": 4481,
+      "exceptions": 7,
+      "index_sha256": "6f5465ed5758fe9c8a2f7ec17b1300f3aa875756c70ff7cba162f7e71bcf88ea",
+      "exceptions_sha256": "e7291461b629abfe63301bbe1998cee09fd575ed7107abd7ea9763adb05bf0a8",
+      "words_file": "data/wordnet-adv.words",
+      "words_sha256": "e4757ecad5bb946ece59a644caaacab56df6d1a34fd9d06b7dd6db87e6f768e9",
+      "exception_records_file": "data/wordnet-adv.exceptions",
+      "exception_records_sha256": "e7291461b629abfe63301bbe1998cee09fd575ed7107abd7ea9763adb05bf0a8"
+    }
+  },
+  "wordnet_license": {
+    "file": "WORDNET-LICENSE.txt",
+    "archive_member": "wordnet/LICENSE",
+    "sha256": "7731175a77952e259390b496fab905e57118b8d19ad3a8383c67eee724ff443f"
+  },
+  "nltk_license": {
+    "source": "https://raw.githubusercontent.com/nltk/nltk/3.9.2/LICENSE.txt",
+    "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+}

@@ -1,0 +1,9 @@
+  PASS  capitalize-the-first-character: (capitalize "lisp")
+  PASS  capitalize-the-first-character: (capitalize "Lisp")
+  PASS  capitalize-the-first-character: (capitalize "x")
+  PASS  capitalize-the-first-character: (capitalize "")
+  PASS  display-names-of-symbols: (symbol->display-name (quote sample-person))
+  PASS  display-names-of-symbols: (symbol->display-name (quote child-b1))
+  PASS  display-names-of-symbols: (symbol->display-name (quote alice))
+
+== RESULT: 7/7 checks passed ==

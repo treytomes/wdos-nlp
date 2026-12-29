@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "inherits": "parity-matrix.json",
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "meaning": "Additive current implementation overlay. Historical decisions/captures remain frozen. Expert remains an in-repository sub-app/library; scoped native and interim editor acceptance are recorded, not full parity or clean-runtime release.",
+  "defaultAcceptance": "Automated evidence qualified for its captured inputs: phase-14-validation.md. Scoped host acceptance: physical-native-acceptance.md and physical-editor-acceptance.md. In-repository milestone: in-repo-qualification.md. No blanket physical certification or full parity.",
+  "updates": {
+    "P7-F33": {"target": "services/providers.lisp and admission.lisp; endpoint-specific attempts/refresh/grouped undo", "implementation": "implemented", "evidence": "phase-12-signoff.md; scoped native profile"},
+    "P7-F36": {"target": "notebook protocol draw MIME plus safe editor static SVG", "implementation": "implemented-candidate", "evidence": "1122-check notebook gate;36 actual-VM diagram,43 renderer and26 real-DOM checks; user confirmed corrected SVG; interim editor acceptance with dark-theme limitations"},
+    "P7-F38": {"target": "declared location and explicit /where, no GPS claim", "implementation": "implemented", "evidence": "Phase12 scoped provider acceptance"},
+    "P7-F44": {"target": "explicit trusted credential thunks and mandatory no-redirect native transport", "implementation": "implemented", "evidence": "Phase12 scoped native acceptance; no ambient dotenv"},
+    "P7-F45": {"target": "services/providers.lisp bounded registry/shape/request orchestration", "implementation": "implemented", "evidence": "Phase12 provider models and scoped native profile"},
+    "P7-F46": {"target": "bounded attempts/fallback/freshness and cancellation", "implementation": "implemented", "evidence": "Phase12 sign-off; Phase13 injected notebook host; scoped Ubuntu/Tauri physical cancellation and no-repeat-request checks"},
+    "P7-F47": {"target": "whole declared group admission/undo and identity/unit refusal", "implementation": "implemented", "evidence": "Phase12 source-free/native scoped evidence"},
+    "P7-F48": {"target": "notebook/protocol.lisp and controller.mjs", "implementation": "implemented", "evidence": "Phase13 1122-check scoped gate"},
+    "P7-F49": {"target": "fresh VM ownership/headless offline/native explicit attachment", "implementation": "implemented-candidate", "evidence": "Phase13 injected native host; isolated Ubuntu/Tauri walkthrough7/7 with owner sign-off2026-12-21; captured manifest only"},
+    "P7-F50": {"target": "notebook/file.mjs strict version1 source-only serializer", "implementation": "implemented", "evidence": "Phase13 file/protocol gate"},
+    "P7-F51": {"target": "vscode-ext/expert/extension.cjs nonce-scoped asks and bounded queued cells", "implementation": "implemented-candidate", "evidence": "13 injected production-extension checks and notebook gate; interim physical editor acceptance with recorded mixed coverage"},
+    "P7-F52": {"target": "explicit standalone Node24 compiled controller, Stop/Restart/config boundaries", "implementation": "implemented-candidate", "evidence": "24 configuration checks, notebook gate and injected lifecycle; user observed cancellation/Stop/Restart/config invalidation; interim editor acceptance"},
+    "P7-F53": {"target": "independent optional notebook provider and compatible KB grammar/configuration", "implementation": "implemented-candidate", "evidence": "Automated serializer/configuration/extension checks; source-only save/reopen observed; interim editor acceptance; competing registration remains user choice"},
+    "P7-F54": {"target": "explicit runtime/domain configuration and actual compiled service describe/validate actions", "implementation": "implemented-candidate", "evidence": "Compiled test/authoring and delivered execution; user observed describe/validate/selected test; stale-diagnostic physical timing inconclusive and accepted for now"},
+    "P7-F55": {"target": "standalone bounded wdos CLI; narrow injected logging, no wholesale framework migration", "implementation": "host-adaptation", "evidence": "Original delegated submodule internals/notes example remain outside inventoried scope"}
+  },
+  "requiredPhysicalGates": ["Phase13 isolated native factory/page", "Phase14 independent editor card"],
+  "physicalGateResults": {
+    "Phase13 isolated native factory/page": "Scoped Ubuntu/Tauri acceptance7/7; owner sign-off2026-12-21; physical-native-acceptance.md",
+    "Phase14 independent editor card": "Owner accepted interim mixed physical/automated scope2026-12-21; limitations remain; physical-editor-acceptance.md"
+  },
+  "deliveryScope": "Expert sub-app/library within lisp-wdos; no standalone distribution or clean portable runtime release required for this milestone",
+  "fullParity": false,
+  "futureFeaturesExcluded": ["embeddings/chat models", "retry/backoff/cache", "max-age settings", "persisted attempts", "new fuzzy/constraint semantics"]
+}

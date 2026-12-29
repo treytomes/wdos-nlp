@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "parentSnapshot": "874b389",
+  "previousDelta": "phase9-delta.json",
+  "scope": "Owner-directed CORE redesign. This implementation layer preserves historical manifests, source oracles and captures; it is not completion evidence.",
+  "files": {
+    "dev/nlp/run-expert-tests.mjs": {"from":"4f24493b228fe69498e2c0eab72997f4ad163a1ff9ed2c3d48b03fc47c7e286f","to":"c7eb6f932e7efc07450380cb2c97119e14a7854629f289910a064677695b6e62","reason":"Register83 independent core checks per VM without deleting earlier catalog entries."},
+    "nlp/expert/docs/parity-matrix.json": {"from":"f7b2b652f8da147281ba59142d7a0441411943569f49a7f80932320e05226371","to":"7ba9ed580ac164e4697707c0fe4ba6f38173641df35bf9f67a20c869037aeecd","reason":"Explicit owner-directed core target/witness descriptions; all twelve historical decisions and original reference ownership stay frozen."},
+    "nlp/expert/docs/parity-matrix.md": {"from":"9fc850c057b69b20c9982771d58c429ec705da2b5e41ad046a89cc7b8efcf0da","to":"d7d8584606fb0981adc7a5a6a1a6b48a04795ba0756f06e4d8e44e94629f2fed","reason":"Matching generated current target view only; no historical captures or witness-map rewrite."},
+    "nlp/expert/backward-chaining.lisp": {"from":"16fe796650b431983e850f03751c2886b2c2d25834e70ac7c0a6ce4116d8565e","to":"2c5eca9dcb629639575e2dbac4d08f74ab0e589c38cde0ee66664923ef094862","reason":"Actual claim matching, child conclusion metadata, selected policies and snapshot lifecycle in the ordinary evaluator."},
+    "nlp/expert/domain/explanation.lisp": {"from":"45fb936f2d2fc48556057573ccddf3272ed694a6dd665ad5fe18bbed69287ebe","to":"5026c9750f0fdc7e83e217d6649ba48d9c44d308a008bbb801a7417b74f2fb32","reason":"Use the real selected core proof engine for annotated domain questions."},
+    "nlp/expert/domain/goals.lisp": {"from":"ee8ccc9d4b889628bf17a206f24a923801d58b04d5c1f0199bd9cf6b3b30dd05","to":"fc6f6c95bcb5c02dc35baa4f89fa03640b66f8c8b609f7b4a55522689d367c33","reason":"Distinct core claim/support identities; preserve exact indexing and comparator fallbacks."},
+    "nlp/expert/domain/init.lisp": {"from":"407d25e46301c1f5312189753207c5aba758a4132ed4351673a37f2b07375075","to":"517df68a1ad59cca4423eb8a29802f7cc03f793c5fc93f2a615a1f4eeb123877","reason":"Authoritative core admission, claim-filtered temporal scopes and truthful partial-state mirrors."},
+    "nlp/expert/domain/writer.lisp": {"from":"3fba0326a3ea2ce31acf6d8f481e1683c70b39c985e9b577a70a4aeadc547062","to":"0b43ed1a62ebffe918ae131945e2cff7e14f26a918f56ef25c21be961fd3f7b0","reason":"Canonical snapshots preserve all authoritative base claim metadata."},
+    "nlp/expert/explanation.lisp": {"from":"a1d332aec5fb285343dc1c8c95b128c037502fb384e86ce88890bf17f8844ec1","to":"7ed46146945d0a1c80f14cf0294b0162649fdd67a006109e82e379c9ae659f7f","reason":"Selected annotated leaves, conclusion metadata and distinct proof support identities."},
+    "nlp/expert/forward-chaining.lisp": {"from":"ac06dd0e2cebb136c8f6f171871cb8e4dce62c1510265d06fa2bf9501c497b5e","to":"d592f402e039f55006bfbebfb900fdf40dc163d8b360b82d12bfc83538f048ce","reason":"Claim-aware retained Rete records, policy invalidation and negation snapshots; no alternate chainer."},
+    "nlp/expert/inference-core.lisp": {"from":"8a35f5294abbb9800183d5376f13b023f194c1bc240cfe5c0e39108a1f6c982e","to":"4ad93f22cbe86db7825add1686038046a9ff2c427d6b3bde74dc01b4f8ce37fd","reason":"Internal support updates preserve core metadata."},
+    "nlp/expert/knowledge-base.lisp": {"from":"b0da561fcc1aceab531707e4aa8b5e756bee86da8c0b3a89d11cb19762ef3716","to":"8cc2c985e62fe80e2ffbb6d4399d3f5e9f1f0b67cf3820168097b54248aeaa78","reason":"Default core metadata and compatible legacy signatures/reset/retraction."},
+    "nlp/expert/parity/init.lisp": {"from":"238422cf982e472b74e8647aea1129447fa93f139a95a3e227ea36c6139fc5e1","to":"bf5434c552237676fef35cd16a94529074d76ed3bc1d613df97c1cd6a70e33b3","reason":"Default real diagnostics/annotated questions and metadata-aware forward output; preserve guided plain questions."},
+    "nlp/expert/parity/session.lisp": {"from":"893e234f7609afb43db8f78d8430a8a42ad9c908ff46ef28871d22ff5deda82e","to":"f775f88d798c7b71e71ce9624c02e2f675caaabb6e43ac1e1f8d0392a27add5b","reason":"Core lease fingerprints and endpoint-distinct history/retraction; legacy truth policy stays default."},
+    "nlp/expert/test/test-phase4-domain.lisp": {"from":"3b5b8098bd081b5b5080bdce4d1864a8b1bdf8f9f7be1c1a5bf836c74b85459e","to":"71bad2caecd6de7c294848d88e667c40b72b2df1f26ad091f49901c1f76d1da4","reason":"Explicit owner delta retains distinct claims and authored unknown source alongside provider evidence; no original reference rewrite."}
+  },
+  "currentInputs": {
+    "nlp/expert/claim-time.lisp":"e6a19b4e3037d22aa2f9900cd77ee0c422d851c695ac0dc2de074050a4e56e5d",
+    "nlp/expert/core-claims.lisp":"83cc61be4f8862ae8c482b257ba34c8b4c8ec047d61b30c2568c45ddc785a1bf",
+    "nlp/expert/parity/claims.lisp":"cc5fb105f8d2194a0e381966615f0eddef3bcef73ced8b618a0eef041eeac55c",
+    "nlp/expert/parity/diagnostics.lisp":"0a0f9cefe8d3ce028b879b4dacd42d49ecd698c4a5020f7709fbb455c7b5cec6",
+    "nlp/expert/parity/reports.lisp":"07921842efad860cf596c89e16c35ce59624b71a5cc0ad71fd574d72275a6e30",
+    "nlp/expert/test/test-phase9-core.lisp":"e791e244f53ccd482106644188be675a2e1461d9bc27db682885382ee3ea07c0",
+    "nlp/expert/test/test-phase8.lisp":"18be269415084bdd6cfc8930731bb5197f123eb64e79e970f3ed728766c9b058",
+    "nlp/expert/test/test-phase8-options.lisp":"e59303760d9c1e18ebc9f4c1f7ebff01f905ae724cdbfb1801fbc54738beb212",
+    "dev/nlp/expert/check-phase8-cli.mjs":"43aac3cceab86916109e6cf0ad3e76446fa56ace2f0248a58aef2ced71696c64",
+    "dev/nlp/expert/check-phase9-cli.mjs":"45af66f314bbc5ecc622aaae36d95e74632f987a5231a19b58dc8066f21b6a20",
+    "dev/nlp/expert/run-phase9.mjs":"905a73a6cb589e829a40020a098368dfa73716fae0a2207664538de101f33e26",
+    "dev/nlp/expert/validate-phase9.mjs":"7fcea2571631c47f623fd965b23ef20d2cb21d9ed34c06abc39e0e03b56054a8",
+    "dev/nlp/expert/stage-phase9.mjs":"4d139d090a212e920992caafbb8288fdac68546a86432b78c462146f0f1f2fb1"
+  }
+}

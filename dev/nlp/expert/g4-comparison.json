@@ -1,0 +1,1250 @@
+{
+  "comparedOn": "2026-12-17T15:07:25.060Z",
+  "wdos": "/home/trey/projects/wdos",
+  "tolerance": "finite values: max(1e-12 absolute, abs(reference)*1e-14 relative); outcome kinds must agree",
+  "referenceExecutableSha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "comparisons": [
+    {
+      "vm": "reference",
+      "matches": 32,
+      "comparisons": [
+        {
+          "id": "documented-round",
+          "expression": "round(2.567,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5787125521171087",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2.57"
+          },
+          "expectedValue": 2.57,
+          "actualValue": 2.57,
+          "match": true
+        },
+        {
+          "id": "documented-conversion",
+          "expression": "round(divide(multiply(subtract(50.72,32),5),9),6)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5854679515581645",
+            "exponent": -49
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "10.4"
+          },
+          "expectedValue": 10.4,
+          "actualValue": 10.4,
+          "match": true
+        },
+        {
+          "id": "positive-half-even",
+          "expression": "round(2.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "3.0"
+          },
+          "expectedValue": 3,
+          "actualValue": 3,
+          "match": true
+        },
+        {
+          "id": "positive-half-odd",
+          "expression": "round(3.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -50
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "4.0"
+          },
+          "expectedValue": 4,
+          "actualValue": 4,
+          "match": true
+        },
+        {
+          "id": "negative-half-even",
+          "expression": "round(-2.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-3.0"
+          },
+          "expectedValue": -3,
+          "actualValue": -3,
+          "match": true
+        },
+        {
+          "id": "negative-half-odd",
+          "expression": "round(-3.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -50
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-4.0"
+          },
+          "expectedValue": -4,
+          "actualValue": -4,
+          "match": true
+        },
+        {
+          "id": "positive-small-half",
+          "expression": "round(0.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.0"
+          },
+          "expectedValue": 1,
+          "actualValue": 1,
+          "match": true
+        },
+        {
+          "id": "negative-small-half",
+          "expression": "round(-0.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-1.0"
+          },
+          "expectedValue": -1,
+          "actualValue": -1,
+          "match": true
+        },
+        {
+          "id": "below-half",
+          "expression": "round(2.4999999999999996,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2.0"
+          },
+          "expectedValue": 2,
+          "actualValue": 2,
+          "match": true
+        },
+        {
+          "id": "above-half",
+          "expression": "round(2.5000000000000004,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "3.0"
+          },
+          "expectedValue": 3,
+          "actualValue": 3,
+          "match": true
+        },
+        {
+          "id": "negative-below-half",
+          "expression": "round(-2.4999999999999996,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-2.0"
+          },
+          "expectedValue": -2,
+          "actualValue": -2,
+          "match": true
+        },
+        {
+          "id": "negative-above-half",
+          "expression": "round(-2.5000000000000004,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-3.0"
+          },
+          "expectedValue": -3,
+          "actualValue": -3,
+          "match": true
+        },
+        {
+          "id": "decimal-1-005",
+          "expression": "round(1.005,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.0"
+          },
+          "expectedValue": 1,
+          "actualValue": 1,
+          "match": true
+        },
+        {
+          "id": "decimal-negative-1-005",
+          "expression": "round(-1.005,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-1.0"
+          },
+          "expectedValue": -1,
+          "actualValue": -1,
+          "match": true
+        },
+        {
+          "id": "decimal-2-675",
+          "expression": "round(2.675,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "6034823500676465",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2.68"
+          },
+          "expectedValue": 2.68,
+          "actualValue": 2.68,
+          "match": true
+        },
+        {
+          "id": "decimal-negative-2-675",
+          "expression": "round(-2.675,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-6034823500676465",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-2.68"
+          },
+          "expectedValue": -2.68,
+          "actualValue": -2.68,
+          "match": true
+        },
+        {
+          "id": "tens-half",
+          "expression": "round(125,-1)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4573968371548160",
+            "exponent": -45
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "130"
+          },
+          "expectedValue": 130,
+          "actualValue": 130,
+          "match": true
+        },
+        {
+          "id": "negative-tens-half",
+          "expression": "round(-125,-1)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4573968371548160",
+            "exponent": -45
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-130"
+          },
+          "expectedValue": -130,
+          "actualValue": -130,
+          "match": true
+        },
+        {
+          "id": "hundreds-half",
+          "expression": "round(250,-2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5277655813324800",
+            "exponent": -44
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "300"
+          },
+          "expectedValue": 300,
+          "actualValue": 300,
+          "match": true
+        },
+        {
+          "id": "negative-hundreds-half",
+          "expression": "round(-250,-2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-5277655813324800",
+            "exponent": -44
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-300"
+          },
+          "expectedValue": -300,
+          "actualValue": -300,
+          "match": true
+        },
+        {
+          "id": "fractional-positive-places",
+          "expression": "round(2.567,1.9)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5854679515581645",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 2.6,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "fractional-negative-places",
+          "expression": "round(125,-1.9)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4573968371548160",
+            "exponent": -45
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 130,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-12",
+          "expression": "round(1.2345678901234567,12)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489921522",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.234567890123"
+          },
+          "expectedValue": 1.234567890123,
+          "actualValue": 1.234567890123,
+          "match": true
+        },
+        {
+          "id": "precision-13",
+          "expression": "round(1.2345678901234567,13)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923774",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.2345678901235,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-15",
+          "expression": "round(1.2345678901234567,15)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923580",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.234567890123457,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-16",
+          "expression": "round(1.2345678901234567,16)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923580",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.234567890123457,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-100",
+          "expression": "round(1.2345678901234567,100)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923580",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.234567890123457,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-minus-12",
+          "expression": "round(1500000000000,-12)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "8192000000000000",
+            "exponent": -12
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2000000000000"
+          },
+          "expectedValue": 2000000000000,
+          "actualValue": 2000000000000,
+          "match": true
+        },
+        {
+          "id": "precision-minus-13",
+          "expression": "round(15000000000000,-13)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5120000000000000",
+            "exponent": -8
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 20000000000000,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-minus-400",
+          "expression": "round(1,-400)",
+          "expected": {
+            "kind": "nan"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "large-finite",
+          "expression": "round(1e100,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5147557589468029",
+            "exponent": 280
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.0e100"
+          },
+          "expectedValue": 1e+100,
+          "actualValue": 1e+100,
+          "match": true
+        },
+        {
+          "id": "small-finite",
+          "expression": "round(1e-100,12)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "0",
+            "exponent": 0
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "0.0"
+          },
+          "expectedValue": 0,
+          "actualValue": 0,
+          "match": true
+        },
+        {
+          "id": "zero",
+          "expression": "round(0,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "0",
+            "exponent": 0
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "0"
+          },
+          "expectedValue": 0,
+          "actualValue": 0,
+          "match": true
+        },
+        {
+          "id": "negative-zero",
+          "expression": "round(-0.0,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "0",
+            "exponent": 0
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "0.0"
+          },
+          "expectedValue": 0,
+          "actualValue": 0,
+          "match": true
+        },
+        {
+          "id": "unresolved-value",
+          "expression": "round(?x,2)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "unresolved-places",
+          "expression": "round(2.567,?p)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "text-value",
+          "expression": "round(\"2.567\",2)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "text-places",
+          "expression": "round(2.567,\"2\")",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "division-zero",
+          "expression": "round(divide(1,0),2)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "nested-arithmetic",
+          "expression": "round(add(divide(1,3),multiply(2,3)),6)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "7130699034703316",
+            "exponent": -50
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "6333333/1000000"
+          },
+          "expectedValue": 6.333333,
+          "actualValue": 6.333333,
+          "match": true
+        }
+      ]
+    },
+    {
+      "vm": "compiled",
+      "matches": 32,
+      "comparisons": [
+        {
+          "id": "documented-round",
+          "expression": "round(2.567,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5787125521171087",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2.57"
+          },
+          "expectedValue": 2.57,
+          "actualValue": 2.57,
+          "match": true
+        },
+        {
+          "id": "documented-conversion",
+          "expression": "round(divide(multiply(subtract(50.72,32),5),9),6)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5854679515581645",
+            "exponent": -49
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "10.4"
+          },
+          "expectedValue": 10.4,
+          "actualValue": 10.4,
+          "match": true
+        },
+        {
+          "id": "positive-half-even",
+          "expression": "round(2.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "3.0"
+          },
+          "expectedValue": 3,
+          "actualValue": 3,
+          "match": true
+        },
+        {
+          "id": "positive-half-odd",
+          "expression": "round(3.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -50
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "4.0"
+          },
+          "expectedValue": 4,
+          "actualValue": 4,
+          "match": true
+        },
+        {
+          "id": "negative-half-even",
+          "expression": "round(-2.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-3.0"
+          },
+          "expectedValue": -3,
+          "actualValue": -3,
+          "match": true
+        },
+        {
+          "id": "negative-half-odd",
+          "expression": "round(-3.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -50
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-4.0"
+          },
+          "expectedValue": -4,
+          "actualValue": -4,
+          "match": true
+        },
+        {
+          "id": "positive-small-half",
+          "expression": "round(0.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.0"
+          },
+          "expectedValue": 1,
+          "actualValue": 1,
+          "match": true
+        },
+        {
+          "id": "negative-small-half",
+          "expression": "round(-0.5,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-1.0"
+          },
+          "expectedValue": -1,
+          "actualValue": -1,
+          "match": true
+        },
+        {
+          "id": "below-half",
+          "expression": "round(2.4999999999999996,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2.0"
+          },
+          "expectedValue": 2,
+          "actualValue": 2,
+          "match": true
+        },
+        {
+          "id": "above-half",
+          "expression": "round(2.5000000000000004,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "3.0"
+          },
+          "expectedValue": 3,
+          "actualValue": 3,
+          "match": true
+        },
+        {
+          "id": "negative-below-half",
+          "expression": "round(-2.4999999999999996,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-2.0"
+          },
+          "expectedValue": -2,
+          "actualValue": -2,
+          "match": true
+        },
+        {
+          "id": "negative-above-half",
+          "expression": "round(-2.5000000000000004,0)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-6755399441055744",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-3.0"
+          },
+          "expectedValue": -3,
+          "actualValue": -3,
+          "match": true
+        },
+        {
+          "id": "decimal-1-005",
+          "expression": "round(1.005,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.0"
+          },
+          "expectedValue": 1,
+          "actualValue": 1,
+          "match": true
+        },
+        {
+          "id": "decimal-negative-1-005",
+          "expression": "round(-1.005,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4503599627370496",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-1.0"
+          },
+          "expectedValue": -1,
+          "actualValue": -1,
+          "match": true
+        },
+        {
+          "id": "decimal-2-675",
+          "expression": "round(2.675,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "6034823500676465",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2.68"
+          },
+          "expectedValue": 2.68,
+          "actualValue": 2.68,
+          "match": true
+        },
+        {
+          "id": "decimal-negative-2-675",
+          "expression": "round(-2.675,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-6034823500676465",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-2.68"
+          },
+          "expectedValue": -2.68,
+          "actualValue": -2.68,
+          "match": true
+        },
+        {
+          "id": "tens-half",
+          "expression": "round(125,-1)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4573968371548160",
+            "exponent": -45
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "130"
+          },
+          "expectedValue": 130,
+          "actualValue": 130,
+          "match": true
+        },
+        {
+          "id": "negative-tens-half",
+          "expression": "round(-125,-1)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-4573968371548160",
+            "exponent": -45
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-130"
+          },
+          "expectedValue": -130,
+          "actualValue": -130,
+          "match": true
+        },
+        {
+          "id": "hundreds-half",
+          "expression": "round(250,-2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5277655813324800",
+            "exponent": -44
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "300"
+          },
+          "expectedValue": 300,
+          "actualValue": 300,
+          "match": true
+        },
+        {
+          "id": "negative-hundreds-half",
+          "expression": "round(-250,-2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "-5277655813324800",
+            "exponent": -44
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "-300"
+          },
+          "expectedValue": -300,
+          "actualValue": -300,
+          "match": true
+        },
+        {
+          "id": "fractional-positive-places",
+          "expression": "round(2.567,1.9)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5854679515581645",
+            "exponent": -51
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 2.6,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "fractional-negative-places",
+          "expression": "round(125,-1.9)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "4573968371548160",
+            "exponent": -45
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 130,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-12",
+          "expression": "round(1.2345678901234567,12)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489921522",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.234567890123"
+          },
+          "expectedValue": 1.234567890123,
+          "actualValue": 1.234567890123,
+          "match": true
+        },
+        {
+          "id": "precision-13",
+          "expression": "round(1.2345678901234567,13)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923774",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.2345678901235,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-15",
+          "expression": "round(1.2345678901234567,15)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923580",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.234567890123457,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-16",
+          "expression": "round(1.2345678901234567,16)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923580",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.234567890123457,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-100",
+          "expression": "round(1.2345678901234567,100)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5559999489923580",
+            "exponent": -52
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 1.234567890123457,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-minus-12",
+          "expression": "round(1500000000000,-12)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "8192000000000000",
+            "exponent": -12
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "2000000000000"
+          },
+          "expectedValue": 2000000000000,
+          "actualValue": 2000000000000,
+          "match": true
+        },
+        {
+          "id": "precision-minus-13",
+          "expression": "round(15000000000000,-13)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5120000000000000",
+            "exponent": -8
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": 20000000000000,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "precision-minus-400",
+          "expression": "round(1,-400)",
+          "expected": {
+            "kind": "nan"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": false
+        },
+        {
+          "id": "large-finite",
+          "expression": "round(1e100,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "5147557589468029",
+            "exponent": 280
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "1.0e100"
+          },
+          "expectedValue": 1e+100,
+          "actualValue": 1e+100,
+          "match": true
+        },
+        {
+          "id": "small-finite",
+          "expression": "round(1e-100,12)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "0",
+            "exponent": 0
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "0.0"
+          },
+          "expectedValue": 0,
+          "actualValue": 0,
+          "match": true
+        },
+        {
+          "id": "zero",
+          "expression": "round(0,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "0",
+            "exponent": 0
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "0"
+          },
+          "expectedValue": 0,
+          "actualValue": 0,
+          "match": true
+        },
+        {
+          "id": "negative-zero",
+          "expression": "round(-0.0,2)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "0",
+            "exponent": 0
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "0.0"
+          },
+          "expectedValue": 0,
+          "actualValue": 0,
+          "match": true
+        },
+        {
+          "id": "unresolved-value",
+          "expression": "round(?x,2)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "unresolved-places",
+          "expression": "round(2.567,?p)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "text-value",
+          "expression": "round(\"2.567\",2)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "text-places",
+          "expression": "round(2.567,\"2\")",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "division-zero",
+          "expression": "round(divide(1,0),2)",
+          "expected": {
+            "kind": "no-value"
+          },
+          "actual": {
+            "kind": "no-value"
+          },
+          "expectedValue": null,
+          "actualValue": null,
+          "match": true
+        },
+        {
+          "id": "nested-arithmetic",
+          "expression": "round(add(divide(1,3),multiply(2,3)),6)",
+          "expected": {
+            "kind": "finite",
+            "mantissa": "7130699034703316",
+            "exponent": -50
+          },
+          "actual": {
+            "kind": "finite",
+            "written": "6333333/1000000"
+          },
+          "expectedValue": 6.333333,
+          "actualValue": 6.333333,
+          "match": true
+        }
+      ]
+    }
+  ]
+}

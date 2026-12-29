@@ -1,0 +1,406 @@
+{
+  "capturedOn": "2026-12-17T15:07:06.227Z",
+  "sourceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "sourceHashes": {
+    "triples.ms": "faee9bd294c4eff314dcb682217292621216d730b5263658cb0ea6733ce6e51a",
+    "temporal.ms": "a5f619e5e870f7f4ab5133fa1cfc0a729bc95ad2f2936e1bc379b3280f0a7435"
+  },
+  "executable": "/home/trey/projects/micro-expert/3rd-party/miniscript-linux/miniscript",
+  "executableSha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "version": "MiniScript 2.0.0\nBuild: C++ (goto) version, built Oct 22 2026 14:46:15",
+  "inputsSha256": "a45804857f0a26cea28f68f6ba7f74f2cd7b87f73d327f8e013b81a372c4253b",
+  "driverSha256": "9cd36eae1cd9400094b415ff9f2e0a9094c1bcac2c4124574ea5b85d6f2050bb",
+  "captures": "/tmp/opencode/expert-g4-reference-o8nZIJ",
+  "encoding": "finite result = signed integer mantissa * 2^exponent; mantissa string parse and reconstructed value checked in MiniScript; signed zero normalized; 2^52 scaling avoids six-decimal print loss",
+  "isolation": "Pinned two-module stage, explicit import path, EOF stdin, no .env/services/credentials/bootstrap; 5s/64KiB per vector",
+  "records": [
+    {
+      "id": "documented-round",
+      "expression": "round(2.567,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5787125521171087",
+        "exponent": -51
+      },
+      "stdoutSha256": "b3f98173556435a99e1c11b9da8204a3a3d565c214cf6438e49db80bcec7dcfb"
+    },
+    {
+      "id": "documented-conversion",
+      "expression": "round(divide(multiply(subtract(50.72,32),5),9),6)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5854679515581645",
+        "exponent": -49
+      },
+      "stdoutSha256": "1e56491ae637fabdc92719a0835a771a988f157b82ae845a087bf3c56d5d4c51"
+    },
+    {
+      "id": "positive-half-even",
+      "expression": "round(2.5,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "6755399441055744",
+        "exponent": -51
+      },
+      "stdoutSha256": "b349f5b740306027f3969176fd675d2e9cd536180d3617f587a181dc15d9d7fa"
+    },
+    {
+      "id": "positive-half-odd",
+      "expression": "round(3.5,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "4503599627370496",
+        "exponent": -50
+      },
+      "stdoutSha256": "cd04436d1b1e2fcb32ac72f18fdc40562b24837d5c8624dbfd9674986aa485ce"
+    },
+    {
+      "id": "negative-half-even",
+      "expression": "round(-2.5,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-6755399441055744",
+        "exponent": -51
+      },
+      "stdoutSha256": "d502157a015818bfc023e8f5349c2ad8fca4621575df3ccaa0c24db7cea28b2f"
+    },
+    {
+      "id": "negative-half-odd",
+      "expression": "round(-3.5,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-4503599627370496",
+        "exponent": -50
+      },
+      "stdoutSha256": "a1f126f060817b0338c1f1a2d33be2ecd1f9c600714e756956cd0335fdc96d26"
+    },
+    {
+      "id": "positive-small-half",
+      "expression": "round(0.5,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "4503599627370496",
+        "exponent": -52
+      },
+      "stdoutSha256": "ba76dee8c7ca7b837a846cfe7e0147f3b8f3b82251dd9934b89fb3eed5f7e138"
+    },
+    {
+      "id": "negative-small-half",
+      "expression": "round(-0.5,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-4503599627370496",
+        "exponent": -52
+      },
+      "stdoutSha256": "68981b8e1e56c47ea59ea2553501999bfcf548051ff7eff58b007bb266eb6526"
+    },
+    {
+      "id": "below-half",
+      "expression": "round(2.4999999999999996,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "4503599627370496",
+        "exponent": -51
+      },
+      "stdoutSha256": "7fe772b79b778e177c80c507925a1a59282a68d192ceb9464a11b39b4b4d7d23"
+    },
+    {
+      "id": "above-half",
+      "expression": "round(2.5000000000000004,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "6755399441055744",
+        "exponent": -51
+      },
+      "stdoutSha256": "b349f5b740306027f3969176fd675d2e9cd536180d3617f587a181dc15d9d7fa"
+    },
+    {
+      "id": "negative-below-half",
+      "expression": "round(-2.4999999999999996,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-4503599627370496",
+        "exponent": -51
+      },
+      "stdoutSha256": "9154213e34f4f59239e7ed89a7dc25b0c3525e7f8ece977e96df0ccb1e4e16ca"
+    },
+    {
+      "id": "negative-above-half",
+      "expression": "round(-2.5000000000000004,0)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-6755399441055744",
+        "exponent": -51
+      },
+      "stdoutSha256": "d502157a015818bfc023e8f5349c2ad8fca4621575df3ccaa0c24db7cea28b2f"
+    },
+    {
+      "id": "decimal-1-005",
+      "expression": "round(1.005,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "4503599627370496",
+        "exponent": -52
+      },
+      "stdoutSha256": "ba76dee8c7ca7b837a846cfe7e0147f3b8f3b82251dd9934b89fb3eed5f7e138"
+    },
+    {
+      "id": "decimal-negative-1-005",
+      "expression": "round(-1.005,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-4503599627370496",
+        "exponent": -52
+      },
+      "stdoutSha256": "68981b8e1e56c47ea59ea2553501999bfcf548051ff7eff58b007bb266eb6526"
+    },
+    {
+      "id": "decimal-2-675",
+      "expression": "round(2.675,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "6034823500676465",
+        "exponent": -51
+      },
+      "stdoutSha256": "8dca1dd28ecd4ec363e8d6372c2203470d0883d5cfb6038ac26d846df4e6b88e"
+    },
+    {
+      "id": "decimal-negative-2-675",
+      "expression": "round(-2.675,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-6034823500676465",
+        "exponent": -51
+      },
+      "stdoutSha256": "a6076d5ea9259d88067c79fbd19acc186a3495d1b364502f9de5e94094c0b91c"
+    },
+    {
+      "id": "tens-half",
+      "expression": "round(125,-1)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "4573968371548160",
+        "exponent": -45
+      },
+      "stdoutSha256": "27240455a45de8288831a7087db9c65aafe309aa9d089c6500b4927486820146"
+    },
+    {
+      "id": "negative-tens-half",
+      "expression": "round(-125,-1)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-4573968371548160",
+        "exponent": -45
+      },
+      "stdoutSha256": "c92579b95199c8b339f56cde2ed1e2b88a5f2719e6bc228362665cb8ffbc6650"
+    },
+    {
+      "id": "hundreds-half",
+      "expression": "round(250,-2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5277655813324800",
+        "exponent": -44
+      },
+      "stdoutSha256": "9c302fa04660688f4db5a53a11f2a2473c2dbfc64cf532607df2aca74148f81c"
+    },
+    {
+      "id": "negative-hundreds-half",
+      "expression": "round(-250,-2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "-5277655813324800",
+        "exponent": -44
+      },
+      "stdoutSha256": "9ae111ff8d83c683bb2a8f53eb14f2ac3e9e2092224d01750be7fd9724c96ba0"
+    },
+    {
+      "id": "fractional-positive-places",
+      "expression": "round(2.567,1.9)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5854679515581645",
+        "exponent": -51
+      },
+      "stdoutSha256": "88b50be241be5b96f7017a2361691922f3a2f9923d19cbe30ed9889fe963bd56"
+    },
+    {
+      "id": "fractional-negative-places",
+      "expression": "round(125,-1.9)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "4573968371548160",
+        "exponent": -45
+      },
+      "stdoutSha256": "27240455a45de8288831a7087db9c65aafe309aa9d089c6500b4927486820146"
+    },
+    {
+      "id": "precision-12",
+      "expression": "round(1.2345678901234567,12)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5559999489921522",
+        "exponent": -52
+      },
+      "stdoutSha256": "f5fd28e7afb1117c8f4f6218be8f9b088514ab2798c8250c568fafe792717a14"
+    },
+    {
+      "id": "precision-13",
+      "expression": "round(1.2345678901234567,13)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5559999489923774",
+        "exponent": -52
+      },
+      "stdoutSha256": "f6639c84ecc90ec493a855ad8fbdac4e32a7ee69755ba79eb7436591c5a38cc4"
+    },
+    {
+      "id": "precision-15",
+      "expression": "round(1.2345678901234567,15)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5559999489923580",
+        "exponent": -52
+      },
+      "stdoutSha256": "6f61ac646503cd7b4186f033fa3c14e46e0a369a5579d94bfe0d05d9a5e38e00"
+    },
+    {
+      "id": "precision-16",
+      "expression": "round(1.2345678901234567,16)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5559999489923580",
+        "exponent": -52
+      },
+      "stdoutSha256": "6f61ac646503cd7b4186f033fa3c14e46e0a369a5579d94bfe0d05d9a5e38e00"
+    },
+    {
+      "id": "precision-100",
+      "expression": "round(1.2345678901234567,100)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5559999489923580",
+        "exponent": -52
+      },
+      "stdoutSha256": "6f61ac646503cd7b4186f033fa3c14e46e0a369a5579d94bfe0d05d9a5e38e00"
+    },
+    {
+      "id": "precision-minus-12",
+      "expression": "round(1500000000000,-12)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "8192000000000000",
+        "exponent": -12
+      },
+      "stdoutSha256": "448722470e578186f3233e2afeb897c297939e73ee177cd27421d3b6f8a308fb"
+    },
+    {
+      "id": "precision-minus-13",
+      "expression": "round(15000000000000,-13)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5120000000000000",
+        "exponent": -8
+      },
+      "stdoutSha256": "5d8ed82e8b4bd0dd980922347b9238a290100b9a7b3d053adcdfe7cbeed5e3f4"
+    },
+    {
+      "id": "precision-minus-400",
+      "expression": "round(1,-400)",
+      "outcome": {
+        "kind": "nan"
+      },
+      "stdoutSha256": "c1186ed5051bf8e347080af832e6adc90229263820436478963c3126d8d2e139"
+    },
+    {
+      "id": "large-finite",
+      "expression": "round(1e100,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "5147557589468029",
+        "exponent": 280
+      },
+      "stdoutSha256": "9f512c678a723a12fbd1fb17be20571df44bafa338ef1a1d3505d39100ee191b"
+    },
+    {
+      "id": "small-finite",
+      "expression": "round(1e-100,12)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "0",
+        "exponent": 0
+      },
+      "stdoutSha256": "5276b62d46b242955788b82ac1f38f036cb8ace7b6aca33885fcd4ee92c58aad"
+    },
+    {
+      "id": "zero",
+      "expression": "round(0,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "0",
+        "exponent": 0
+      },
+      "stdoutSha256": "5276b62d46b242955788b82ac1f38f036cb8ace7b6aca33885fcd4ee92c58aad"
+    },
+    {
+      "id": "negative-zero",
+      "expression": "round(-0.0,2)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "0",
+        "exponent": 0
+      },
+      "stdoutSha256": "5276b62d46b242955788b82ac1f38f036cb8ace7b6aca33885fcd4ee92c58aad"
+    },
+    {
+      "id": "unresolved-value",
+      "expression": "round(?x,2)",
+      "outcome": {
+        "kind": "no-value"
+      },
+      "stdoutSha256": "e3bd2d5408c9e93e13f7013874ae2d6821b0efa1cdc8fa829c3e53ada22ee6d7"
+    },
+    {
+      "id": "unresolved-places",
+      "expression": "round(2.567,?p)",
+      "outcome": {
+        "kind": "no-value"
+      },
+      "stdoutSha256": "e3bd2d5408c9e93e13f7013874ae2d6821b0efa1cdc8fa829c3e53ada22ee6d7"
+    },
+    {
+      "id": "text-value",
+      "expression": "round(\"2.567\",2)",
+      "outcome": {
+        "kind": "no-value"
+      },
+      "stdoutSha256": "e3bd2d5408c9e93e13f7013874ae2d6821b0efa1cdc8fa829c3e53ada22ee6d7"
+    },
+    {
+      "id": "text-places",
+      "expression": "round(2.567,\"2\")",
+      "outcome": {
+        "kind": "no-value"
+      },
+      "stdoutSha256": "e3bd2d5408c9e93e13f7013874ae2d6821b0efa1cdc8fa829c3e53ada22ee6d7"
+    },
+    {
+      "id": "division-zero",
+      "expression": "round(divide(1,0),2)",
+      "outcome": {
+        "kind": "no-value"
+      },
+      "stdoutSha256": "e3bd2d5408c9e93e13f7013874ae2d6821b0efa1cdc8fa829c3e53ada22ee6d7"
+    },
+    {
+      "id": "nested-arithmetic",
+      "expression": "round(add(divide(1,3),multiply(2,3)),6)",
+      "outcome": {
+        "kind": "finite",
+        "mantissa": "7130699034703316",
+        "exponent": -50
+      },
+      "stdoutSha256": "7a43bce59f46befeff016972938ff0146f4a7bbd9eea9e9d24deba901e522371"
+    }
+  ]
+}

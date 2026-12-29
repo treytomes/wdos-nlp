@@ -1,0 +1,29 @@
+PASS  bill is an ancestor of anna
+##TEST {"name":"bill is an ancestor of anna","status":"pass","file":"recursion.ms","line":34}
+PASS  susan is an ancestor of anna
+##TEST {"name":"susan is an ancestor of anna","status":"pass","file":"recursion.ms","line":35}
+PASS  anna is not an ancestor of bill
+##TEST {"name":"anna is not an ancestor of bill","status":"pass","file":"recursion.ms","line":36}
+PASS  depth bounds the recursion
+##TEST {"name":"depth bounds the recursion","status":"pass","file":"recursion.ms","line":37}
+PASS  rules are not mutated after use
+##TEST {"name":"rules are not mutated after use","status":"pass","file":"recursion.ms","line":39}
+PASS  exactly six ancestor pairs
+##TEST {"name":"exactly six ancestor pairs","status":"pass","file":"recursion.ms","line":47}
+PASS  bill reaches anna
+##TEST {"name":"bill reaches anna","status":"pass","file":"recursion.ms","line":48}
+PASS  bill reaches susan
+##TEST {"name":"bill reaches susan","status":"pass","file":"recursion.ms","line":49}
+PASS  tim reaches anna
+##TEST {"name":"tim reaches anna","status":"pass","file":"recursion.ms","line":50}
+PASS  a self-proving rule answers nothing
+##TEST {"name":"a self-proving rule answers nothing","status":"pass","file":"recursion.ms","line":57}
+PASS  a two-rule cycle stops
+##TEST {"name":"a two-rule cycle stops","status":"pass","file":"recursion.ms","line":63}
+PASS  a cycle under the bindings stops
+##TEST {"name":"a cycle under the bindings stops","status":"pass","file":"recursion.ms","line":71}
+PASS  real recursion still answers
+##TEST {"name":"real recursion still answers","status":"pass","file":"recursion.ms","line":75}
+
+13 passed, 0 failed
+##END {"passed":13,"failed":0,"skipped":0}

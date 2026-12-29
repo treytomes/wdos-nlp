@@ -1,0 +1,30 @@
+{
+  "schemaVersion":1,
+  "parentSnapshot":"874b389",
+  "previousDelta":"phase9-consensus-delta.json",
+  "scope":"Minimal Phase9 exact-cost restoration and complete bounded orchestration. Historical manifests, expectations and failed captures stay unchanged. Completion requires actual full/staged validated statuses and unchanged snapshots.",
+  "benchmarkEvidence":{
+    "before":{"artifact":"/tmp/opencode/expert-benchmark-uPpDIc","date":"2026-12-18T18:33:32.001Z","checks":"19/20","referenceRete24WallMs":6295},
+    "after":{"artifact":"/tmp/opencode/expert-benchmark-vYzvYe","date":"2026-12-18T18:35:53.668Z","checks":"20/20","referenceRete24WallMs":2878,"referenceRete24TransitiveMs":2326},
+    "sameRuntime":{"runtime":"facfd9dffd39b0d6014b7ad42f0b08ad9a4830522d236e3e83921fb30c444d3f","compiler":"49fa79273e84dd8d3dde02c14a8e799d42d732a056bf1188cdfb7fa808faf110","interpreter":"0bef98efa13f99471355583489f6ef911c58346c755e44522c8a87304a9461c8"}
+  },
+  "validationContract":{"fullChecks":8243,"isolatedRuns":94,"sourceFreeChecks":1219,"differentialCases":36,"originalCaptureAudits":18,"outerAggregateMs":12570000,"perCaseBudgetsUnchanged":true},
+  "files":{
+    "nlp/expert/forward-chaining.lisp":{"from":"8ef16e25f964f183fe59bb93c65c55fb9b000d316f6089f5f50117b962d05eeb","to":"6159e2e28b598b3d0b189ad37beb315fcafa202c156bffd209acad3de8fd5e55","reason":"Bounded update-local rejection buckets verify full original equal? identity; FIRST/failed records, unknown/above-cap fallback and all metadata remain. Skip only identical per-head records under identical input context."},
+    "nlp/expert/test/test-phase9-consensus.lisp":{"from":"bec956dcc7447b4a419e1b6b346640a61b9e7a511ac7ac7007eb9f395d78d4f3","to":"bc633f373eb4ade098246bc43e46db0a5225080cca5ac678dc97655c9a120086","reason":"Fourteen additional independent beta collision/CF/source/window/FIRST/failed-join/cap/unknown-matcher checks; every previous expectation remains."},
+    "dev/nlp/expert/run-phase9.mjs":{"from":"250417ac8a9bac258f29f29203d9194b3355668ffa82b00ae556f2ce26a21eaa","to":"ff90328d1df6b627b60905aef092b606694218f471e81af89601c8bdbfc303b2","reason":"Consensus115 checks per actual VM, preserving all prior checks."},
+    "dev/nlp/run-expert-tests.mjs":{"from":"7f35bcd85f20a146b12881745722c5c742d15b32130ddc8d149509ddde0c28af","to":"590e9c10bd99d52876785b1d658b7678df6bb5c8e6e9b6970ec570d22f5afa3d","reason":"Exact94-invocation plan and incremental per-case status/count/timing report. All existing evaluator/per-case/output limits unchanged."},
+    "dev/nlp/expert/validate-phase9.mjs":{"from":"40cb4983f3deafc2eb9c1612aedec5b66beae6545c5ec4535a4b7fe22ce645e1","to":"53dc0ab85f3873d4484963d69bb95f42260e28e37f0c3398118d103b60ddaae0","reason":"Bounded outer aggregate sums unchanged invocation bounds; require all94 status0 validated summaries,8243 checks and unchanged SHA snapshot. Preserve failures."},
+    "dev/nlp/expert/stage-phase9.mjs":{"from":"8de1eb5a8773be3f211d1d97bd9e4da274de3685d59ff71c342f29a239a5affb","to":"ed5015952c6fd9846093e927a326b666e4f9d9c4095b84f553dbccc28c78c0ec","reason":"Current1219-check source-free artifact includes explicit cost layer and preserves all historical inputs/captures."},
+    "nlp/expert/docs/phase-9.md":{"from":"b702fe906fe80463fc248ea5b5c55c5ad3f1f054a33a2a4b749de14bf69de530","to":"b2461f3fbe4ef3e54d4dc655d681375cf5f5b1ba30bc0c20a05c615c6da8405a","reason":"Measured before/after costs, exact identity/fallback semantics, preserved historical failures and complete validation contract."},
+    "nlp/expert/TODO.md":{"from":"4ae9e67f5026da6c8d823b6b4c3d9d7d333f82439e881ed55cc973d687c85fd1","to":"71a46c0dbf820f9c7f75fd71ca6623339884621716c5e2b5cc14e0fb14701826","reason":"Cost gate restored; precise current8243/94 and1219+36+18 acceptance contract with prior counts/failures historical."},
+    "nlp/expert/README.md":{"from":"eddcc096c4fb2b52aecfd5a1230c571805ba03e65151f065d691f12d38d89649","to":"785a1d11913adb20aad1929f0df2404debd53c65216f696046a8ba300d1b2b82","reason":"Approved Option2/B semantics and cost/full/staged acceptance contract."},
+    "nlp/expert/docs/parity-matrix.json":{"from":"c3f750d2d966ccd7af4661e645c49434db661371f7340a19e63f929782c69306","to":"9d2763c9636755fec618200117bf433219a5dbe9fa47ddbafe997475db076501","reason":"Explicit cost follow-up; historical twelve decisions and original witness ownership unchanged."},
+    "nlp/expert/docs/parity-matrix.md":{"from":"9c4a2983905c34d0322e8fd763658e76db2ba5eafc4764d72b4d856d43d8341b","to":"e6777f916512a2f4238b9db7c2d47e4a2398b7b1f8cea105e453f52fe65c0c27","reason":"Matching generated current cost/validation view."},
+    "dev/nlp/expert/render-phase7.mjs":{"from":"351bc0ed8f5a5de8803397717963ebd199468c30e0a94b4bbc91f7b07a6e9364","to":"4cea572080041f06320d3572af0d755d9fba053f6675ee03e4c9ef7eb2a393e2","reason":"Render current cost/validation contract without regenerating historical witness ownership."},
+    "dev/nlp/expert/check-phase9-core-delta.mjs":{"from":"f36db83c6fb888d7b478932ec8f0b931427b481a26860c5d27b0827c10e9e0b0","to":"93e6c2a365d4105348ab39a5103ec164945c552ab34a8928e2241c1978421f3d","reason":"Audit explicit cost layer after preserved consensus/core manifests; reject unexpected drift."}
+  },
+  "currentInputs":{
+    "dev/nlp/expert/phase9-consensus-delta.json":"0c859e3d40c8e2add58fdff17f57201f6d198f124a0a688bf175db175119d414"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "dataset": "hutto_movies",
+  "repository": "https://github.com/totalgood/nlpia",
+  "revision": "c3571dc28d497945ba097cc84f89202dbe9eefa8",
+  "nlpia_loader": "src/nlpia/loaders.py: DATA_NAMES['hutto_movies']",
+  "nlpia_file": "src/nlpia/data/hutto_ICWSM_2014/movieReviewSnippets_GroundTruth.csv.gz",
+  "nlpia_file_sha256": "e9d7d208c5c2c2dad9af0c952ac473baf7a018e7dd7724076972dd6f6d3e7677",
+  "download_url": "https://raw.githubusercontent.com/totalgood/nlpia/c3571dc28d497945ba097cc84f89202dbe9eefa8/src/nlpia/data/hutto_ICWSM_2014/movieReviewSnippets_GroundTruth.txt",
+  "sha256": "7c545917836f4935ff00d729bf8190564651c0f0eb9e07fb258f1c1a182e8f4e",
+  "bytes": 1383117,
+  "rows": 10605,
+  "format": "UTF-8 TSV; header id, sentiment, text; CRLF; no final LF",
+  "sentiment_scale": [-4, 4],
+  "readme_url": "https://raw.githubusercontent.com/totalgood/nlpia/c3571dc28d497945ba097cc84f89202dbe9eefa8/src/nlpia/data/hutto_ICWSM_2014/_README_.txt",
+  "readme_sha256": "583d6381c04a4b342ac6e7268066128467785f1f4801c4f7d44afb1ccbaad939",
+  "citation": "Hutto, C.J. & Gilbert, E.E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text. ICWSM-14.",
+  "original_reviews": "Pang & Lee (2004), 2000 movie reviews; Hutto/Gilbert segmented and annotated 10605 snippets."
+}

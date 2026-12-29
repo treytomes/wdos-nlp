@@ -1,0 +1,11 @@
+{
+  "sklearn": "1.7.2",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "source": "https://github.com/scikit-learn/scikit-learn/blob/1.7.2/sklearn/naive_bayes.py",
+  "fixtures": 16,
+  "sha256": {
+    "multinomial-nb-fixtures.lisp": "109447fd4a2a652d0b8f246c6ff986e2d1858fef98e7a111db8cc227bc53e4ce",
+    "multinomial-nb-LICENSE.txt": "75684d16f4662ab842ed5af9482ac01939aee83c8243d89993616d959d3053f8"
+  }
+}

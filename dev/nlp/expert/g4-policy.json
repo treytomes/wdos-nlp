@@ -1,0 +1,22 @@
+{
+  "decisionDate": "2026-12-17",
+  "approval": "Owner approved retaining the existing bounded rounding policy.",
+  "policy": {
+    "rounding": "half-away-from-zero",
+    "precision": "integer -12 through 12",
+    "unsupportedPrecision": "no-value",
+    "invalidArithmetic": "no-value, never a successful NaN",
+    "comparisonTolerance": "max(1e-12 absolute, 1e-14 relative)"
+  },
+  "referenceRecordsSha256": "0f20fdf6c3deb009bee267965a63ddbe2945d5676396482301f6fe91e1b0273f",
+  "intentionalDeviations": {
+    "fractional-positive-places": "Reject fractional precision instead of truncating it.",
+    "fractional-negative-places": "Reject fractional precision instead of truncating it.",
+    "precision-13": "Keep the integral precision upper bound at 12.",
+    "precision-15": "Keep the integral precision upper bound at 12.",
+    "precision-16": "Reject rather than silently cap positive precision at 15.",
+    "precision-100": "Reject rather than silently cap positive precision at 15.",
+    "precision-minus-13": "Keep the integral precision lower bound at -12.",
+    "precision-minus-400": "Reject unsupported precision instead of propagating NaN."
+  }
+}

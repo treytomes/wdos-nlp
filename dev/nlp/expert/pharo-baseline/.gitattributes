@@ -1,0 +1,2 @@
+# Raw execution captures preserve intentional output whitespace.
+*.stdout whitespace=-blank-at-eol

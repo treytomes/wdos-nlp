@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "cells": [
+    {"kind": "markdown", "language": "markdown", "source": "# Unique correction and undo, offline\n\nA schema-selected unique field replaces the old value. Undo restores the previous authored group. Nothing saves or fetches."},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/load-schema /home/nlp/expert/domains/family/schema.kb\nhas-gender(alice,female)\nhas-gender(alice,male)\n/facts"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/undo\n/facts"}
+  ]
+}

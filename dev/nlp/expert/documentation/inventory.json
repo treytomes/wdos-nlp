@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "meaning": "Exact pre-manual documents; historical statements and failed outcomes preserved, not current API advice. Original paths remain hash-audit keys.",
+  "files": {
+    "nlp/expert/docs/README.md": {
+      "archive": "dev/nlp/expert/documentation/archive/README.md",
+      "sha256": "c3ff0353be6b250e9cfb6d1d819fddc6042769f179df7c44bccd99019bc56c50",
+      "bytes": 3220
+    },
+    "nlp/expert/docs/contexts.md": {
+      "archive": "dev/nlp/expert/documentation/archive/contexts.md",
+      "sha256": "58c13563a1c42475a2e67f6dab77051ea6b02df4c4aac72c608dd17ada5396f8",
+      "bytes": 2598
+    },
+    "nlp/expert/docs/domain-contract.md": {
+      "archive": "dev/nlp/expert/documentation/archive/domain-contract.md",
+      "sha256": "501ff24a96503400dc6673c1bf64c433f5749fa8086e5c3081b7e35884a063c0",
+      "bytes": 10577
+    },
+    "nlp/expert/docs/g1-recovery.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g1-recovery.md",
+      "sha256": "fd0b8477369ab731eab5a9864aa972d1bc4cf84a2b1a6ce59c291afbb202fa79",
+      "bytes": 5884
+    },
+    "nlp/expert/docs/g2-optimization.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g2-optimization.md",
+      "sha256": "0d8b15976f9e9b870759d256ef7408b46f3d667546c941cc279a86f54ccf064a",
+      "bytes": 11251
+    },
+    "nlp/expert/docs/g3-failures.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g3-failures.md",
+      "sha256": "a94151bbb5900aef600499d9b9a37d136b7af4c2e20e8708fd129d77c46ae4c8",
+      "bytes": 9027
+    },
+    "nlp/expert/docs/g4-reference.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g4-reference.md",
+      "sha256": "dcc6529635c26392b388785354f4dc628175d7d9d2999ffe721156f955a95507",
+      "bytes": 7109
+    },
+    "nlp/expert/docs/in-repo-qualification.md": {
+      "archive": "dev/nlp/expert/documentation/archive/in-repo-qualification.md",
+      "sha256": "8aded770744f2391862496e742c43f175fda23cb2492f9fec1da51710a603d0b",
+      "bytes": 5324
+    },
+    "nlp/expert/docs/indexing-evidence.json": {
+      "archive": "dev/nlp/expert/documentation/archive/indexing-evidence.json",
+      "sha256": "89dfa7dc42635fc1fadf6d1816aac40ccf3e6087b4e0f520442b3b6d684cb2ca",
+      "bytes": 7706
+    },
+    "nlp/expert/docs/indexing-optimization.md": {
+      "archive": "dev/nlp/expert/documentation/archive/indexing-optimization.md",
+      "sha256": "5766dc0d698236203633345c9a33858c7227eba0b660a49a063532903270eded",
+      "bytes": 18666
+    },
+    "nlp/expert/docs/known-gaps.md": {
+      "archive": "dev/nlp/expert/documentation/archive/known-gaps.md",
+      "sha256": "4cf62bfce5abac9e0c5fc1ff13485ae3d89650233edf9c91dd4d83df0dc1218c",
+      "bytes": 15691
+    },
+    "nlp/expert/docs/migration-history.md": {
+      "archive": "dev/nlp/expert/documentation/archive/migration-history.md",
+      "sha256": "8bcaf5b2f59b857f615350f3f71214a5d6bdc4009be697fb37a06ea0ba0d013e",
+      "bytes": 105202
+    },
+    "nlp/expert/docs/parity-matrix.json": {
+      "archive": "dev/nlp/expert/documentation/archive/parity-matrix.json",
+      "sha256": "900b4798541d9ddac4299628b89dd00007dd2c481b283a61621a3190c4963ca6",
+      "bytes": 49100
+    },
+    "nlp/expert/docs/parity-matrix.md": {
+      "archive": "dev/nlp/expert/documentation/archive/parity-matrix.md",
+      "sha256": "6aa44f29a3c0d04d2363e7ae6a9ab926ff99a41cc77e3530a8a16ef3f80afccf",
+      "bytes": 32879
+    },
+    "nlp/expert/docs/phase-1.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-1.md",
+      "sha256": "d626b17b3189cebe41c0522e383a0a25f55f07cb7ae1daf18749f57275abdeea",
+      "bytes": 13888
+    },
+    "nlp/expert/docs/phase-10.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-10.md",
+      "sha256": "76ad219977052384dd36935072ecbfdfac4fa53165a49987e6e30e3c7ca037f4",
+      "bytes": 16956
+    },
+    "nlp/expert/docs/phase-11-progress.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-11-progress.md",
+      "sha256": "d1684239801223862519bc33eee5fb6eabe36f583f22eb05cdfb9eacddc21b34",
+      "bytes": 8451
+    },
+    "nlp/expert/docs/phase-11-signoff.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-11-signoff.md",
+      "sha256": "4c6bf733d0ac9b740eb85f39b036556be936cb8f9ec7518f9c1fd59d6cfccdc4",
+      "bytes": 4937
+    },
+    "nlp/expert/docs/phase-11.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-11.md",
+      "sha256": "9557d87e559edc5c32f86554bf68ae04630e8d24591e5ab487f3a0a54c5e4f8f",
+      "bytes": 8174
+    },
+    "nlp/expert/docs/phase-12-signoff.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-12-signoff.md",
+      "sha256": "e4f9e58ebefffc8d00da8d9d3cae010f697f9db03c91720dec65e317247917b4",
+      "bytes": 3905
+    },
+    "nlp/expert/docs/phase-12-tauri-acceptance.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-12-tauri-acceptance.md",
+      "sha256": "3731c70a52ab464712a6c0ed41568385f4dae861a72a63ad0b5e1b8aaeb7e8b1",
+      "bytes": 20904
+    },
+    "nlp/expert/docs/phase-12.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-12.md",
+      "sha256": "f268cd58dd1ecf16e580c0671a0f6e422129294e6ac67b47b7eb729ab61b9b05",
+      "bytes": 28383
+    },
+    "nlp/expert/docs/phase-13-native.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-13-native.md",
+      "sha256": "e656862b1e6633e701c193e162e9175ef3643d968acd6c3cff958f634b2900db",
+      "bytes": 9120
+    },
+    "nlp/expert/docs/phase-13.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-13.md",
+      "sha256": "e0afb7aa65310fe48bf118331f77996deb4c92cd8f7ec4316dcccc338660c898",
+      "bytes": 10300
+    },
+    "nlp/expert/docs/phase-14-validation.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-14-validation.md",
+      "sha256": "3fbbc3687e7979eba514338d0fe2d467b732c6ea2a781d568d6956cb10392071",
+      "bytes": 14023
+    },
+    "nlp/expert/docs/phase-14.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-14.md",
+      "sha256": "1d1a33c6561f5f12518c1681de1b2e5004b4dfb2bd979e205262ccf75a25d27e",
+      "bytes": 9640
+    },
+    "nlp/expert/docs/phase-15-matrix.json": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-15-matrix.json",
+      "sha256": "d0281f628606e1e66b6169b59046f5a2c4e12f39876af05a73e839c2fd2dc333",
+      "bytes": 5074
+    },
+    "nlp/expert/docs/phase-15.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-15.md",
+      "sha256": "1bb05ff24265f3cb1e4f933dbca2fc12ce4f75fe3c020208cbc048b5034e0b92",
+      "bytes": 6645
+    },
+    "nlp/expert/docs/phase-2.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-2.md",
+      "sha256": "32e91b706263d6db785ea37216b1d74a5f70e2624c034ff4e9896ecefea5541a",
+      "bytes": 8591
+    },
+    "nlp/expert/docs/phase-2b.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-2b.md",
+      "sha256": "6d16b3744940d84dc51292fc6955dc5b68b6dac0431066f735167e90a423b408",
+      "bytes": 13214
+    },
+    "nlp/expert/docs/phase-3.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-3.md",
+      "sha256": "4545f15c58dd5ba9ecce382a77e866bfe79ae82dbb8cd4e807473e969ed3faf3",
+      "bytes": 9854
+    },
+    "nlp/expert/docs/phase-4.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-4.md",
+      "sha256": "bea301bb5d2ee48f3ce9274ef719ba89cc6d87abb72ce01a2552dfef423657da",
+      "bytes": 11391
+    },
+    "nlp/expert/docs/phase-5-acceptance.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-5-acceptance.md",
+      "sha256": "29ef32e4e282e3efa6c1e61fd49cd08f251b45649613f5138021b2cd9c274f3d",
+      "bytes": 1684
+    },
+    "nlp/expert/docs/phase-5.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-5.md",
+      "sha256": "0298ba8bad1fe832f2c7e841c9bc768026fede6836f9c9068e9f07f1c71fb377",
+      "bytes": 10553
+    },
+    "nlp/expert/docs/phase-6.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-6.md",
+      "sha256": "188e8001ad648fbdb1eb06478d16ad546070d468f1f992696cc49e97cdc45aa9",
+      "bytes": 28158
+    },
+    "nlp/expert/docs/phase-7.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-7.md",
+      "sha256": "5741414314fe14cc0eea347df6b1d97b30851f08b88ef32f8f869135d45ea640",
+      "bytes": 16711
+    },
+    "nlp/expert/docs/phase-8.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-8.md",
+      "sha256": "93dfb98fb1fc32656522e3b8a21d5f05d07b6fccfb4d794b8d820a00fe846c02",
+      "bytes": 12946
+    },
+    "nlp/expert/docs/phase-9.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-9.md",
+      "sha256": "675c8a83e9dab5250bcbd395f6d69e579d92a668e1a300653ce5028e031fc742",
+      "bytes": 44634
+    },
+    "nlp/expert/docs/physical-editor-acceptance.md": {
+      "archive": "dev/nlp/expert/documentation/archive/physical-editor-acceptance.md",
+      "sha256": "3fb2655e96300f4549e1e47ad81be9812b38d2605b34a8a1daff0a7dec5659e8",
+      "bytes": 11733
+    },
+    "nlp/expert/docs/physical-native-acceptance.md": {
+      "archive": "dev/nlp/expert/documentation/archive/physical-native-acceptance.md",
+      "sha256": "2d3859004955abb239fdb771762cd3adc739e253c6fe5ac60f9532561f69a950",
+      "bytes": 10776
+    },
+    "nlp/expert/docs/status.md": {
+      "archive": "dev/nlp/expert/documentation/archive/status.md",
+      "sha256": "0ec3db5152db2a98b502e8926b43a0b5b84fdeddf70ea76f17e488c4fd67943b",
+      "bytes": 10849
+    }
+  }
+}

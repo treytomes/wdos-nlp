@@ -1,0 +1,311 @@
+PASS  a rule line parses
+##TEST {"name":"a rule line parses","status":"pass","file":"knowledge.ms","line":29}
+PASS  one rule line is one rule
+##TEST {"name":"one rule line is one rule","status":"pass","file":"knowledge.ms","line":30}
+PASS  the head reads back
+##TEST {"name":"the head reads back","status":"pass","file":"knowledge.ms","line":31}
+PASS  one condition is a body of one
+##TEST {"name":"one condition is a body of one","status":"pass","file":"knowledge.ms","line":32}
+PASS  the condition reads back
+##TEST {"name":"the condition reads back","status":"pass","file":"knowledge.ms","line":33}
+PASS  a comma list is one condition per comma
+##TEST {"name":"a comma list is one condition per comma","status":"pass","file":"knowledge.ms","line":39}
+PASS  and(...) holds the same three
+##TEST {"name":"and(...) holds the same three","status":"pass","file":"knowledge.ms","line":40}
+PASS  both forms read alike
+##TEST {"name":"both forms read alike","status":"pass","file":"knowledge.ms","line":41}
+PASS  the head is the same either way
+##TEST {"name":"the head is the same either way","status":"pass","file":"knowledge.ms","line":42}
+PASS  and(...) nests
+##TEST {"name":"and(...) nests","status":"pass","file":"knowledge.ms","line":45}
+PASS  a constraint parses inside and(...)
+##TEST {"name":"a constraint parses inside and(...)","status":"pass","file":"knowledge.ms","line":50}
+PASS  a constraint reads as a call
+##TEST {"name":"a constraint reads as a call","status":"pass","file":"knowledge.ms","line":51}
+PASS  a constraint is not a triple
+##TEST {"name":"a constraint is not a triple","status":"pass","file":"knowledge.ms","line":53}
+PASS  equal parses as a constraint
+##TEST {"name":"equal parses as a constraint","status":"pass","file":"knowledge.ms","line":56}
+PASS  equal is not a triple
+##TEST {"name":"equal is not a triple","status":"pass","file":"knowledge.ms","line":57}
+PASS  equal reads back as a call
+##TEST {"name":"equal reads back as a call","status":"pass","file":"knowledge.ms","line":58}
+PASS  comments and blank lines are skipped
+##TEST {"name":"comments and blank lines are skipped","status":"pass","file":"knowledge.ms","line":76}
+PASS  a rule may run over several lines
+##TEST {"name":"a rule may run over several lines","status":"pass","file":"knowledge.ms","line":77}
+PASS  and again after the arrow
+##TEST {"name":"and again after the arrow","status":"pass","file":"knowledge.ms","line":78}
+PASS  the rule after the break is whole
+##TEST {"name":"the rule after the break is whole","status":"pass","file":"knowledge.ms","line":79}
+PASS  or(...) parses
+##TEST {"name":"or(...) parses","status":"pass","file":"knowledge.ms","line":84}
+PASS  or(...) is one condition
+##TEST {"name":"or(...) is one condition","status":"pass","file":"knowledge.ms","line":85}
+PASS  or(...) is a choice, not a triple
+##TEST {"name":"or(...) is a choice, not a triple","status":"pass","file":"knowledge.ms","line":86}
+PASS  or(...) reads back
+##TEST {"name":"or(...) reads back","status":"pass","file":"knowledge.ms","line":87}
+PASS  or(...) sits among other conditions
+##TEST {"name":"or(...) sits among other conditions","status":"pass","file":"knowledge.ms","line":91}
+PASS  the choice keeps its alternatives
+##TEST {"name":"the choice keeps its alternatives","status":"pass","file":"knowledge.ms","line":92}
+PASS  an alternative of several conditions reads as and(...)
+##TEST {"name":"an alternative of several conditions reads as and(...)","status":"pass","file":"knowledge.ms","line":95}
+PASS  or(...) holds an and(...) alternative
+##TEST {"name":"or(...) holds an and(...) alternative","status":"pass","file":"knowledge.ms","line":96}
+PASS  not(...) parses
+##TEST {"name":"not(...) parses","status":"pass","file":"knowledge.ms","line":103}
+PASS  not(...) sits among other conditions
+##TEST {"name":"not(...) sits among other conditions","status":"pass","file":"knowledge.ms","line":104}
+PASS  not(...) is a negation, not a triple
+##TEST {"name":"not(...) is a negation, not a triple","status":"pass","file":"knowledge.ms","line":105}
+PASS  not(...) holds the body it negates
+##TEST {"name":"not(...) holds the body it negates","status":"pass","file":"knowledge.ms","line":106}
+PASS  not(...) reads back
+##TEST {"name":"not(...) reads back","status":"pass","file":"knowledge.ms","line":108}
+PASS  not(...) around several conditions reads as and(...)
+##TEST {"name":"not(...) around several conditions reads as and(...)","status":"pass","file":"knowledge.ms","line":112}
+PASS  not(...) keeps both conditions of its body
+##TEST {"name":"not(...) keeps both conditions of its body","status":"pass","file":"knowledge.ms","line":114}
+PASS  a line without an arrow is refused
+##TEST {"name":"a line without an arrow is refused","status":"pass","file":"knowledge.ms","line":118}
+PASS  a rule with no body is refused
+##TEST {"name":"a rule with no body is refused","status":"pass","file":"knowledge.ms","line":119}
+PASS  not(...) with no condition is refused
+##TEST {"name":"not(...) with no condition is refused","status":"pass","file":"knowledge.ms","line":120}
+PASS  not(...) of several conditions is refused
+##TEST {"name":"not(...) of several conditions is refused","status":"pass","file":"knowledge.ms","line":122}
+PASS  the refusal says how to write it
+##TEST {"name":"the refusal says how to write it","status":"pass","file":"knowledge.ms","line":124}
+PASS  a broken part refuses the whole rule
+##TEST {"name":"a broken part refuses the whole rule","status":"pass","file":"knowledge.ms","line":126}
+PASS  a refusal names the line
+##TEST {"name":"a refusal names the line","status":"pass","file":"knowledge.ms","line":130}
+PASS  the line is the one that broke
+##TEST {"name":"the line is the one that broke","status":"pass","file":"knowledge.ms","line":132}
+PASS  a fact line parses
+##TEST {"name":"a fact line parses","status":"pass","file":"knowledge.ms","line":138}
+PASS  the fact reads back
+##TEST {"name":"the fact reads back","status":"pass","file":"knowledge.ms","line":139}
+PASS  a number stays a number
+##TEST {"name":"a number stays a number","status":"pass","file":"knowledge.ms","line":140}
+PASS  a fraction is a number too
+##TEST {"name":"a fraction is a number too","status":"pass","file":"knowledge.ms","line":142}
+PASS  an exponent is a number too
+##TEST {"name":"an exponent is a number too","status":"pass","file":"knowledge.ms","line":145}
+PASS  comments and blank lines are skipped in a facts document
+##TEST {"name":"comments and blank lines are skipped in a facts document","status":"pass","file":"knowledge.ms","line":154}
+PASS  facts keep their order
+##TEST {"name":"facts keep their order","status":"pass","file":"knowledge.ms","line":155}
+PASS  a fact may open a later section with a digit
+##TEST {"name":"a fact may open a later section with a digit","status":"pass","file":"knowledge.ms","line":160}
+PASS  a fact's predicate is held to its shape
+##TEST {"name":"a fact's predicate is held to its shape","status":"pass","file":"knowledge.ms","line":162}
+PASS  and the refusal says a name is lower case
+##TEST {"name":"and the refusal says a name is lower case","status":"pass","file":"knowledge.ms","line":164}
+PASS  a malformed fact is refused
+##TEST {"name":"a malformed fact is refused","status":"pass","file":"knowledge.ms","line":168}
+PASS  the fact's refusal names its line
+##TEST {"name":"the fact's refusal names its line","status":"pass","file":"knowledge.ms","line":170}
+PASS  a fact with no annotation is not time-bound and fully confident
+##TEST {"name":"a fact with no annotation is not time-bound and fully confident","status":"pass","file":"knowledge.ms","line":211}
+PASS  a fact with a time is fully confident unless it says otherwise
+##TEST {"name":"a fact with a time is fully confident unless it says otherwise","status":"pass","file":"knowledge.ms","line":213}
+PASS  a fact with a confidence is not time-bound unless it says otherwise
+##TEST {"name":"a fact with a confidence is not time-bound unless it says otherwise","status":"pass","file":"knowledge.ms","line":216}
+PASS  a date annotates a fact
+##TEST {"name":"a date annotates a fact","status":"pass","file":"knowledge.ms","line":220}
+PASS  a time annotates a fact
+##TEST {"name":"a time annotates a fact","status":"pass","file":"knowledge.ms","line":223}
+PASS  a datetime annotates a fact
+##TEST {"name":"a datetime annotates a fact","status":"pass","file":"knowledge.ms","line":225}
+PASS  a span annotates a fact
+##TEST {"name":"a span annotates a fact","status":"pass","file":"knowledge.ms","line":228}
+PASS  a short date annotates a fact
+##TEST {"name":"a short date annotates a fact","status":"pass","file":"knowledge.ms","line":234}
+PASS  a date with one-digit parts annotates a fact
+##TEST {"name":"a date with one-digit parts annotates a fact","status":"pass","file":"knowledge.ms","line":236}
+PASS  a short time annotates a fact
+##TEST {"name":"a short time annotates a fact","status":"pass","file":"knowledge.ms","line":238}
+PASS  a span of two short dates annotates a fact
+##TEST {"name":"a span of two short dates annotates a fact","status":"pass","file":"knowledge.ms","line":240}
+PASS  a whole confidence reads as a number
+##TEST {"name":"a whole confidence reads as a number","status":"pass","file":"knowledge.ms","line":245}
+PASS  a fractional confidence reads as it was written
+##TEST {"name":"a fractional confidence reads as it was written","status":"pass","file":"knowledge.ms","line":247}
+PASS  a confidence may be 0%
+##TEST {"name":"a confidence may be 0%","status":"pass","file":"knowledge.ms","line":249}
+PASS  a confidence may be 100%
+##TEST {"name":"a confidence may be 100%","status":"pass","file":"knowledge.ms","line":251}
+PASS  a confidence written with a trailing zero is the same 100%
+##TEST {"name":"a confidence written with a trailing zero is the same 100%","status":"pass","file":"knowledge.ms","line":253}
+PASS  the annotations may stand either way round
+##TEST {"name":"the annotations may stand either way round","status":"pass","file":"knowledge.ms","line":257}
+PASS  no space is needed after the sign
+##TEST {"name":"no space is needed after the sign","status":"pass","file":"knowledge.ms","line":262}
+PASS  a fact may say which service answered it, and when
+##TEST {"name":"a fact may say which service answered it, and when","status":"pass","file":"knowledge.ms","line":268}
+PASS  and factsLines writes it back as the fact it is
+##TEST {"name":"and factsLines writes it back as the fact it is","status":"pass","file":"knowledge.ms","line":271}
+PASS  while a fact with no '#' names no service
+##TEST {"name":"while a fact with no '#' names no service","status":"pass","file":"knowledge.ms","line":274}
+PASS  a '#' inside a value is part of the value
+##TEST {"name":"a '#' inside a value is part of the value","status":"pass","file":"knowledge.ms","line":279}
+PASS  and only the '#' after the call opens the annotation
+##TEST {"name":"and only the '#' after the call opens the annotation","status":"pass","file":"knowledge.ms","line":284}
+PASS  an annotation follows a quoted field
+##TEST {"name":"an annotation follows a quoted field","status":"pass","file":"knowledge.ms","line":291}
+PASS  a comment after an annotation is still a comment
+##TEST {"name":"a comment after an annotation is still a comment","status":"pass","file":"knowledge.ms","line":294}
+PASS  an annotation that is not a moment is refused
+##TEST {"name":"an annotation that is not a moment is refused","status":"pass","file":"knowledge.ms","line":300}
+PASS  a date the calendar does not have is refused
+##TEST {"name":"a date the calendar does not have is refused","status":"pass","file":"knowledge.ms","line":302}
+PASS  a time the clock does not have is refused
+##TEST {"name":"a time the clock does not have is refused","status":"pass","file":"knowledge.ms","line":304}
+PASS  a span needs two moments
+##TEST {"name":"a span needs two moments","status":"pass","file":"knowledge.ms","line":306}
+PASS  a span of three moments is refused
+##TEST {"name":"a span of three moments is refused","status":"pass","file":"knowledge.ms","line":308}
+PASS  a span needs its comma
+##TEST {"name":"a span needs its comma","status":"pass","file":"knowledge.ms","line":310}
+PASS  a span does not run on to the next line
+##TEST {"name":"a span does not run on to the next line","status":"pass","file":"knowledge.ms","line":312}
+PASS  a confidence over 100 is refused
+##TEST {"name":"a confidence over 100 is refused","status":"pass","file":"knowledge.ms","line":314}
+PASS  a negative confidence is refused
+##TEST {"name":"a negative confidence is refused","status":"pass","file":"knowledge.ms","line":316}
+PASS  a confidence needs its number
+##TEST {"name":"a confidence needs its number","status":"pass","file":"knowledge.ms","line":318}
+PASS  a confidence needs its '%'
+##TEST {"name":"a confidence needs its '%'","status":"pass","file":"knowledge.ms","line":319}
+PASS  a confidence that is not a number is refused
+##TEST {"name":"a confidence that is not a number is refused","status":"pass","file":"knowledge.ms","line":320}
+PASS  a fact may carry one '@'
+##TEST {"name":"a fact may carry one '@'","status":"pass","file":"knowledge.ms","line":322}
+PASS  a fact may carry one '~'
+##TEST {"name":"a fact may carry one '~'","status":"pass","file":"knowledge.ms","line":324}
+PASS  a bare '@' is refused
+##TEST {"name":"a bare '@' is refused","status":"pass","file":"knowledge.ms","line":325}
+PASS  a bare '~' is refused
+##TEST {"name":"a bare '~' is refused","status":"pass","file":"knowledge.ms","line":326}
+PASS  an annotation the grammar does not have is refused
+##TEST {"name":"an annotation the grammar does not have is refused","status":"pass","file":"knowledge.ms","line":327}
+PASS  nothing follows the annotations
+##TEST {"name":"nothing follows the annotations","status":"pass","file":"knowledge.ms","line":329}
+PASS  a rule's head takes no annotation
+##TEST {"name":"a rule's head takes no annotation","status":"pass","file":"knowledge.ms","line":334}
+PASS  a rule's body takes no annotation
+##TEST {"name":"a rule's body takes no annotation","status":"pass","file":"knowledge.ms","line":336}
+PASS  an annotated fact is written with its annotations
+##TEST {"name":"an annotated fact is written with its annotations","status":"pass","file":"knowledge.ms","line":340}
+PASS  an annotated fact reads back after a save
+##TEST {"name":"an annotated fact reads back after a save","status":"pass","file":"knowledge.ms","line":346}
+PASS  a fact with no annotation is written as it was
+##TEST {"name":"a fact with no annotation is written as it was","status":"pass","file":"knowledge.ms","line":348}
+PASS  a quoted comma is one field
+##TEST {"name":"a quoted comma is one field","status":"pass","file":"knowledge.ms","line":363}
+PASS  it reads as it was written
+##TEST {"name":"it reads as it was written","status":"pass","file":"knowledge.ms","line":365}
+PASS  a fact with a comma survives a save and a reload
+##TEST {"name":"a fact with a comma survives a save and a reload","status":"pass","file":"knowledge.ms","line":372}
+PASS  a value with no comma is written bare
+##TEST {"name":"a value with no comma is written bare","status":"pass","file":"knowledge.ms","line":379}
+PASS  a quoted value is the value its bare spelling is
+##TEST {"name":"a quoted value is the value its bare spelling is","status":"pass","file":"knowledge.ms","line":382}
+PASS  a quoted number is text in a data file
+##TEST {"name":"a quoted number is text in a data file","status":"pass","file":"knowledge.ms","line":388}
+PASS  and it is written back in quotes
+##TEST {"name":"and it is written back in quotes","status":"pass","file":"knowledge.ms","line":391}
+PASS  a quoted subject parses in a data file
+##TEST {"name":"a quoted subject parses in a data file","status":"pass","file":"knowledge.ms","line":397}
+PASS  and it is written back with its quotes
+##TEST {"name":"and it is written back with its quotes","status":"pass","file":"knowledge.ms","line":399}
+PASS  a quoted '//' is not a comment
+##TEST {"name":"a quoted '//' is not a comment","status":"pass","file":"knowledge.ms","line":404}
+PASS  a comment after a quoted value is still a comment
+##TEST {"name":"a comment after a quoted value is still a comment","status":"pass","file":"knowledge.ms","line":408}
+PASS  a quoted bracket does not close the call
+##TEST {"name":"a quoted bracket does not close the call","status":"pass","file":"knowledge.ms","line":412}
+PASS  and it does not run on to the next line
+##TEST {"name":"and it does not run on to the next line","status":"pass","file":"knowledge.ms","line":414}
+PASS  a quoted value in a rule body parses
+##TEST {"name":"a quoted value in a rule body parses","status":"pass","file":"knowledge.ms","line":421}
+PASS  and the rule is written back so it reads again
+##TEST {"name":"and the rule is written back so it reads again","status":"pass","file":"knowledge.ms","line":423}
+PASS  a quoted arrow is not the rule's arrow
+##TEST {"name":"a quoted arrow is not the rule's arrow","status":"pass","file":"knowledge.ms","line":426}
+PASS  an unclosed quote is refused
+##TEST {"name":"an unclosed quote is refused","status":"pass","file":"knowledge.ms","line":432}
+PASS  a comparison parses
+##TEST {"name":"a comparison parses","status":"pass","file":"knowledge.ms","line":438}
+PASS  a comparison is a constraint, not a fact
+##TEST {"name":"a comparison is a constraint, not a fact","status":"pass","file":"knowledge.ms","line":439}
+PASS  a comparison reads back
+##TEST {"name":"a comparison reads back","status":"pass","file":"knowledge.ms","line":440}
+PASS  the symbol is kept
+##TEST {"name":"the symbol is kept","status":"pass","file":"knowledge.ms","line":442}
+PASS  a number on the right is a number
+##TEST {"name":"a number on the right is a number","status":"pass","file":"knowledge.ms","line":443}
+PASS  greater-than-or-equal parses
+##TEST {"name":"greater-than-or-equal parses","status":"pass","file":"knowledge.ms","line":447}
+PASS  less-than and greater-than parse
+##TEST {"name":"less-than and greater-than parse","status":"pass","file":"knowledge.ms","line":449}
+PASS  a comparison does not disturb the not-equal constraint
+##TEST {"name":"a comparison does not disturb the not-equal constraint","status":"pass","file":"knowledge.ms","line":454}
+PASS  a constraint with one field is refused
+##TEST {"name":"a constraint with one field is refused","status":"pass","file":"knowledge.ms","line":458}
+PASS  facts are written one per line
+##TEST {"name":"facts are written one per line","status":"pass","file":"knowledge.ms","line":468}
+PASS  written facts read back
+##TEST {"name":"written facts read back","status":"pass","file":"knowledge.ms","line":471}
+PASS  rules are written with '=>', as the file spells it
+##TEST {"name":"rules are written with '=>', as the file spells it","status":"pass","file":"knowledge.ms","line":480}
+PASS  a rule's alternatives read back as or(...)
+##TEST {"name":"a rule's alternatives read back as or(...)","status":"pass","file":"knowledge.ms","line":482}
+PASS  a rule's negation reads back
+##TEST {"name":"a rule's negation reads back","status":"pass","file":"knowledge.ms","line":484}
+PASS  written rules read back
+##TEST {"name":"written rules read back","status":"pass","file":"knowledge.ms","line":487}
+PASS  the schema is written one predicate per line
+##TEST {"name":"the schema is written one predicate per line","status":"pass","file":"knowledge.ms","line":492}
+PASS  a '|' list is written back
+##TEST {"name":"a '|' list is written back","status":"pass","file":"knowledge.ms","line":494}
+PASS  written schema reads back
+##TEST {"name":"written schema reads back","status":"pass","file":"knowledge.ms","line":496}
+PASS  a session with no schema writes nothing
+##TEST {"name":"a session with no schema writes nothing","status":"pass","file":"knowledge.ms","line":498}
+PASS  a bare name gets .kb
+##TEST {"name":"a bare name gets .kb","status":"pass","file":"knowledge.ms","line":504}
+PASS  a name that has .kb keeps it
+##TEST {"name":"a name that has .kb keeps it","status":"pass","file":"knowledge.ms","line":505}
+PASS  another extension is left alone
+##TEST {"name":"another extension is left alone","status":"pass","file":"knowledge.ms","line":506}
+PASS  a dot in a folder name is not an extension
+##TEST {"name":"a dot in a folder name is not an extension","status":"pass","file":"knowledge.ms","line":507}
+PASS  an empty name stays empty
+##TEST {"name":"an empty name stays empty","status":"pass","file":"knowledge.ms","line":509}
+PASS  a ~/ path expands under the home folder
+##TEST {"name":"a ~/ path expands under the home folder","status":"pass","file":"knowledge.ms","line":517}
+PASS  a path without ~ is left alone
+##TEST {"name":"a path without ~ is left alone","status":"pass","file":"knowledge.ms","line":519}
+PASS  an empty shellArgs still finds a file beside its module
+##TEST {"name":"an empty shellArgs still finds a file beside its module","status":"pass","file":"knowledge.ms","line":546}
+PASS  and a shellArgs the host provides still resolves an import name
+##TEST {"name":"and a shellArgs the host provides still resolves an import name","status":"pass","file":"knowledge.ms","line":549}
+PASS  a run started from another folder still finds the repository's data
+##TEST {"name":"a run started from another folder still finds the repository's data","status":"pass","file":"knowledge.ms","line":565}
+PASS  one unit for a variable is no repeat
+##TEST {"name":"one unit for a variable is no repeat","status":"pass","file":"knowledge.ms","line":583}
+PASS  the same unit twice is one claim, not a repeat
+##TEST {"name":"the same unit twice is one claim, not a repeat","status":"pass","file":"knowledge.ms","line":584}
+PASS  two variables may each have their own unit
+##TEST {"name":"two variables may each have their own unit","status":"pass","file":"knowledge.ms","line":586}
+PASS  a second unit for one variable is refused
+##TEST {"name":"a second unit for one variable is refused","status":"pass","file":"knowledge.ms","line":589}
+PASS  and the clash names the fact that holds the first unit
+##TEST {"name":"and the clash names the fact that holds the first unit","status":"pass","file":"knowledge.ms","line":593}
+
+154 passed, 0 failed
+##END {"passed":154,"failed":0,"skipped":0}

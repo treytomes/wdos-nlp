@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "cells": [
+    {"kind": "markdown", "language": "markdown", "source": "# Guided facts, offline\n\nAnswer the question with `carol`, or Skip to see an explicit failed question. The batch CLI declines unanswered asks; the editor supplies Answer/Skip boxes."},
+    {"kind": "code", "language": "micro-expert-kb", "source": "is-parent-of(alice,bob)\nis-grandparent-of(?a,?c) => is-parent-of(?a,?b),is-parent-of(?b,?c)"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "is-grandparent-of(alice,?who)"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/facts\n/undo\n/facts"}
+  ]
+}

@@ -1,0 +1,43 @@
+Created a sample knowledge base.
+╭─ Knowledge base ─╮
+│ base facts     4 │
+│ derived facts  0 │
+│ rules          2 │
+│ frames         0 │
+╰──────────────────╯
+                                     Rules
+╭───┬─────────────────────────────┬───────────────────────────┬─────┬──────────╮
+│ # │ Then                        │ If                        │  CF │ Salience │
+├───┼─────────────────────────────┼───────────────────────────┼─────┼──────────┤
+│ 1 │ (?person teammate-of        │ (?person member-of ?team) │ 1.0 │       10 │
+│   │ ?other)                     │ (?other member-of ?team)  │     │          │
+│   │                             │ (not-equal ?person        │     │          │
+│   │                             │ ?other)                   │     │          │
+│ 2 │ (?team member-count ?count) │ (?team team yes)          │ 1.0 │        5 │
+│   │                             │ (count ?count (?person    │     │          │
+│   │                             │ member-of ?team))         │     │          │
+╰───┴─────────────────────────────┴───────────────────────────┴─────┴──────────╯
+╭─ Knowledge base ─╮
+│ base facts     4 │
+│ derived facts  7 │
+│ rules          2 │
+│ frames         0 │
+╰──────────────────╯
+── (?person teammate-of ?other) ────────────────────────────────────────────────
+╭─────────┬────────┬─────╮
+│ ?person │ ?other │  CF │
+├─────────┼────────┼─────┤
+│ ada     │ grace  │ 1.0 │
+│ grace   │ ada    │ 1.0 │
+│ ada     │ linus  │ 1.0 │
+│ grace   │ linus  │ 1.0 │
+│ linus   │ ada    │ 1.0 │
+│ linus   │ grace  │ 1.0 │
+╰─────────┴────────┴─────╯
+── (?team member-count ?count) ─────────────────────────────────────────────────
+╭──────────────┬────────┬─────╮
+│ ?team        │ ?count │  CF │
+├──────────────┼────────┼─────┤
+│ project-team │ 3      │ 1.0 │
+╰──────────────┴────────┴─────╯
+Saved base knowledge and rules to persisted-kb.sexp

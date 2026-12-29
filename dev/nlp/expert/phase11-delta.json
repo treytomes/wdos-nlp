@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 1,
+  "parentSnapshot": "438228b",
+  "previousDelta": "phase10-delta.json",
+  "scope": "Phase11 only; independent original oracles, quiet data services and unchanged existing provider group admission. No core/runtime/Phase12 changes.",
+  "contracts": {
+    "vmChecks": {
+      "documents": 53,
+      "requests": 35,
+      "replies": 50,
+      "admission": 47,
+      "uid": 40
+    },
+    "cli": 10,
+    "uidCli": 6,
+    "fullChecks": 9092,
+    "fullRuns": 113,
+    "stageChecks": 2068,
+    "differentialCases": 36,
+    "captureAudits": 18
+  },
+  "files": {
+    "dev/nlp/expert/check-phase7.mjs": {
+      "from": "9b803f498b8c85360204a8b809d7ea0f857cb822171ccc7fef6a620e28eb45a9",
+      "to": "82536a5739c13b764e5cdc7af2f52e9eac4e771c57810a0c19e1f86da85454fd",
+      "reason": "Extend exact historical SHA chain with the new Phase11 layer; no oracle/count/budget changes."
+    },
+    "dev/nlp/expert/check-phase9-core-delta.mjs": {
+      "from": "6736a24f3445492027c018c9bef5e62f19d354a9ff846db51231088b47390c5e",
+      "to": "07dcb738311b4aec4d54b771acb4c40288b716240d33ad2317ffc9aebe1a6e19",
+      "reason": "Extend exact historical SHA chain with the new Phase11 layer; no oracle/count/budget changes."
+    },
+    "nlp/expert/docs/parity-matrix.json": {
+      "from": "aceea04278753ed8c8eed9b3d6c07852943613647876c8d445da5783f2a2c18b",
+      "to": "900b4798541d9ddac4299628b89dd00007dd2c481b283a61621a3190c4963ca6",
+      "reason": "Current Phase11 witness/status documentation only; historical decisions/source ownership unchanged."
+    },
+    "nlp/expert/docs/parity-matrix.md": {
+      "from": "d6bdfe990ed7f1130069a33b8a26e57c0a33146276f8c42981d1007d471ecb59",
+      "to": "6aa44f29a3c0d04d2363e7ae6a9ab926ff99a41cc77e3530a8a16ef3f80afccf",
+      "reason": "Current Phase11 witness/status documentation only; historical decisions/source ownership unchanged."
+    },
+    "nlp/expert/TODO.md": {
+      "from": "897acb74da6343664a1bb742bb631407a6a43d0e732c5a6a840877c18c6bff38",
+      "to": "5f26bde006f249eb524888f2276bb8a80c6236e2db66006f5259ca5bb2b52026",
+      "reason": "Current Phase11 witness/status documentation only; historical decisions/source ownership unchanged."
+    }
+  },
+  "currentInputs": {
+    "nlp/expert/services/LICENSE": "4cd7487405352968a68f29a9bb6570dfe598570b4c7d1c56d67e1296ed263259",
+    "nlp/expert/services/admission.lisp": "53b09aa5c8837a783738bd0e7c82d3f9f68a929f4d04eccd2b027bab38fc6a99",
+    "nlp/expert/services/data.lisp": "2fe53e36d2cfa04fc689570469e430c8ef020dca466ceb41f73145f529086c38",
+    "nlp/expert/services/document.lisp": "c73b96e45cae2c6218d2d852568810bcbe9389ea0bd376752b27e8c66d4afc8f",
+    "nlp/expert/services/documents/geocode.grfon": "0ad4f2980986a8768cb497ca7079d340b237d7236ebf26c55764415edb520543",
+    "nlp/expert/services/documents/ipwhois.grfon": "e70ff3753e709edc36fccfd7d0627eaddffe50029a2f076be52badbf3178e12d",
+    "nlp/expert/services/documents/openmeteo.grfon": "508774c4359df16e0ce62365c47641587c187ea744fd415ca11b57c1b2c45576",
+    "nlp/expert/services/grfon.lisp": "77e2a42eb18715b287a2825dbe8674231d8d94b6820cb05443c4ad0fa7bebdb3",
+    "nlp/expert/services/init.lisp": "b58016202b5239643786fb86e98d2873a3162ded1363c242a4671b73b24f6489",
+    "nlp/expert/services/reply.lisp": "0df8df32e2bdcbb9402c39370d132a54f92a4c892ef47fe5a80d1ac0364281e3",
+    "nlp/expert/services/request.lisp": "4660013761f223312699c93ebb5ade12fe4f326dd5e8cee95db3febe55d43bd9",
+    "nlp/expert/services/schema.lisp": "0d033d6e0e5814ea5d512271f81f48b4e9002c2f067f3dade56777d5784e07af",
+    "nlp/expert/services/uid.lisp": "370ed2c047955c521c1516a2c638c3a86c35373baec747ea6712b7a755ef27fa",
+    "nlp/expert/docs/phase-11.md": "9557d87e559edc5c32f86554bf68ae04630e8d24591e5ab487f3a0a54c5e4f8f",
+    "nlp/expert/test/phase11-bad-services/a.grfon": "5baf3e43a045e32096d0195d0ebea3ddf7c4b14a62163c7b00784a4e4e8cc6eb",
+    "nlp/expert/test/phase11-bad-services/z.grfon": "1dc4d162a6d2430c8c438d9a65ea323e2a746a65c95cb8b5853baa4b997bf5ec",
+    "nlp/expert/test/phase11-empty-services/README.txt": "f14ced4cf83e7697db0f0dab7c4c1790b1ff86875d2982a9fe30b0fa3f879411",
+    "nlp/expert/test/test-phase11-admission.lisp": "67ac497f34e566502c1057db345e9a01fdcf8d283270d29f14e056c2f605a081",
+    "nlp/expert/test/test-phase11-documents.lisp": "fa23b9592d62e8190181b99f8d4eeccb3720e985336a2f0a2163e79bdea835ac",
+    "nlp/expert/test/test-phase11-replies.lisp": "1f3d80bf5caa68007aea246d6059a3fe59c37b3f36a257b665a48b1c362b77e1",
+    "nlp/expert/test/test-phase11-requests.lisp": "026e1b5c5717b5650a9a8fbc2e47cdeb20a94d039d55e2d0aa0cf515acc8e3c4",
+    "nlp/expert/test/test-phase11-uid.lisp": "724675aa17e672c53ee745c41677c8bd5c7f71c29c711ee59eda159e5ad9f0ef",
+    "dev/nlp/expert/capture-phase11-reference.mjs": "979c301791dd41d6aec1a7537e96985e97fb0b9a5bcfb1bf38658bc209f6dc54",
+    "dev/nlp/expert/catalog-phase11.mjs": "8fd8647411117f75379c009516b151711ceceada205dc06a5535b36208c1ba27",
+    "dev/nlp/expert/check-phase11-cli.mjs": "57fc0f80382a89dd4bc25ff88ed4988291e8ebd6bba1e0381afa216770c3f983",
+    "dev/nlp/expert/check-phase11-uid-cli.mjs": "a364931f6a8b1d1a4c83b3f1c9f5b6fc2ee6984715dbfac625d2eb179359a76b",
+    "dev/nlp/expert/check-phase11.mjs": "62011307fdab3b1c3021b2276957d8eca7b4cbc5363da75c90ce1846eb5a00d8",
+    "dev/nlp/expert/freeze-phase11-fixtures.mjs": "0fe54e14118829d1da70a56e81f7a13914955aa91261d36944c979198ee16420",
+    "dev/nlp/expert/freeze-phase11-layer.mjs": "c7664ca94c40936c9147ed5c6641382948b5079e65106446269cee42c3f5e06e",
+    "dev/nlp/expert/phase11-corpus.json": "990efddcceabecc953be6774019b74924a693760efefdd41570593ccf4d6884f",
+    "dev/nlp/expert/phase11-oracles.json": "cdb81349b7c65d069ba2636c12ec732844f1db96a1297c21c6a2a1768fe61199",
+    "dev/nlp/expert/phase11-pins.json": "1d6d5a0844bd4a8ec2c39dd9c500b21a8a7591043fdfb1be9f520f445bf90438",
+    "dev/nlp/expert/probe-phase11-documents.mjs": "43f7b85118566ffcc1dced62433a69a9c9213dc223dc21888a6483417049b8ac",
+    "dev/nlp/expert/probe-phase11-replies.mjs": "082c8f5049b8450d48b852cc9da7fbc8da64ea5d8c7f92c8f6dccd664ccc3d0d",
+    "dev/nlp/expert/run-phase11-uid.mjs": "891a5f8ca3fffabeddc500faf0b497138ceb3916acf036fd6017e8abe7fd12c1",
+    "dev/nlp/expert/run-phase11.mjs": "3bd509afe83ed682ee18ba8becf5523f386753890abdad5d0982604d0ac2a270",
+    "dev/nlp/expert/stage-phase11-uid.mjs": "2d8d4d24c6854714db3574e3fdd800b038849021ed8e8f5aeb4bfb0fa9aa452a",
+    "dev/nlp/expert/stage-phase11.mjs": "7ee9490b21626fd0c61b7f388901416f2d3b4f8884b4ca93582bcc0dfc281e06"
+  }
+}

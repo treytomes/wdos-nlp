@@ -1,0 +1,16 @@
+{
+  "nltk": "3.9.2",
+  "regex": "2026.12.10",
+  "source": "https://github.com/nltk/nltk/blob/3.9.2/nltk/tokenize/casual.py",
+  "source_sha256": "fe3e07db6d472ec13a42a443b78d54e580a36a0f6e77f7ebb5e5dfdf5736b4aa",
+  "fixtures": 1116,
+  "random_seed": 20261217,
+  "random_texts": 64,
+  "html4_entity_names": 252,
+  "unicode_supplement_ranges": 378,
+  "sha256": {
+    "casual-tokenizer-data.lisp": "01fde645b27c431ac87124ddd531cc7183680d7bfc7d568297ebb9d79bbe2985",
+    "casual-tokenizer-fixtures.lisp": "7e3d5742c906add78a92c669ee07936d660bbc90efc9a0993a65b6fb948b6c1f",
+    "casual-tokenizer-LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+  }
+}

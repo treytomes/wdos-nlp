@@ -1,0 +1,64 @@
+TAP version 13
+# Subtest: a notebook file is its cells, in order and as themselves
+ok 1 - a notebook file is its cells, in order and as themselves
+  ---
+  duration_ms: 1.119103
+  type: 'test'
+  ...
+# Subtest: a cell's source may be the lines of it, as VS Code writes it
+ok 2 - a cell's source may be the lines of it, as VS Code writes it
+  ---
+  duration_ms: 0.181053
+  type: 'test'
+  ...
+# Subtest: an empty file is one empty cell, and a file that is not one says so
+ok 3 - an empty file is one empty cell, and a file that is not one says so
+  ---
+  duration_ms: 0.433316
+  type: 'test'
+  ...
+# Subtest: a save writes the file's bytes, through the file's own writer
+ok 4 - a save writes the file's bytes, through the file's own writer
+  ---
+  duration_ms: 1.361095
+  type: 'test'
+  ...
+# Subtest: two runs of a notebook happen one after the other, each with its own answer
+ok 5 - two runs of a notebook happen one after the other, each with its own answer
+  ---
+  duration_ms: 11.972267
+  type: 'test'
+  ...
+# Subtest: a run that follows a failed one still runs
+ok 6 - a run that follows a failed one still runs
+  ---
+  duration_ms: 1.120056
+  type: 'test'
+  ...
+# Subtest: a run stopped while it waits its turn ends without running
+ok 7 - a run stopped while it waits its turn ends without running
+  ---
+  duration_ms: 5.799405
+  type: 'test'
+  ...
+# Subtest: a question is a box while it waits, and the answer is what the cell goes on with
+ok 8 - a question is a box while it waits, and the answer is what the cell goes on with
+  ---
+  duration_ms: 2.569353
+  type: 'test'
+  ...
+# Subtest: a stopped cell declines the question it is waiting at
+ok 9 - a stopped cell declines the question it is waiting at
+  ---
+  duration_ms: 0.741607
+  type: 'test'
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 76.172149

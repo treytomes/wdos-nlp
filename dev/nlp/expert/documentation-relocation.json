@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "previousDelta": "phase11-delta.json",
+  "meaning": "Three auditor changes only. Original document/checkpoint hashes, reference oracles and historical delta chains remain unchanged.",
+  "files": {
+    "dev/nlp/expert/check-phase7.mjs": {
+      "from": "82536a5739c13b764e5cdc7af2f52e9eac4e771c57810a0c19e1f86da85454fd",
+      "to": "d7fdf9365cd950b013a6b71888968532b25cdfffd95477074b1019e055abb67a",
+      "reason": "Documentation-only tooling relocation: audit exact archived document bytes under original historical keys; add this explicit tooling layer without changing historical expectations or engine inputs."
+    },
+    "dev/nlp/expert/check-phase9-core-delta.mjs": {
+      "from": "07dcb738311b4aec4d54b771acb4c40288b716240d33ad2317ffc9aebe1a6e19",
+      "to": "c0769d2c295ebdad10c189fd12216684942a1a5637b8bc408b7675ade9696f06",
+      "reason": "Documentation-only tooling relocation: audit exact archived document bytes under original historical keys; add this explicit tooling layer without changing historical expectations or engine inputs."
+    },
+    "dev/nlp/expert/check-phase11.mjs": {
+      "from": "62011307fdab3b1c3021b2276957d8eca7b4cbc5363da75c90ce1846eb5a00d8",
+      "to": "e33f357e8bb5401d589efe3f68f23a53d430df4c19ba13b0a4fe9114a3fb479e",
+      "reason": "Documentation-only tooling relocation: audit exact archived document bytes under original historical keys; add this explicit tooling layer without changing historical expectations or engine inputs."
+    }
+  }
+}

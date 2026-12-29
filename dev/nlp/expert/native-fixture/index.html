@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Isolated Expert native acceptance</title><link rel="stylesheet" href="style.css"></head>
+<body><h1>Isolated Expert native acceptance</h1>
+<p>No personal home, credentials, audio, clipboard or installed-app integration. Only the approved Paris geocoding request can leave this fixture.</p>
+<p id="status">Loading copied runtime; no VM/network request started.</p>
+<ol>
+<li><button id="offline" disabled>1. Offline/refusal and source isolation</button><span id="result-offline">Pending</span></li>
+<li><button id="public" disabled>2. Approved Paris request and metadata</button><span id="result-public">Pending</span></li>
+<li><button id="undo" disabled>3. Undo, held results and online-off</button><span id="result-undo">Pending</span></li>
+<li><button id="isolation" disabled>4. Two-notebook isolation</button><span id="result-isolation">Pending</span></li>
+<li><button id="pending" disabled>5. Begin loopback-only pending request</button><button id="cancel" disabled>Cancel pending cell</button><span id="result-pending">Pending</span></li>
+<li><button id="close" disabled>6. Restart, close and late-answer cleanup</button><span id="result-close">Pending</span></li>
+</ol><p>Final evidence/sign-off is group7, reviewed together afterwards.</p>
+<button id="report" disabled>Show copied evidence report</button><pre id="output"></pre>
+<script src="startup.js"></script><script type="module" src="app.js"></script></body></html>

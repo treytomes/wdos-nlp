@@ -1,0 +1,42 @@
+/** Deferred sign-off plan. No reference refresh, live network or physical automation. */
+export const plan=Object.freeze([
+  {id:'current-matrix',script:'release-matrix.mjs',timeout:120000,
+    expected:'phase15 matrix complete: 55 inherited capabilities;',runtime:'current'},
+  {id:'historical-catalog',script:'catalog-phase12.mjs',timeout:21600000,
+    expected:'PHASE12 TOTAL: 11921/11921; 134 validated runs;',runtime:'historical'},
+  {id:'current-notebook',script:'run-phase13.mjs',timeout:3600000,
+    expected:'phase13 notebook gate: 1122/1122; 8 validators;',runtime:'current'},
+  {id:'editor',script:'check-phase14.mjs',timeout:1800000,
+    expected:'phase14 candidate checks complete',runtime:'current'},
+  {id:'editor-config',script:'check-phase14-config.mjs',timeout:120000,
+    expected:'phase14 explicit configuration: 24/24 checks pass',runtime:'current'},
+  {id:'editor-renderer',script:'check-phase14-renderer.mjs',timeout:120000,
+    expected:'phase14 production renderer: 43/43 checks pass',runtime:'current'},
+  {id:'editor-extension',script:'check-phase14-extension.mjs',timeout:120000,
+    expected:'phase14 production extension: 13/13 checks pass',runtime:'current'},
+  {id:'editor-test-refusals',script:'check-phase14-tests.mjs',timeout:1800000,
+    expected:'phase14 compiled test refusals: 9/9 checks pass',runtime:'current'},
+  {id:'editor-service-ownership',script:'check-phase14-services.mjs',timeout:120000,
+    expected:'phase14 service/test ownership: 13/13 checks pass',runtime:'current'},
+  {id:'notebook-diagram-selection',script:'check-phase14-notebook.mjs',timeout:300000,
+    expected:'phase14 notebook diagram selection: 36/36 actual-VM checks pass',runtime:'current'},
+  {id:'phase7-differential',script:'differential-phase15.mjs',timeout:900000,
+    expected:'Phase15 source-free Phase7 targets: 48/48 pass',runtime:'current'},
+  {id:'phase8-differential',script:'differential-phase8.mjs',timeout:900000,runtime:'current'},
+  {id:'phase9-differential',script:'differential-phase9.mjs',timeout:900000,runtime:'current'},
+  {id:'scaling',script:'benchmark.mjs',timeout:2400000,
+    expected:'20/20 workloads pass',runtime:'current'},
+  {id:'updates-and-diagrams',script:'benchmark-phase15.mjs',timeout:1800000,
+    expected:'phase15 finite workloads complete',runtime:'current'},
+  {id:'offline-tours',script:'check-phase15-tours.mjs',timeout:1800000,
+    expected:'phase15 offline tours complete',runtime:'current'},
+  {id:'package-integrity',script:'check-phase15-package.mjs',timeout:300000,
+    expected:'phase15 package checks complete:',runtime:'current'},
+  {id:'delivered-execution',script:'check-phase15-delivery.mjs',timeout:1800000,
+    expected:'phase15 delivered execution complete;',runtime:'current'}
+]);
+export const physical=Object.freeze([
+  'Phase13 isolated Tauri native adapter/factory acceptance (docs/phase-13-native.md)',
+  'Phase14 separate VS Code Extension Development Host (docs/phase-14.md)',
+  'Explicit live HTTP/keyed endpoint acceptance only under the existing scoped native policy'
+]);

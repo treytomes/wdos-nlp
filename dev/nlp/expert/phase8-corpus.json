@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "scope": "Hand-derived finite session final-state cases, not presentation-byte, whole reference suite, network or temporal/confidence parity.",
+  "cases": [
+    {"id":"P8-C01","schema":"","script":["p(a,2)","q(?x,?n) => p(?x,?n)","q(a,?n)","/exit"],"facts":"a,p,2","rules":1,"referenceWitness":"  q(a, 2)","targetWitness":"  q(\"a\",2)"},
+    {"id":"P8-C02","schema":"p(text,unique(number))","script":["p(a,1)","p(b,3)","p(a,2)","/undo","/exit"],"facts":"a,p,1;b,p,3","rules":0,"referenceWitness":"putting p(a, 1) back","targetWitness":"  undone"},
+    {"id":"P8-C03","schema":"","script":["p(a,1)","p(b,3)","/retract p(a,1)","p(a,1)","/exit"],"facts":"b,p,3;a,p,1","rules":0,"referenceWitness":"  retracted p(a, 1)","targetWitness":"  retracted"},
+    {"id":"P8-C04","schema":"","script":["p(a,2)","and(p(a,?n),equal(?n,2))","/exit"],"facts":"a,p,2","rules":0,"referenceWitness":"  p(a, 2)","targetWitness":"  p(\"a\",2)"},
+    {"id":"P8-C05","schema":"p(text,number)","script":["q(?x,yes) => p(?x,?n)","q(a,?answer)","24","/exit"],"facts":"a,p,24","rules":1,"referenceWitness":"  q(a, yes)","targetWitness":"  q(\"a\",\"yes\")"},
+    {"id":"P8-C06","schema":"p(text,red|green)","script":["p(a,?n)","bad","2","/exit"],"facts":"a,p,green","rules":0,"referenceWitness":"  p(a, green)","targetWitness":"  p(\"a\",\"green\")"}
+  ]
+}

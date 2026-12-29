@@ -1,0 +1,193 @@
+PASS  one entry per answer
+##TEST {"name":"one entry per answer","status":"pass","file":"proofs.ms","line":32}
+PASS  first answer
+##TEST {"name":"first answer","status":"pass","file":"proofs.ms","line":33}
+PASS  second answer
+##TEST {"name":"second answer","status":"pass","file":"proofs.ms","line":34}
+PASS  both derivations kept
+##TEST {"name":"both derivations kept","status":"pass","file":"proofs.ms","line":35}
+PASS  derivation one is the parent rule
+##TEST {"name":"derivation one is the parent rule","status":"pass","file":"proofs.ms","line":36}
+PASS  derivation two is the guardian rule
+##TEST {"name":"derivation two is the guardian rule","status":"pass","file":"proofs.ms","line":37}
+PASS  the single answer keeps one derivation
+##TEST {"name":"the single answer keeps one derivation","status":"pass","file":"proofs.ms","line":38}
+PASS  tree renders every derivation
+##TEST {"name":"tree renders every derivation","status":"pass","file":"proofs.ms","line":41}
+PASS  tree line one
+##TEST {"name":"tree line one","status":"pass","file":"proofs.ms","line":42}
+PASS  tree line two
+##TEST {"name":"tree line two","status":"pass","file":"proofs.ms","line":43}
+PASS  tree line three
+##TEST {"name":"tree line three","status":"pass","file":"proofs.ms","line":44}
+PASS  tree line four
+##TEST {"name":"tree line four","status":"pass","file":"proofs.ms","line":45}
+PASS  a said tree turns a fact into its sentence
+##TEST {"name":"a said tree turns a fact into its sentence","status":"pass","file":"proofs.ms","line":50}
+PASS  and says the rule it came from the same way
+##TEST {"name":"and says the rule it came from the same way","status":"pass","file":"proofs.ms","line":52}
+PASS  duplicate facts are one answer
+##TEST {"name":"duplicate facts are one answer","status":"pass","file":"proofs.ms","line":58}
+PASS  both fact derivations kept
+##TEST {"name":"both fact derivations kept","status":"pass","file":"proofs.ms","line":59}
+PASS  one nested answer
+##TEST {"name":"one nested answer","status":"pass","file":"proofs.ms","line":74}
+PASS  nested tree depth
+##TEST {"name":"nested tree depth","status":"pass","file":"proofs.ms","line":76}
+PASS  nested root uses the recursive rule
+##TEST {"name":"nested root uses the recursive rule","status":"pass","file":"proofs.ms","line":77}
+PASS  nested step uses the base rule
+##TEST {"name":"nested step uses the base rule","status":"pass","file":"proofs.ms","line":79}
+PASS  nested leaf is a fact
+##TEST {"name":"nested leaf is a fact","status":"pass","file":"proofs.ms","line":81}
+PASS  a variable predicate matches each fact with that subject
+##TEST {"name":"a variable predicate matches each fact with that subject","status":"pass","file":"proofs.ms","line":91}
+PASS  a variable predicate binds the predicate and object it found
+##TEST {"name":"a variable predicate binds the predicate and object it found","status":"pass","file":"proofs.ms","line":92}
+PASS  a rule's answer carries the span of the reading it stood on
+##TEST {"name":"a rule's answer carries the span of the reading it stood on","status":"pass","file":"proofs.ms","line":105}
+PASS  and the confidence that reading had
+##TEST {"name":"and the confidence that reading had","status":"pass","file":"proofs.ms","line":107}
+PASS  so the answer's line reads with both
+##TEST {"name":"so the answer's line reads with both","status":"pass","file":"proofs.ms","line":108}
+PASS  a rule over two readings leaves the span they cover, and the weaker confidence
+##TEST {"name":"a rule over two readings leaves the span they cover, and the weaker confidence","status":"pass","file":"proofs.ms","line":121}
+PASS  a body of bare facts concludes nothing about when or from where
+##TEST {"name":"a body of bare facts concludes nothing about when or from where","status":"pass","file":"proofs.ms","line":129}
+PASS  a rule's answer keeps the service that answered the reading
+##TEST {"name":"a rule's answer keeps the service that answered the reading","status":"pass","file":"proofs.ms","line":138}
+PASS  and the day it was read
+##TEST {"name":"and the day it was read","status":"pass","file":"proofs.ms","line":140}
+PASS  so the conclusion's line carries all four annotations
+##TEST {"name":"so the conclusion's line carries all four annotations","status":"pass","file":"proofs.ms","line":141}
+PASS  a fact answers with the service and day it was read
+##TEST {"name":"a fact answers with the service and day it was read","status":"pass","file":"proofs.ms","line":149}
+PASS  two services answering one reading are two answers
+##TEST {"name":"two services answering one reading are two answers","status":"pass","file":"proofs.ms","line":162}
+PASS  a binding made on a failing branch does not survive it
+##TEST {"name":"a binding made on a failing branch does not survive it","status":"pass","file":"proofs.ms","line":178}
+PASS  and the answer is the candidate that carried through
+##TEST {"name":"and the answer is the candidate that carried through","status":"pass","file":"proofs.ms","line":179}
+PASS  a rule that fails in its body lets the next rule answer
+##TEST {"name":"a rule that fails in its body lets the next rule answer","status":"pass","file":"proofs.ms","line":190}
+PASS  the answer cites the rule that succeeded, once
+##TEST {"name":"the answer cites the rule that succeeded, once","status":"pass","file":"proofs.ms","line":191}
+PASS  and it is the fact the succeeding rule reached
+##TEST {"name":"and it is the fact the succeeding rule reached","status":"pass","file":"proofs.ms","line":194}
+PASS  an or(...) rule parses
+##TEST {"name":"an or(...) rule parses","status":"pass","file":"proofs.ms","line":200}
+PASS  with the two alternatives its body holds
+##TEST {"name":"with the two alternatives its body holds","status":"pass","file":"proofs.ms","line":201}
+PASS  the second alternative answers when the first fails
+##TEST {"name":"the second alternative answers when the first fails","status":"pass","file":"proofs.ms","line":207}
+PASS  an only child is proved by finding no sibling
+##TEST {"name":"an only child is proved by finding no sibling","status":"pass","file":"proofs.ms","line":223}
+PASS  and the variable the negation searched with stays inside it
+##TEST {"name":"and the variable the negation searched with stays inside it","status":"pass","file":"proofs.ms","line":224}
+PASS  a negation does not overwrite a binding the rule already made
+##TEST {"name":"a negation does not overwrite a binding the rule already made","status":"pass","file":"proofs.ms","line":233}
+PASS  a body that runs out of depth proves nothing, so the negation holds
+##TEST {"name":"a body that runs out of depth proves nothing, so the negation holds","status":"pass","file":"proofs.ms","line":248}
+PASS  and at a depth that reaches the end the same negation fails
+##TEST {"name":"and at a depth that reaches the end the same negation fails","status":"pass","file":"proofs.ms","line":251}
+PASS  where nobody is an ancestor the negation holds at any depth
+##TEST {"name":"where nobody is an ancestor the negation holds at any depth","status":"pass","file":"proofs.ms","line":255}
+PASS  a variable bound to itself derefs to itself instead of overflowing
+##TEST {"name":"a variable bound to itself derefs to itself instead of overflowing","status":"pass","file":"proofs.ms","line":263}
+PASS  a ring of two variables ends on a variable, not on a stack overflow
+##TEST {"name":"a ring of two variables ends on a variable, not on a stack overflow","status":"pass","file":"proofs.ms","line":266}
+PASS  unifying a variable with itself leaves the map as it was
+##TEST {"name":"unifying a variable with itself leaves the map as it was","status":"pass","file":"proofs.ms","line":269}
+PASS  a variable is not bound to an alias it already stands for
+##TEST {"name":"a variable is not bound to an alias it already stands for","status":"pass","file":"proofs.ms","line":273}
+PASS  and a goal asked under one still answers
+##TEST {"name":"and a goal asked under one still answers","status":"pass","file":"proofs.ms","line":281}
+PASS  a question reads a variable where the moment goes
+##TEST {"name":"a question reads a variable where the moment goes","status":"pass","file":"proofs.ms","line":290}
+PASS  and it reads as a question rather than a fact
+##TEST {"name":"and it reads as a question rather than a fact","status":"pass","file":"proofs.ms","line":292}
+PASS  every reading answers with the hour it holds for
+##TEST {"name":"every reading answers with the hour it holds for","status":"pass","file":"proofs.ms","line":294}
+PASS  a moment asked for picks the reading whose span holds it
+##TEST {"name":"a moment asked for picks the reading whose span holds it","status":"pass","file":"proofs.ms","line":297}
+PASS  and a moment no span holds matches nothing
+##TEST {"name":"and a moment no span holds matches nothing","status":"pass","file":"proofs.ms","line":300}
+PASS  a moment asked for exactly picks that reading
+##TEST {"name":"a moment asked for exactly picks that reading","status":"pass","file":"proofs.ms","line":303}
+PASS  a reading with no moment answers no moment question
+##TEST {"name":"a reading with no moment answers no moment question","status":"pass","file":"proofs.ms","line":306}
+PASS  and a rule's head and conditions still take no annotation
+##TEST {"name":"and a rule's head and conditions still take no annotation","status":"pass","file":"proofs.ms","line":308}
+PASS  an and(...) question names the moment its reading has to hold for
+##TEST {"name":"an and(...) question names the moment its reading has to hold for","status":"pass","file":"proofs.ms","line":312}
+PASS  while a rule body keeps its conditions bare
+##TEST {"name":"while a rule body keeps its conditions bare","status":"pass","file":"proofs.ms","line":314}
+PASS  a question names its hour as a call
+##TEST {"name":"a question names its hour as a call","status":"pass","file":"proofs.ms","line":327}
+PASS  nine hours from the clock is the reading that covers it
+##TEST {"name":"nine hours from the clock is the reading that covers it","status":"pass","file":"proofs.ms","line":331}
+PASS  a moment a call reaches is matched where no span holds it
+##TEST {"name":"a moment a call reaches is matched where no span holds it","status":"pass","file":"proofs.ms","line":334}
+PASS  the time can be asked for on its own
+##TEST {"name":"the time can be asked for on its own","status":"pass","file":"proofs.ms","line":338}
+PASS  a clock question asks for no fact at all
+##TEST {"name":"a clock question asks for no fact at all","status":"pass","file":"proofs.ms","line":340}
+PASS  a call is not a constraint a rule body checks
+##TEST {"name":"a call is not a constraint a rule body checks","status":"pass","file":"proofs.ms","line":342}
+PASS  add-hours moves a moment, day and all
+##TEST {"name":"add-hours moves a moment, day and all","status":"pass","file":"proofs.ms","line":344}
+PASS  a cold body asks for the reading the call settles
+##TEST {"name":"a cold body asks for the reading the call settles","status":"pass","file":"proofs.ms","line":350}
+PASS  the clock at the place the machine is in is its own
+##TEST {"name":"the clock at the place the machine is in is its own","status":"pass","file":"proofs.ms","line":362}
+PASS  another place's clock is moved by how far the two stand from UTC
+##TEST {"name":"another place's clock is moved by how far the two stand from UTC","status":"pass","file":"proofs.ms","line":364}
+PASS  a place with no known clock has none
+##TEST {"name":"a place with no known clock has none","status":"pass","file":"proofs.ms","line":366}
+PASS  a span's ends can hold a variable and a call
+##TEST {"name":"a span's ends can hold a variable and a call","status":"pass","file":"proofs.ms","line":372}
+PASS  both ends of a span name one variable, asked for once
+##TEST {"name":"both ends of a span name one variable, asked for once","status":"pass","file":"proofs.ms","line":379}
+PASS  a reading inside the window is an answer
+##TEST {"name":"a reading inside the window is an answer","status":"pass","file":"proofs.ms","line":381}
+PASS  a reading after the window's end is not
+##TEST {"name":"a reading after the window's end is not","status":"pass","file":"proofs.ms","line":383}
+PASS  a reading before the window's start is not
+##TEST {"name":"a reading before the window's start is not","status":"pass","file":"proofs.ms","line":385}
+PASS  the window is worked out under the bindings the question made
+##TEST {"name":"the window is worked out under the bindings the question made","status":"pass","file":"proofs.ms","line":388}
+PASS  three hours from the place's clock is the reading that covers it
+##TEST {"name":"three hours from the place's clock is the reading that covers it","status":"pass","file":"proofs.ms","line":392}
+PASS  a call in a constraint field is worked out before it is compared
+##TEST {"name":"a call in a constraint field is worked out before it is compared","status":"pass","file":"proofs.ms","line":401}
+PASS  and the check reads the value it yields
+##TEST {"name":"and the check reads the value it yields","status":"pass","file":"proofs.ms","line":403}
+PASS  a call written with the wrong number of fields is refused where it is read
+##TEST {"name":"a call written with the wrong number of fields is refused where it is read","status":"pass","file":"proofs.ms","line":406}
+PASS  the four arithmetic calls work out their two fields
+##TEST {"name":"the four arithmetic calls work out their two fields","status":"pass","file":"proofs.ms","line":420}
+PASS  and nest, which is how a conversion is written
+##TEST {"name":"and nest, which is how a conversion is written","status":"pass","file":"proofs.ms","line":423}
+PASS  a field that is not a number has no value at all
+##TEST {"name":"a field that is not a number has no value at all","status":"pass","file":"proofs.ms","line":425}
+PASS  and a division by zero is no value rather than an infinity
+##TEST {"name":"and a division by zero is no value rather than an infinity","status":"pass","file":"proofs.ms","line":428}
+PASS  arithmetic is not a constraint a body checks, nor a fact a line stores
+##TEST {"name":"arithmetic is not a constraint a body checks, nor a fact a line stores","status":"pass","file":"proofs.ms","line":430}
+PASS  round cuts a value to the places it is given
+##TEST {"name":"round cuts a value to the places it is given","status":"pass","file":"proofs.ms","line":433}
+PASS  while a value that is not a number has nothing to round
+##TEST {"name":"while a value that is not a number has nothing to round","status":"pass","file":"proofs.ms","line":436}
+PASS  a rule converts through arithmetic, and the value is a number to compare
+##TEST {"name":"a rule converts through arithmetic, and the value is a number to compare","status":"pass","file":"proofs.ms","line":444}
+PASS  and the rule back again lands a floating hair from the reading it started from
+##TEST {"name":"and the rule back again lands a floating hair from the reading it started from","status":"pass","file":"proofs.ms","line":450}
+PASS  rounding the way back makes the pair cancel exactly
+##TEST {"name":"rounding the way back makes the pair cancel exactly","status":"pass","file":"proofs.ms","line":456}
+PASS  a question about one hour takes only the conversion whose reading covers it
+##TEST {"name":"a question about one hour takes only the conversion whose reading covers it","status":"pass","file":"proofs.ms","line":468}
+PASS  and ?when takes the hour the reading it converted held for
+##TEST {"name":"and ?when takes the hour the reading it converted held for","status":"pass","file":"proofs.ms","line":472}
+
+95 passed, 0 failed
+##END {"passed":95,"failed":0,"skipped":0}

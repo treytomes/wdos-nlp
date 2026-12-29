@@ -1,0 +1,23 @@
+PASS  no options reads data/facts.kb
+##TEST {"name":"no options reads data/facts.kb","status":"pass","file":"domain.ms","line":8}
+PASS  no options reads data/rules.kb
+##TEST {"name":"no options reads data/rules.kb","status":"pass","file":"domain.ms","line":9}
+PASS  no options reads data/schema.kb
+##TEST {"name":"no options reads data/schema.kb","status":"pass","file":"domain.ms","line":10}
+PASS  a domain folder holds the three files
+##TEST {"name":"a domain folder holds the three files","status":"pass","file":"domain.ms","line":14}
+PASS  --facts overrides the folder's facts
+##TEST {"name":"--facts overrides the folder's facts","status":"pass","file":"domain.ms","line":23}
+PASS  the folder still provides the rules
+##TEST {"name":"the folder still provides the rules","status":"pass","file":"domain.ms","line":24}
+PASS  --schema overrides the folder's schema
+##TEST {"name":"--schema overrides the folder's schema","status":"pass","file":"domain.ms","line":26}
+PASS  a blank option falls back to the default
+##TEST {"name":"a blank option falls back to the default","status":"pass","file":"domain.ms","line":31}
+PASS  a blank folder falls back to data/
+##TEST {"name":"a blank folder falls back to data/","status":"pass","file":"domain.ms","line":33}
+PASS  --facts alone replaces the default facts file
+##TEST {"name":"--facts alone replaces the default facts file","status":"pass","file":"domain.ms","line":39}
+
+10 passed, 0 failed
+##END {"passed":10,"failed":0,"skipped":0}
