@@ -4,6 +4,29 @@ Run `WDOS_ROOT=PATH node tests/pet/run-tests.mjs` from the repository root.
 Optional `--vm reference|compiled` and `--suite NAME` select exact cases;
 unknown/unsupported selections refuse.
 
+## Quick UI feedback (optional)
+
+From the project root with `WDOS_ROOT` pointing to the [pinned build](../../docs/pet/HANDOFF.md):
+
+```sh
+node tests/pet/run-quick.mjs
+node tests/pet/run-quick.mjs --suite console-inspect --vm compiled
+node tests/pet/test-quick.mjs
+```
+
+The first command runs `console-inspect`, `console-layout`, `console-clock` and
+`console-memory` in that order using the existing runner on both evaluators.
+`--suite` selects one of those four; `--vm` accepts `reference` or `compiled`.
+The last command tests the wrapper with synthetic process results only.
+Unknown or duplicate options, child failures, and missing, duplicate or malformed
+summaries fail the command. Stop at the first failing suite; no retries.
+
+This is **not** the interactive console host, simulation, fault, coverage,
+survival or replay suite. A green result is feedback, not release evidence.
+Use the unfiltered runner and explicit gates below for qualification.
+
+## Authoritative suites
+
 | Suite | Checks | Host |
 | --- | ---: | --- |
 | import | 8 | Both actual evaluators, cold quiet import |
