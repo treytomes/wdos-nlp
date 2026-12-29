@@ -5,7 +5,7 @@ import {resolve} from 'node:path';
 import {pathToFileURL} from 'node:url';
 import {Worker} from 'node:worker_threads';
 
-export async function runDatums(runtime,vfs,files,lines,onPrint=()=>{}) {
+export async function runDatums(runtime,vfs,files,lines,onPrint=()=>{},display=null) {
   const load=path=>import(pathToFileURL(resolve(runtime,path)).href);
   const [{Machine},{createReplWorkerKernel},{APP_CONFIG}]=await Promise.all([
     'src/os/index.js','src/wasm/repl-worker-kernel.js','tools/app-config.mjs',
@@ -17,11 +17,16 @@ export async function runDatums(runtime,vfs,files,lines,onPrint=()=>{}) {
     vfs.close(fd);
   }
   const queue=lines.slice(),workers=[];
-  let printed='',drained=false,fault=null;
+  let printed='',bytes=0,a=NaN,drained=false,fault=null;
   const terminal={canInput:true,column:0,row:0,
     print(text) {
-      printed+=text;
-      assert.ok(Buffer.byteLength(printed)<=1048576,'output limit');
+      // UTF-8 chunks normally end at code point boundaries. Correct the
+      // running total if a surrogate pair crosses the chunk boundary.
+      if(text.length){
+        const b=text.charCodeAt(0);
+        bytes+=Buffer.byteLength(text)-(a>=0xd800&&a<=0xdbff&&b>=0xdc00&&b<=0xdfff?2:0);
+        assert.ok(bytes<=1048576,'output limit');printed+=text;a=text.charCodeAt(text.length-1);
+      }
       onPrint(text);
     },
     clear() {},
@@ -32,6 +37,7 @@ export async function runDatums(runtime,vfs,files,lines,onPrint=()=>{}) {
       return new Promise(()=>{});
     },
   };
+  const device=display?Object.assign(display,{input:terminal.input,print:terminal.print}):terminal;
   const kernel=createReplWorkerKernel({
     runtime:new Uint8Array(readFileSync(resolve(runtime,'assets/wasm/wdos-runtime.wasm'))),
     compiler:new Uint8Array(readFileSync(resolve(runtime,'assets/wasm/wdos-compiler.wasm'))),
@@ -52,7 +58,7 @@ export async function runDatums(runtime,vfs,files,lines,onPrint=()=>{}) {
       };
     },
   });
-  const machine=new Machine({terminal,kernel,vfs});
+  const machine=new Machine({terminal:device,kernel,vfs});
   machine.boot();
   let timer;
   try {

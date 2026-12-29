@@ -1,3 +1,5 @@
+import {replayChild,replayMatrix} from './console-replay.mjs';
+import {checkLab} from './console-host.mjs';
 /** Actual-VM finite Pet checks. No personal init, OS devices or publication. */
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync,mkdtempSync,writeFileSync,mkdirSync} from 'node:fs';
@@ -21,8 +23,8 @@ const reasoningCounts=[23,6,4,4,2,11,8,7,8];
 const reasoningOffsets=[0,4,8,12,16,17,18,19,20,21];
 const args=process.argv.slice(2);
 const options={},suites={import:8,cognition:29,ownership:28,lifecycle:26,quota:7,fault:7,cost:3,
-  generation:25,physiology:30,world:33,actions:73,perception:44,reasoning:73,controller:79,simulation:73,'simulation-fault':64,instance:47,'instance-fault':31,
-  survival:6,'long-run':7,'long-run-batch':7};
+  generation:25,physiology:30,world:33,actions:73,perception:44,reasoning:73,controller:79,'console-layout':49,console:12,'console-clock':16,'console-inspect':19,'console-evidence':39,'console-memory':25,'console-fault':9,'console-break':7,'console-input':8,'console-terminal':7,simulation:73,'simulation-fault':64,instance:47,'instance-fault':31,
+  'console-replay':8,survival:6,'long-run':7,'long-run-batch':7};
 for(let i=0;i<args.length;i+=2) {
   assert.ok(['--vm','--suite'].includes(args[i]) && i+1<args.length &&
     !Object.hasOwn(options,args[i]),
@@ -34,6 +36,7 @@ assert.ok(!selectedVM || ['reference','compiled'].includes(selectedVM),'unknown 
 assert.ok(!selectedSuite || Object.hasOwn(suites,selectedSuite),'unknown suite/no matches');
 assert.ok(!(['long-run','long-run-batch','cost'].includes(selectedSuite) && selectedVM==='reference'),
   'continuous long-run qualification is compiled-only; reference finite ownership is separate');
+if(selectedSuite==='console-replay')assert.equal(selectedVM,'compiled','console replay requires --vm compiled');
 if(selectedSuite==='survival')assert.equal(selectedVM,'compiled','survival requires --vm compiled');
 if(process.env.PET_TEST_CHILD!=='1') {
   mkdirSync('/tmp/opencode',{recursive:true});
@@ -59,7 +62,7 @@ if(process.env.PET_TEST_CHILD!=='1') {
   const runs=[],toolChecks=[];
   function record() {
     writeFileSync(resolve(evidence,'manifest.json'),JSON.stringify({
-      scope:selectedSuite==='survival'?'Pet M2 continuous survival and replay':'Pet M0 regression and M1 generation/physiology/owned-domain qualification plus M2 world, actions, perception, reasoning, controller, simulation and fault handling',
+      scope:selectedSuite==='console-replay'?'Pet M3 production application replay':selectedSuite==='survival'?'Pet M2 continuous survival and replay':'Pet M0 regression and M1 generation/physiology/owned-domain qualification plus M2 world, actions, perception, reasoning, controller, simulation and fault handling',
       runtime,node:process.version,nodeFlags:process.execArgv,runs,toolChecks,
       longRunDeadlineMs:180000,longRunWorkerHeapLimitMiB:256,hashes,
     },null,2)+'\n');
@@ -87,6 +90,7 @@ if(process.env.PET_TEST_CHILD!=='1') {
     assert.equal(result.stderr,'');assert.match(result.stdout,/22 checks passed/u);
     console.log(result.stdout.trim());
   }
+  if(selectedSuite==='console-replay'){replayMatrix(runtime,evidence,runs,record);process.exitCode=0;}
   if(selectedSuite==='survival') {
     console.log('Survival evidence: '+evidence);
     let first;
@@ -113,7 +117,7 @@ if(process.env.PET_TEST_CHILD!=='1') {
   }
   // Both long runs are explicit (roughly 1-2min each), not silently certified
   // by the faster finite default selection.
-  for(const suite of selectedSuite==='survival'?[]:selectedSuite?[selectedSuite]:Object.keys(suites).filter(name=>name!=='survival'&&!name.startsWith('long-run')))
+  for(const suite of ['console-replay','survival'].includes(selectedSuite)?[]:selectedSuite?[selectedSuite]:Object.keys(suites).filter(name=>name!=='survival'&&name!=='console-replay'&&!name.startsWith('long-run')))
     for(const vm of selectedVM?[selectedVM]:['reference','compiled']) {
     if(['long-run','long-run-batch','cost'].includes(suite) && vm==='reference')continue;
     // Independent fixture batches; each child keeps the existing 120s
@@ -141,13 +145,13 @@ if(process.env.PET_TEST_CHILD!=='1') {
       assert.ifError(result.error);
       assert.equal(result.status,0,result.stdout+'\n'+result.stderr);
       assert.equal(result.stderr,'');
-      for(const line of result.stdout.split('\n').filter(line=>/PET_(?:SIM_BOUNDARY|LONG_RUN|STAGE_COST|INSTANCE_BOUNDARIES|CANONICAL_SIZE) /u.test(line)))
+      for(const line of result.stdout.split('\n').filter(line=>/PET_(?:CONSOLE|SIM_BOUNDARY|LONG_RUN|STAGE_COST|INSTANCE_BOUNDARIES|CANONICAL_SIZE) /u.test(line)))
         console.log(line);
     }
     console.log(`${vm}/${suite}: ${suites[suite]}/${suites[suite]} checks pass`);
   }
   console.log('Evidence: '+evidence);
-  if(!selectedSuite)console.log('Survival not run: use --vm compiled --suite survival. M0 long-run and long-run-batch are also explicit.');
+  if(!selectedSuite)console.log('Replay and survival not run: use --vm compiled --suite console-replay and --vm compiled --suite survival. M0 long-run and long-run-batch are also explicit.');
 } else {
   assert.ok(selectedVM && selectedSuite,'child requires exact VM and suite');
   const load=path=>import(pathToFileURL(resolve(runtime,path)).href);
@@ -172,7 +176,10 @@ if(process.env.PET_TEST_CHILD!=='1') {
   stage(resolve(project,'pet'),'/home/pet');
   stage(resolve(project,'tests/pet'),'/home/tests/pet');
   let text;
-  if(selectedSuite==='survival') {
+  if(selectedSuite==='console-replay'){
+    const args=process.argv.splice(2);
+    try {await replayChild(runtime,root,files,process.env.PET_REPLAY);}finally{process.argv.push(...args);}
+  }else if(selectedSuite==='survival') {
     const seed=Number(process.env.PET_SEED);assert.ok(seeds.includes(seed));
     const lines=['(load "/home/tests/pet/test-survival.lisp")',
       `(define trial (pet-simulation-open ${seed} survival-config))`,
@@ -250,13 +257,19 @@ if(process.env.PET_TEST_CHILD!=='1') {
     text=await typeLines([`(run-file "/home/tests/pet/test-${selectedSuite}.lisp")`],
       {compiled:selectedVM==='compiled',vfs:root,files,lib:true});
   }
-  if(!['survival','reasoning','simulation','simulation-fault'].includes(selectedSuite)) {
+  if(!['console-replay','survival','reasoning','simulation','simulation-fault'].includes(selectedSuite)) {
     assert.ok(!/^(?:> )?\s*(?:error:|FAIL\s)|unexpected error|warning:/gmu.test(text),text);
     const summaries=[...text.matchAll(/== RESULT: (\d+)\/(\d+) checks passed ==/gu)];
     assert.equal(summaries.length,1,text);
     assert.equal(Number(summaries[0][1]),suites[selectedSuite],text);
     assert.equal(Number(summaries[0][2]),suites[selectedSuite],text);
     if(selectedSuite!=='long-run')process.stdout.write(text);
+    if(['console','console-fault','console-break','console-input'].includes(selectedSuite) && selectedVM==='compiled') {
+      // WDOS pace fixtures parse process arguments on first import. Pet has
+      // already validated its own flags; do not pass them to another parser.
+      const args=process.argv.splice(2);
+      try {await checkLab(runtime,files,selectedSuite);} finally {process.argv.push(...args);}
+    }
     if(selectedSuite==='instance-fault') {
       const count=await checkInstanceBoundaries(runtime,selectedVM,files)+
         await checkReviewBoundaries(runtime,selectedVM,files)+

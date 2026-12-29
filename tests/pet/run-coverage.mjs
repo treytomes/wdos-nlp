@@ -29,7 +29,15 @@ for(const result of results)for(const point of result.points) {
   merged.set(key,(merged.get(key)??false)||point.covered);
 }
 const covered=[...merged.values()].filter(Boolean).length;
-const report={metric:'instrumentable executable-expression lines',
+function group(ui){
+  const subset=[...merged].filter(([key])=>key.startsWith('pet/console')===ui);
+  const n=subset.filter(([,hit])=>hit).length;
+  return {covered:n,total:subset.length,percent:Math.round(10000*n/subset.length)/100};
+}
+const groups={core:group(false),ui:group(true)};
+assert.equal(groups.core.total+groups.ui.total,merged.size);
+console.log('Merged attribution:',groups);
+const report={groups,metric:'instrumentable executable-expression lines',
   targetPercent:80,covered,total:merged.size,percent:Math.round(10000*covered/merged.size)/100,
   generatedRecordCode:'excluded/unattributed',originalBaseline:'not instrumented; unmeasured',
   results:results.map(({points,...rest})=>rest)};

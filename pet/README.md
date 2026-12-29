@@ -131,3 +131,20 @@ Template/source compatibility must be explicit before persistence is implemented
 The console laboratory will follow EDIT's design patterns for menus, layout,
 damage/recovery and one input loop, without importing EDIT. EDIT is not included
 in this source handoff.
+## Pet M3 · console laboratory (#14)
+
+Mount the project root as `/home` in a compatible WDOS test environment, not just `pet/`. Use a separate test folder. At the WDOS prompt:
+
+```lisp
+(require "/home/pet/console.lisp")
+(load "/home/tests/pet/test-survival.lisp")
+(define result (pet-lab-run 42 survival-config))
+```
+
+This loads the example habitat, not an automated trial. `pet-lab-run` accepts the M2 seed and configuration. It starts paused on completed tick 0 in Beliefs. The pet is `@`, observed food `%`, bed `=`, remembered locations `f`/`b`, and last observed absence `x`. Expired observations do not mark the map. `V` changes perspective without teaching the pet anything. In World Truth `x` means depleted. Press `A` to toggle ASCII. At seed 42 compare both perspectives at tick 6; look at the feeding decision at tick 46 and completion at tick 49.
+
+Space toggles Run/Pause, S steps while paused, F switches Normal/Fast, F10 opens menus, F1 opens help, I freezes the inspector. Use Left/Right for organism, observations, claims, proofs and forward reasons, ranks, action history, claim changes and perspective details. Up/Down scroll, Esc dismisses. Q quits and returns the last copied state. No actions direct the pet. The inspector explains recorded evidence, not a fresh inference or a complete firing log.
+
+Use at least 40×12, preferably 80×25 or larger. The menu, identity and shortcuts dock to the edges; habitat, organism and evidence share the remaining cells. Resizing or returning from the debugger pauses the lab. Release S, Enter and Space and wait for a completed repaint and an empty input turn before a new command. Continue is not Run. Never retry a tick after uncertain completion. Locked diagnostics distinguish the last verified frame from partial inspection; Quit propagates the original error after cleanup. An acquisition error has no completed tick; Q or Esc acknowledges it. Abort and failed rendering unwind; no guarantee is made after a VM trap.
+
+With the pinned WDOS checkout in `WDOS_ROOT`, ordinary finite tests are included in `node tests/pet/run-tests.mjs`. Run `node tests/pet/run-tests.mjs --vm compiled --suite console-replay` separately from `node tests/pet/run-tests.mjs --vm compiled --suite survival`. Replay compares seed 42 with a continuous headless run, each of two sizes and speeds paired across counting and actual drawing. Injected time is not physical animation speed. Only the painting path verifies cell writes. See `node tests/pet/run-coverage.mjs` for supplementary instrumented attribution. Test hosts use isolated memory filesystems, not the installed desktop application.
