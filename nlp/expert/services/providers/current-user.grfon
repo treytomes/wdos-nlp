@@ -1,0 +1,30 @@
+// The app's own current user, answered by a script rather than a service.
+//
+// It provides has-user-name rather than has-name: has-name is the geocoder's word for what a place
+// is called, and a name is one of its result's lines; this is a fact about the person using the app,
+// onto the subject `session`.
+//
+// The endpoint's `script:` is its whole answer: `request` holds the validated request and `result`
+// is the value the reply half reads exactly as it reads a service's JSON. The code lives here, in
+// the document it feeds, so a provider is one file and an editor can show both halves together.
+service: current-user
+base: local://app
+
+endpoints: {
+  whoami: {
+    path: /whoami
+    params: {
+      {name: place; type: text; doc: The subject the reply is read onto.}
+    }
+    script: result = \{\"name\"\: env.HS_CURRENT_USER\}
+    provides: {
+      {fact: {has-user-name; session; ?name}; request: {place: session}}
+    }
+    reply: {
+      require: {}
+      request: {place}
+      subject: {name: place; from: {?place}}
+      facts: {{has-user-name; ?place; $.name}}
+    }
+  }
+}

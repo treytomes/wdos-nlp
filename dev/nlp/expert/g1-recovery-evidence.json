@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-17",
+  "command": "node dev/nlp/expert/run-phase6.mjs --suite g1-recovery",
+  "status": 0,
+  "records": [
+    "G1 RECOVERY COST reference: {\"sampleMs\":[23,20,25,13,15,14,12,12,12,16,12,14,13,11,7,8,7,8,6,7,7,6,11,11,11,11,10,11],\"minMs\":6,\"maxMs\":25,\"sumMs\":333,\"scope\":\"reset/rebuild, assertions, idempotent rerun and independent control; not reset-only timing\"}",
+    "PHASE6 METRICS reference/g1-recovery: {\"wallMs\":648,\"maxRSSKiB\":112832}",
+    "reference/g1-recovery: 672/672 checks pass",
+    "G1 RECOVERY COST compiled: {\"sampleMs\":[28,18,26,15,16,15,18,14,13,14,15,13,14,14,8,7,8,7,8,8,8,12,13,14,14,16,15,18],\"minMs\":7,\"maxMs\":28,\"sumMs\":389,\"scope\":\"reset/rebuild, assertions, idempotent rerun and independent control; not reset-only timing\"}",
+    "PHASE6 METRICS compiled/g1-recovery: {\"wallMs\":5607,\"maxRSSKiB\":296536}",
+    "compiled/g1-recovery: 672/672 checks pass"
+  ],
+  "nodeVersion": "v25.8.2",
+  "runtimeRevision": "362b9370afc9faeb48a68adf599f6430a955e89a",
+  "runtimeDirty": false,
+  "runtimeHashes": {
+    "assets/wasm/wdos-runtime.wasm": "aa523f537f369ead13627f2f6bbd810b7f5bd2513cdddf87c6aa51e482230352",
+    "assets/wasm/wdos-compiler.wasm": "8719ccb178b37dafc2a5c2356b3d0a7b8b830398edcd3d137bf05ca59e1c53ae",
+    "src/cog/interpreter.js": "0bef98efa13f99471355583489f6ef911c58346c755e44522c8a87304a9461c8"
+  }
+}

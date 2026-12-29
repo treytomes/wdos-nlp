@@ -1,0 +1,45 @@
+{
+  "name": "wdos-expert-notebooks",
+  "displayName": "wdos Expert Notebooks",
+  "description": "Explicit offline wdos Expert notebooks and bounded Lisp test discovery.",
+  "publisher": "wdos-local",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "engines": {"vscode": "^1.90.0"},
+  "main": "./extension.cjs",
+  "categories": ["Notebooks", "Programming Languages", "Testing"],
+  "activationEvents": ["onNotebook:wdos-expert-notebook", "onLanguage:micro-expert-kb", "onLanguage:wdos-expert-grfon", "workspaceContains:**/test/test-*.lisp"],
+  "contributes": {
+    "languages": [
+      {"id": "micro-expert-kb", "aliases": ["wdos Expert Knowledge"], "extensions": [".kb"], "configuration": "./language-configuration.json"},
+      {"id": "wdos-expert-grfon", "aliases": ["wdos Expert Service"], "extensions": [".grfon"]}
+    ],
+    "grammars": [
+      {"language": "micro-expert-kb", "scopeName": "source.wdos-expert-kb", "path": "./syntaxes/knowledge.tmLanguage.json"},
+      {"language": "wdos-expert-grfon", "scopeName": "source.wdos-expert-grfon", "path": "./syntaxes/grfon.tmLanguage.json"}
+    ],
+    "notebooks": [{"type": "wdos-expert-notebook", "displayName": "wdos Expert Notebook (offline)", "selector": [{"filenamePattern": "*.kbnb"}], "priority": "option"}],
+    "commands": [
+      {"command": "wdosExpert.newNotebook", "title": "wdos Expert: New Notebook"},
+      {"command": "wdosExpert.restartNotebook", "title": "wdos Expert: Restart Notebook", "icon": "$(debug-restart)"},
+      {"command": "wdosExpert.stopNotebook", "title": "wdos Expert: Stop Notebook", "icon": "$(debug-stop)"},
+      {"command": "wdosExpert.describeService", "title": "wdos Expert: Describe Service Schema"},
+      {"command": "wdosExpert.validateService", "title": "wdos Expert: Validate Selected Service"},
+      {"command": "wdosExpert.refreshTests", "title": "wdos Expert: Refresh Lisp Tests"}
+    ],
+    "menus": {"notebook/toolbar": [
+      {"command": "wdosExpert.restartNotebook", "when": "notebookType == wdos-expert-notebook", "group": "navigation@1"},
+      {"command": "wdosExpert.stopNotebook", "when": "notebookType == wdos-expert-notebook", "group": "navigation@2"}
+    ]},
+    "notebookRenderer": [{"id": "wdos-expert-safe-output", "displayName": "wdos Expert diagrams and asks", "entrypoint": "./renderer.js", "mimeTypes": ["application/vnd.wdos.expert.ask+json", "application/vnd.wdos.expert.svg+json"], "requiresMessaging": "always"}],
+    "configuration": {"title": "wdos Expert", "properties": {
+      "wdosExpert.runtimeRoot": {"type": "string", "default": "", "description": "Explicit absolute wdos runtime directory. No sibling/PATH/environment discovery."},
+      "wdosExpert.nodePath": {"type": "string", "default": "", "description": "Explicit absolute Node.js 24+ executable (not VS Code's Electron executable)."},
+      "wdosExpert.projectDir": {"type": "string", "default": "", "description": "Project root, relative to the notebook's workspace. Empty uses that workspace or notebook folder."},
+      "wdosExpert.domain": {"type": "string", "default": "", "description": "Explicit domain snapshot directory relative to projectDir. Empty starts an empty notebook."},
+      "wdosExpert.timeoutMs": {"type": "integer", "default": 300000, "minimum": 1000, "maximum": 900000},
+      "wdosExpert.maxOutputBytes": {"type": "integer", "default": 4194304, "minimum": 1024, "maximum": 67108864}
+    }}
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "cells": [
+    {"kind": "markdown", "language": "markdown", "source": "# Explicit forward reasons and diagrams\n\nFacts and rules do not implicitly advance the network. `/forward` is explicit, `/why` reports actual supports, and a standalone `/mermaid all` cell returns text and bounded static SVG without a file export. Inside a multi-command cell Mermaid remains text-only."},
+    {"kind": "code", "language": "micro-expert-kb", "source": "p(a,b)\nq(?a,?b) => p(?a,?b)\n/network\n/forward q"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/why q(a,b)\n/conflicts"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/mermaid all"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/retract p(a,b)\n/forward q\n/facts"}
+  ]
+}

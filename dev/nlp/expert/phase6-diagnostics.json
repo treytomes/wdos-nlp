@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "commandTemplate": "node dev/nlp/expert/benchmark.mjs --vm EVALUATOR --workload g2-full-rule --diagnostics on",
+  "scope": "Cumulative forward plus query counters in this initial capture; subsequent runner version reports/resets counters before the query and includes at most eight compact key outlines. Not uninstrumented timing.",
+  "reference": {
+    "status": 1,
+    "capture": "/tmp/opencode/expert-benchmark-H4dIV7",
+    "wallMs": 10665,
+    "loadMs": 492,
+    "forwardMs": 4704,
+    "maxRSSKiB": 252192,
+    "forwardState": [54,18,250],
+    "finalCounters": {"calls":7903,"visited":0,"memoHits":24,"memoMisses":7879,"freshen":28152,"adapters":80,"sampledKeys":128,"keyCap":128,"memoEntries":0,"reteJoins":2462},
+    "lastPreFailureCounters": {"calls":7000,"visited":0,"memoHits":24,"memoMisses":6975,"freshen":22938,"adapters":80,"sampledKeys":128,"keyCap":128,"memoEntries":4263,"reteJoins":2462},
+    "failure": "error: interrupted: the form ran past its time budget",
+    "cleanup": "Ordinary domain query unwind reset memo to0. No completed result/proof/order evidence from this failed query."
+  },
+  "compiled": {
+    "status": 1,
+    "capture": "/tmp/opencode/expert-benchmark-4xYMk2",
+    "wallMs": 60131,
+    "loadMs": 143,
+    "forwardMs": 6868,
+    "maxRSSKiB": 371468,
+    "forwardState": [54,18,250],
+    "lastCapturedCounters": {"calls":2000,"visited":0,"memoHits":16,"memoMisses":1983,"freshen":0,"adapters":58,"sampledKeys":128,"keyCap":128,"memoEntries":0,"reteJoins":2462},
+    "failure": "upstream compiled transcript60s deadline; no post-query counters/completion",
+    "limitation": "Only forward progress was delivered before deadline. Do not infer compiled query counters or cleanup from reference evidence."
+  },
+  "diagnosis": "Reference counters show low memo reuse and many rule freshenings after forward, with zero visited hits in the captured domain path. Full pattern/environment/time memo keys carry fresh names/support state and are not variant tables. This supports redundant re-proving as a candidate, not proof that changing memo keys safely preserves alternate support/proof/order/depth/temporal/freshness contracts. No engine optimization or budget increase was made."
+}

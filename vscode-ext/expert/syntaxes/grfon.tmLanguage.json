@@ -1,0 +1,11 @@
+{
+  "name": "wdos Expert Service", "scopeName": "source.wdos-expert-grfon",
+  "patterns": [
+    {"name": "comment.line", "match": "//.*$"},
+    {"name": "string.quoted.double", "begin": "\"", "end": "\"", "patterns": [{"name": "constant.character.escape", "match": "\\\\."}]},
+    {"name": "entity.name.tag", "match": "^\\s*[A-Za-z][A-Za-z0-9_-]*(?=\\s*:)"},
+    {"name": "constant.language", "match": "\\b(true|false|null)\\b"},
+    {"name": "constant.numeric", "match": "(?<![\\w.])-?\\d+(?:\\.\\d+)?"},
+    {"name": "punctuation", "match": "[{}\\[\\]:,]"}
+  ]
+}

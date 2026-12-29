@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "cells": [
+    {"kind": "markdown", "language": "markdown", "source": "# Frozen family, offline\n\nThe three explicit loads read bundled domain files, never your personal home. Questions do not automatically run forward inference or write files."},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/load-schema /home/nlp/expert/domains/family/schema.kb\n/load-facts /home/nlp/expert/domains/family/facts.kb\n/load-rules /home/nlp/expert/domains/family/rules.kb"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "is-parent-of(?parent,tim)\n/facts"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/rules"}
+  ]
+}

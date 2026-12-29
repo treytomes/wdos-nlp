@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "origin": "Manually derived finite cases from pinned source contracts and original tests, before execution. Not generated from either engine. G4 expectations remain independently frozen in the existing G4 corpus.",
+  "normalization": "Answer sets only: number of distinct selected-variable rows, colon, lexically sorted rows joined by semicolon; each row joins scalar termText values by comma. Ground success is 1:, failure 0:. No discovery/proof order or CF normalization is implied.",
+  "clock": "2026-12-16",
+  "cases": [
+    {"id":"P7-C01","feature":"P7-F04","kind":"query","facts":"p(a,b)","rules":"","query":"p(a,b)","vars":[],"reference":"1:","target":"1:","witness":"test/relations.ms:58"},
+    {"id":"P7-C02","feature":"P7-F01","kind":"query","facts":"p(a,\"24\")","rules":"","query":"p(a,24)","vars":[],"reference":"0:","target":"0:","witness":"test/display.ms:138"},
+    {"id":"P7-C03","feature":"P7-F07","kind":"query","facts":"p(a,2)","rules":"q(?x,?n) => p(?x,?v), equal(?n,add(multiply(?v,2),3))","query":"q(a,?n)","vars":["n"],"reference":"1:7","target":"1:7","witness":"test/proofs.ms:420"},
+    {"id":"P7-C04","feature":"P7-F06","kind":"query","facts":"p(a,b)","rules":"q(?x,?y) => p(?x,?y), not(blocked(?x,?local))","query":"q(a,?y)","vars":["y"],"reference":"1:b","target":"1:b","witness":"test/proofs.ms:223"},
+    {"id":"P7-C05","feature":"P7-F06","kind":"query","facts":"p(a,b)\nblocked(a,c)","rules":"q(?x,?y) => p(?x,?y), not(blocked(?x,?local))","query":"q(a,?y)","vars":["y"],"reference":"0:","target":"0:","witness":"test/absence.ms:153"},
+    {"id":"P7-C06","feature":"P7-F02","kind":"facts-reader","text":"p(a)","reference":"REFUSE","target":"REFUSE","witness":"test/display.ms:52"},
+    {"id":"P7-C07","feature":"P7-F03","kind":"unique","schema":"p(text,unique(number))","facts":"p(a,1)\np(a,2)","reference":"REFUSE","target":"REFUSE","witness":"test/loaders.ms:251"},
+    {"id":"P7-C08","feature":"P7-F11","kind":"query","facts":"p(a,b) @ [9:30,10:00]","rules":"","query":"p(a,b) @ 10:00","vars":[],"reference":"1:","target":"1:","witness":"test/temporal.ms (inclusive contains)"},
+    {"id":"P7-C09","feature":"P7-F11","kind":"query","facts":"p(a,b) @ [10:00,9:30]","rules":"","query":"p(a,b) @ 10:00:01","vars":[],"reference":"0:","target":"0:","witness":"src/temporal.ms:415-433"},
+    {"id":"P7-C10","feature":"P7-F12","kind":"query","facts":"p(a,b) @ 9:30\np(a,b) @ 10:00","rules":"","query":"p(a,b) @ ?when","vars":["when"],"reference":"2:10:00;9:30","target":"2:10:00;9:30","witness":"test/proofs.ms:294"},
+    {"id":"P7-C11","feature":"P7-F09","kind":"query","facts":"p(a,b) ~ 0%","rules":"","query":"p(a,b)","vars":[],"reference":"1:","target":"0:","decision":"P7-D01","witness":"test/display.ms:199; src/session.ms:27"},
+    {"id":"P7-C12","feature":"P7-F09","kind":"query","facts":"p(a,b) ~ 10%","rules":"q(?x,?y) => p(?x,?y)","query":"q(a,b)","vars":[],"reference":"1:","target":"0:","decision":"P7-D01","witness":"src/session.ms:27; src/triples.ms proof confidence"},
+    {"id":"P7-C13","feature":"P7-F18","kind":"query","facts":"married-to(a,b)","rules":"married-to(?y,?x) => married-to(?x,?y)","query":"married-to(?x,?y)","vars":["x","y"],"reference":"1:a,b","target":"1:a,b","logicalClosure":"2:a,b;b,a","decision":"P7-D05","witness":"test/rete.ms:515-529; both engines' open visited guards"},
+    {"id":"P7-C14","feature":"P7-F18","kind":"query","facts":"edge(a,b)\nedge(b,c)","rules":"path(?x,?y) => edge(?x,?y)\npath(?x,?z) => edge(?x,?y), path(?y,?z)","query":"path(?x,?y)","vars":["x","y"],"reference":"3:a,b;a,c;b,c","target":"3:a,b;a,c;b,c","witness":"test/recursion.ms:47"},
+    {"id":"P7-C15","feature":"P7-F19","kind":"forward","facts":"p(a,b)","rules":"q(?x,?y) => p(?x,?y)","query":"q(a,?y)","vars":["y"],"reference":"1:b","target":"1:b","witness":"test/rete.ms:88"},
+    {"id":"P7-C16","feature":"P7-F20","kind":"forward","facts":"p(a,b)","rules":"q(?x,?y) => p(?x,?y), not(blocked(?x,?local))","query":"q(a,b)","vars":[],"reference":"0:","target":"1:","decision":"P7-D06","witness":"test/rete.ms:230"},
+    {"id":"P7-C17","feature":"P7-F19","kind":"retract-forward","facts":"p(a,b)","rules":"q(?x,?y) => p(?x,?y)","query":"q(a,b)","vars":[],"retract":"p(a,b)","reference":"0:","target":"0:","witness":"test/rete.ms retraction"},
+    {"id":"P7-C18","feature":"P7-F19","kind":"repeat-forward","facts":"p(a,b)","rules":"q(?x,?y) => p(?x,?y)","query":"q(a,b)","vars":[],"reference":"1:","target":"1:","witness":"test/rete.ms:98"},
+    {"id":"P7-C19","feature":"P7-F02","kind":"rules-reader","text":"q(?x,?y) @ 9:30 => p(?x,?y)","reference":"REFUSE","target":"REFUSE","witness":"test/display.ms:237"},
+    {"id":"P7-C20","feature":"P7-F08","kind":"query","facts":"p(a,1)","rules":"q(?x,?n) => p(?x,?v), equal(?n,round(1.25,1.5))","query":"q(a,?n)","vars":["n"],"reference":"1:1.3","target":"0:","decision":"P7-D07","witness":"g4-inputs.json/g4-reference.json independently captured fractional precision"},
+    {"id":"P7-C21","feature":"P7-F17","kind":"reset","facts":"p(a,b)","rules":"","query":"p(a,b)","vars":[],"reference":"0:","target":"0:","witness":"src/engine.ms:36; Phase2 reset lifecycle"},
+    {"id":"P7-C22","feature":"P7-F01","kind":"facts-reader","text":"p(a,\"http://example.com/x\") // comment","reference":"ACCEPT","target":"ACCEPT","witness":"test/knowledge.ms:404"},
+    {"id":"P7-C23","feature":"P7-F18","kind":"forward","facts":"married-to(a,b)","rules":"married-to(?y,?x) => married-to(?x,?y)","query":"married-to(?x,?y)","vars":["x","y"],"reference":"2:a,b;b,a","target":"2:a,b;b,a","decision":"P7-D05","witness":"test/rete.ms:515-529; finite symmetric closure"},
+    {"id":"P7-C24","feature":"P7-F18","kind":"query","facts":"married-to(a,b)","rules":"married-to(?y,?x) => married-to(?x,?y)","query":"married-to(b,a)","vars":[],"reference":"1:","target":"1:","decision":"P7-D05","witness":"test/relations.ms:30"}
+  ]
+}

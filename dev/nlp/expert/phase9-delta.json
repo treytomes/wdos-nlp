@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "parentSnapshot": "874b389",
+  "historicalManifest": "phase7-preserved.json",
+  "previousDelta": "phase8-delta.json",
+  "scope": "Explicit Phase9 changes layered over Phase8; no historical manifest/expected/corpus/capture replacement. README/TODO are intentionally editable current summaries.",
+  "files": {
+    "nlp/expert/domain/init.lisp": {
+      "from": "d2905e1a071cf0e20b6f032677cdaae557c7f009466ddeee807bda6464b7fb35",
+      "to": "407d25e46301c1f5312189753207c5aba758a4132ed4351673a37f2b07375075",
+      "reason": "Explicit default-off provider-disagreement staging parameter; legacy/canonical uniqueness, CF and queries unchanged."
+    },
+    "nlp/expert/parity/session.lisp": {
+      "from": "2845edb932b3deee03ba68f3990d3af150122b63520830e8d09fa9c1d03e4206",
+      "to": "893e234f7609afb43db8f78d8430a8a42ad9c908ff46ef28871d22ff5deda82e",
+      "reason": "Opt-in annotated lease staging/snapshot policy and full unit/clock-fact/rule prevalidation; unchanged Phase8 history, fingerprints, paths and legacy forward."
+    },
+    "nlp/expert/parity/init.lisp": {
+      "from": "0a87dfb8a415666ef6796110114ebfe4ee6a7df043c5d9c1c869c561a3291c78",
+      "to": "238422cf982e472b74e8647aea1129447fa93f139a95a3e227ea36c6139fc5e1",
+      "reason": "Quiet new definitions and opt-in Phase9 diagnostics/questions/retraction/help; default Phase8 exact behavior remains unchanged."
+    },
+    "dev/nlp/run-expert-tests.mjs": {
+      "from": "a4117d9af256d61e2a89084bf5baf8871bf2401e4b53f4601db95d033372c705",
+      "to": "4f24493b228fe69498e2c0eab72997f4ad163a1ff9ed2c3d48b03fc47c7e286f",
+      "reason": "Register136 new actual VM checks per evaluator and6 exact compiled CLI captures; preserve all7337 earlier checks/catalog entries."
+    },
+    "dev/nlp/expert/check-phase7.mjs": {
+      "from": "25783b0b30208292dab7c63b9dfd4b39ef2ce7d6cfbb671702d3500299b43023",
+      "to": "e8d8fa57a2ef47e332626f19818d2a857ce80237d1a0e46951575dfd04221654",
+      "reason": "Verify explicit Phase9 SHA chain over immutable historical Phase7 manifest and Phase8 delta, without Git/source dependency or manifest regeneration."
+    },
+    "nlp/expert/docs/parity-matrix.json": {
+      "from": "2fd286fa1c24d5da67cd81cde8ddde42c9adc642c5184bca3886aaf547e5357a",
+      "to": "f7b2b652f8da147281ba59142d7a0441411943569f49a7f80932320e05226371",
+      "reason": "Current scoped temporal/annotation/provenance witnesses; all12 historical decisions and original corpus ownership unchanged."
+    },
+    "nlp/expert/docs/parity-matrix.md": {
+      "from": "5dd6e1840689ee60b26995365eafa3a79085968796dfcfe4e3c82435ed3c816c",
+      "to": "9fc850c057b69b20c9982771d58c429ec705da2b5e41ad046a89cc7b8efcf0da",
+      "reason": "Regenerated readable current target view only, not original reference inventory/captures/witness ownership."
+    }
+  }
+}

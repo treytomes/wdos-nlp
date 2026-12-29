@@ -1,0 +1,71 @@
+PASS  a missing answer is explained
+##TEST {"name":"a missing answer is explained","status":"pass","file":"absence.ms","line":27}
+PASS  the report names the needed fact
+##TEST {"name":"the report names the needed fact","status":"pass","file":"absence.ms","line":28}
+PASS  the needed fact keeps the query's variables
+##TEST {"name":"the needed fact keeps the query's variables","status":"pass","file":"absence.ms","line":30}
+PASS  a ground goal asks for itself
+##TEST {"name":"a ground goal asks for itself","status":"pass","file":"absence.ms","line":34}
+PASS  the rule path is reported
+##TEST {"name":"the rule path is reported","status":"pass","file":"absence.ms","line":48}
+PASS  the rule itself is named
+##TEST {"name":"the rule itself is named","status":"pass","file":"absence.ms","line":49}
+PASS  the body condition that is missing is named
+##TEST {"name":"the body condition that is missing is named","status":"pass","file":"absence.ms","line":51}
+PASS  conditions behind the gap are listed
+##TEST {"name":"conditions behind the gap are listed","status":"pass","file":"absence.ms","line":60}
+PASS  the first missing fact
+##TEST {"name":"the first missing fact","status":"pass","file":"absence.ms","line":61}
+PASS  the condition that fact would settle is marked, not asked for
+##TEST {"name":"the condition that fact would settle is marked, not asked for","status":"pass","file":"absence.ms","line":63}
+PASS  a body whose conditions only hold apart still names its rule
+##TEST {"name":"a body whose conditions only hold apart still names its rule","status":"pass","file":"absence.ms","line":80}
+PASS  the facts it would need are reported as one set
+##TEST {"name":"the facts it would need are reported as one set","status":"pass","file":"absence.ms","line":81}
+PASS  the condition those facts would settle is tagged
+##TEST {"name":"the condition those facts would settle is tagged","status":"pass","file":"absence.ms","line":83}
+PASS  depth 0 reports facts only
+##TEST {"name":"depth 0 reports facts only","status":"pass","file":"absence.ms","line":89}
+PASS  both readings of the nested goal are offered
+##TEST {"name":"both readings of the nested goal are offered","status":"pass","file":"absence.ms","line":95}
+PASS  the nested rule's own condition is named as one to check
+##TEST {"name":"the nested rule's own condition is named as one to check","status":"pass","file":"absence.ms","line":96}
+PASS  a rule variable that would read the same shows primed
+##TEST {"name":"a rule variable that would read the same shows primed","status":"pass","file":"absence.ms","line":106}
+PASS  the primed name is explained once, at the end
+##TEST {"name":"the primed name is explained once, at the end","status":"pass","file":"absence.ms","line":108}
+PASS  a condition the listed facts would bind is marked
+##TEST {"name":"a condition the listed facts would bind is marked","status":"pass","file":"absence.ms","line":111}
+PASS  both alternatives are offered
+##TEST {"name":"both alternatives are offered","status":"pass","file":"absence.ms","line":121}
+PASS  the query's own shape is offered too
+##TEST {"name":"the query's own shape is offered too","status":"pass","file":"absence.ms","line":122}
+PASS  the rule is named once per alternative
+##TEST {"name":"the rule is named once per alternative","status":"pass","file":"absence.ms","line":123}
+PASS  the first alternative names its fact
+##TEST {"name":"the first alternative names its fact","status":"pass","file":"absence.ms","line":125}
+PASS  the second alternative names its fact
+##TEST {"name":"the second alternative names its fact","status":"pass","file":"absence.ms","line":127}
+PASS  a negation that holds asks for no fact
+##TEST {"name":"a negation that holds asks for no fact","status":"pass","file":"absence.ms","line":138}
+PASS  the fact the body still needs is the one before it
+##TEST {"name":"the fact the body still needs is the one before it","status":"pass","file":"absence.ms","line":139}
+PASS  the rule line prints the negation it checks
+##TEST {"name":"the rule line prints the negation it checks","status":"pass","file":"absence.ms","line":141}
+PASS  a body its negation rules out is not offered
+##TEST {"name":"a body its negation rules out is not offered","status":"pass","file":"absence.ms","line":153}
+PASS  only the query's own shape is left
+##TEST {"name":"only the query's own shape is left","status":"pass","file":"absence.ms","line":154}
+PASS  an unpainted report stays plain text
+##TEST {"name":"an unpainted report stays plain text","status":"pass","file":"absence.ms","line":159}
+PASS  a painted header opens and closes its line
+##TEST {"name":"a painted header opens and closes its line","status":"pass","file":"absence.ms","line":166}
+PASS  a painted fact dims each variable inside it
+##TEST {"name":"a painted fact dims each variable inside it","status":"pass","file":"absence.ms","line":168}
+PASS  a painted rule path opens with its rule
+##TEST {"name":"a painted rule path opens with its rule","status":"pass","file":"absence.ms","line":173}
+PASS  a painted rule path paints the facts under it
+##TEST {"name":"a painted rule path paints the facts under it","status":"pass","file":"absence.ms","line":176}
+
+34 passed, 0 failed
+##END {"passed":34,"failed":0,"skipped":0}

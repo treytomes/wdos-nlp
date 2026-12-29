@@ -1,0 +1,37 @@
+;;; Benchmark-only instrumentation; inclusive nested timings are not additive.
+(define %upstream-profile (make-hash-table))
+(define (%upstream-measure label thunk)
+  (let ((start (get-internal-real-time)))
+    (let ((result (thunk)))
+      (let* ((elapsed (- (get-internal-real-time) start))
+             (old (hash-table-ref/default %upstream-profile label '(0 0 0))))
+        (hash-table-set! %upstream-profile label
+          (list (+ 1 (car old)) (+ elapsed (cadr old)) (max elapsed (caddr old)))))
+      result)))
+(define-macro (upstream-profile-wrap name)
+  `(let ((original ,name))
+     (set! ,name (lambda args
+       (%upstream-measure ,(symbol->string name) (lambda () (apply original args)))))))
+(upstream-profile-wrap sha256-file)
+(upstream-profile-wrap unzip)
+(upstream-profile-wrap %ui-wordnet)
+(upstream-profile-wrap %ui-pos)
+(upstream-profile-wrap dataset-prepare)
+(upstream-profile-wrap dataset-install-prepared)
+(upstream-profile-wrap dataset-verify)
+(upstream-profile-wrap %dd-copy)
+(upstream-profile-wrap %dd-verify)
+(define (upstream-profile-reset!)
+  (set! %upstream-profile (make-hash-table)))
+(define (upstream-profile-report)
+  (display "UPSTREAM_STAGES ")
+  (json-write
+    (list->vector
+      (map (lambda (label)
+             (let ((value (hash-table-ref %upstream-profile label)))
+               (alist->hash-table
+                 (list (cons "stage" label) (cons "calls" (car value))
+                       (cons "inclusiveMilliseconds" (cadr value))
+                       (cons "maximumMilliseconds" (caddr value))))))
+           (sort (hash-table-keys %upstream-profile) string<?))))
+  (newline))

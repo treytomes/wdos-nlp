@@ -1,0 +1,18 @@
+{
+  "schemaVersion":1,
+  "meaning":"Exact original G3 fixture sources before approved preparation; timed production expectations unchanged.",
+  "files":{
+    "existing-component":"5f46abbfdd1df41f72aa5170edfcd717a0ef810b5eced9457ae7977f87a163be",
+    "existing-domain":"35c30775778fbc193927b2a290599c4cfc64d7f5052aa8785460380ce4aebc80",
+    "ordinary-domain":"600087d3d0f47c96867f7e6b0acd4704c7ac3852e20fdeadd3b81a7aa85e95c5",
+    "ordinary-component":"47a45d74b08abf5be7b9f9d4cd7123123c446f153f893c1ad202664b7011c5b6",
+    "domain-SIGINT":"dccb0770e889c708c8c06dd1cf850975b82d5e8ed2e6885f7cb44a61238f8a56",
+    "domain-SIGTERM":"dccb0770e889c708c8c06dd1cf850975b82d5e8ed2e6885f7cb44a61238f8a56",
+    "domain-SIGKILL":"dccb0770e889c708c8c06dd1cf850975b82d5e8ed2e6885f7cb44a61238f8a56",
+    "domain-deadline":"dccb0770e889c708c8c06dd1cf850975b82d5e8ed2e6885f7cb44a61238f8a56",
+    "component-SIGINT":"d8fe149dde9b1960565053508ce72dfd11548f802f53775813a1303b84a21b9a",
+    "component-SIGTERM":"d8fe149dde9b1960565053508ce72dfd11548f802f53775813a1303b84a21b9a",
+    "component-SIGKILL":"d8fe149dde9b1960565053508ce72dfd11548f802f53775813a1303b84a21b9a",
+    "component-deadline":"d8fe149dde9b1960565053508ce72dfd11548f802f53775813a1303b84a21b9a"
+  }
+}

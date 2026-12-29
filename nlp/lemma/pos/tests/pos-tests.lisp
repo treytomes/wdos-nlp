@@ -1,0 +1,118 @@
+;;; pos-tests.lisp -- inference, feature, mapping, loader and gold-set tests.
+;;; (run-file "nlp/lemma/pos/tests/pos-tests.lisp")
+;;; Gold is independently labelled; parity fixtures come from actual NLTK.
+
+(require "../english-pos.lisp")
+(require "../perceptron.lisp")
+(require "../../../treebank-tokenizer.lisp")
+(require "nltk-fixtures.lisp")
+
+(define *pos-test-count* 0)
+(define (pos-check condition label)
+	(unless condition (error (string-append "POS test failed: " label)))
+	(set! *pos-test-count* (+ *pos-test-count* 1)))
+
+(for-each
+	(lambda (fixture)
+		(let ((text (car fixture)) (tokens (cadr fixture))
+			  (normal (caddr fixture)) (without (cadddr fixture)))
+			(pos-check (equal? (treebank-tokenize text) tokens) "tokenizer alignment")
+			(pos-check (equal? (english-pos-tags tokens) normal) (string-append "NLTK tags: " text))
+			(pos-check (equal? (english-pos-tags tokens #f) without) (string-append "NLTK no-dictionary tags: " text))
+			(pos-check (equal? (map car (english-pos-tag tokens)) tokens) "original tokens retained")))
+	*pos-fixtures*)
+
+(for-each
+	(lambda (fixture)
+		(pos-check (equal? (pos-features (car fixture) (cadr fixture) (caddr fixture) (cadddr fixture))
+						  (car (cddddr fixture))) "NLTK ordered features"))
+	*pos-feature-fixtures*)
+(for-each
+	(lambda (fixture) (pos-check (string=? (pos-normalize (car fixture)) (cadr fixture)) "NLTK normalization"))
+	*pos-normalization-fixtures*)
+(for-each
+	(lambda (fixture)
+		(pos-check (equal? (english-pos-tags (car fixture)) (cadr fixture)) "opaque token-list tagging")
+		(pos-check (equal? (english-pos-tags (car fixture) #f) (caddr fixture)) "opaque no-dictionary tagging"))
+	*pos-token-fixtures*)
+
+(pos-check (equal? (english-pos-tags '("I" "saw" "a" "dog" ".")) '("PRP" "VBD" "DT" "NN" ".")) "verb saw")
+(pos-check (equal? (english-pos-tags '("The" "saw" "is" "sharp" ".")) '("DT" "NN" "VBZ" "JJ" ".")) "noun saw")
+(pos-check (equal? (english-pos-tag '()) '()) "empty sentence")
+(pos-check (equal? (english-pos-tags '()) '()) "empty labels")
+(pos-check (string=? (pos-predict '()) "``") "lexical-largest label wins zero-score tie")
+(pos-check (string=? (pos-predict '("not-a-trained-feature")) "``") "missing features have zero score")
+(pos-check (= (length (pos-features '("word") 0 "-START-" "-START2-")) 14) "fourteen features")
+(pos-check (member "i-1 word -START2-" (pos-features '("word") 0 "-START-" "-START2-")) "boundary word order")
+(pos-check (member "i+2 word -END2-" (pos-features '("word") 0 "-START-" "-START2-")) "boundary end order")
+
+(for-each (lambda (tag) (pos-check (eq? (penn-to-wordnet tag) 'n) "noun mapping")) '("NN" "NNS"))
+(for-each (lambda (tag) (pos-check (eq? (penn-to-wordnet tag) 'v) "verb mapping")) '("VB" "VBD" "VBG" "VBN" "VBP" "VBZ"))
+(for-each (lambda (tag) (pos-check (eq? (penn-to-wordnet tag) 'a) "adjective mapping")) '("JJ" "JJR" "JJS"))
+(for-each (lambda (tag) (pos-check (eq? (penn-to-wordnet tag) 'r) "adverb mapping")) '("RB" "RBR" "RBS"))
+(for-each (lambda (tag) (pos-check (eq? (penn-to-wordnet tag) #f) "unsupported/proper mapping"))
+	'("NNP" "NNPS" "." "," "POS" "PRP" "DT" "IN" "CD" "MD" "WRB" "unknown"))
+
+(let* ((word (string-copy "The")) (tokens (list word "saw" "is" "sharp" ".")))
+	(english-pos-tag tokens)
+	(pos-check (string=? word "The") "caller string unchanged")
+	(pos-check (equal? tokens '("The" "saw" "is" "sharp" ".")) "caller token list unchanged"))
+(let ((tag (cadr (car (english-pos-tag '("The" "cat"))))))
+	(string-set! tag 0 #\X)
+	(pos-check (string=? (cadr (car (english-pos-tag '("The" "cat")))) "DT")
+		"returned dictionary label cannot mutate cached model"))
+(let ((tag (pos-predict '())))
+	(string-set! tag 0 #\X)
+	(pos-check (string=? (pos-predict '()) "``") "returned predicted label cannot mutate cached model"))
+
+(let ((model (read-perceptron-model "classes.txt" 2 "dict.tsv" 1 "weights.tsv" 2)))
+	(pos-check (string=? (perceptron-predict model '("bias")) "Z") "synthetic exact tie")
+	(pos-check (string=? (perceptron-predict model '("feature")) "A") "synthetic sparse score")
+	(pos-check (string=? (perceptron-predict model '("feature" "feature" "bias")) "A") "repeated features")
+	(pos-check (string=? (perceptron-predict model '()) "Z") "synthetic missing features"))
+(let ((model (read-perceptron-model "classes.txt" 2 "dict.tsv" 1 "empty-weights.tsv" 1)))
+	(pos-check (string=? (perceptron-predict model '("feature")) "Z") "empty weight row"))
+
+(for-each
+	(lambda (call) (pos-check (guard (e (#t #t)) (call) #f) "invalid input rejected"))
+	(list
+		(lambda () (english-pos-tag "word"))
+		(lambda () (english-pos-tags '(1)))
+		(lambda () (english-pos-tag '("word") 1))
+		(lambda () (english-pos-tag '() #f #t))
+		(lambda () (pos-normalize #f))
+		(lambda () (pos-features '() 0 "NN" "NN"))
+		(lambda () (pos-features '("x") -1 "NN" "NN"))
+		(lambda () (pos-features '("x") 0.0 "NN" "NN"))
+		(lambda () (pos-features '("x") 0 #f "NN"))
+		(lambda () (pos-predict '("bias" 1)))
+		(lambda () (penn-to-wordnet 'NN))
+		(lambda () (perceptron-predict '#() '()))
+		(lambda () (read-perceptron-model "classes.txt" 1 "dict.tsv" 1 "weights.tsv" 2))
+		(lambda () (read-perceptron-model "classes.txt" 3 "dict.tsv" 1 "weights.tsv" 2))
+		(lambda () (read-perceptron-model "classes.txt" 2.0 "dict.tsv" 1 "weights.tsv" 2))
+		(lambda () (read-perceptron-model "unsorted-classes.txt" 2 "dict.tsv" 1 "weights.tsv" 2))
+		(lambda () (read-perceptron-model "classes.txt" 2 "bad-dict.tsv" 1 "weights.tsv" 2))
+		(lambda () (read-perceptron-model "classes.txt" 2 "dict.tsv" 1 "bad-weight.tsv" 1))
+		(lambda () (read-perceptron-model "classes.txt" 2 "dict.tsv" 1 "duplicate-weight.tsv" 1))
+		(lambda () (read-perceptron-model "classes.txt" 2 "dict.tsv" 1 "unsorted-weights.tsv" 2))))
+
+; Evaluate fixed independent gold labels without correcting the model's errors.
+(define *pos-gold-correct* 0)
+(define *pos-gold-total* 0)
+(for-each
+	(lambda (fixture)
+		(let ((predicted (english-pos-tags (cadr fixture))))
+			(let compare ((actual predicted) (gold (caddr fixture)))
+				(unless (null? gold)
+					(when (string=? (car actual) (car gold))
+						(set! *pos-gold-correct* (+ *pos-gold-correct* 1)))
+					(set! *pos-gold-total* (+ *pos-gold-total* 1))
+					(compare (cdr actual) (cdr gold))))))
+	*pos-gold-fixtures*)
+(pos-check (= *pos-gold-total* *pos-gold-reference-total*) "gold token count")
+(pos-check (= *pos-gold-correct* *pos-gold-reference-correct*) "gold result equals pinned NLTK")
+(pos-check (>= (/ *pos-gold-correct* *pos-gold-total*) 9/10) "curated gold accuracy floor")
+
+(format #t "English POS: ~D checks passed; gold ~D/~D.~%"
+	*pos-test-count* *pos-gold-correct* *pos-gold-total*)

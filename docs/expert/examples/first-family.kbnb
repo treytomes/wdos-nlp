@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "cells": [
+    {"kind": "markdown", "language": "markdown", "source": "# Your first family\n\nRun in order. Facts, backward answers, explicit forward reasons, diagrams and Undo. No files or networking."},
+    {"kind": "code", "language": "micro-expert-kb", "source": "is-parent-of(alice,bob)\nis-parent-of(bob,carol)\nis-grandparent-of(?a,?c) => and(is-parent-of(?a,?b),is-parent-of(?b,?c))"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "is-grandparent-of(alice,?who)\n/facts"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/network\n/forward is-grandparent-of\n/why is-grandparent-of(alice,carol)"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/mermaid all"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/retract is-parent-of(bob,carol)\n/forward is-grandparent-of\n/facts"},
+    {"kind": "code", "language": "micro-expert-kb", "source": "/undo\n/forward is-grandparent-of\nis-grandparent-of(alice,?who)"}
+  ]
+}

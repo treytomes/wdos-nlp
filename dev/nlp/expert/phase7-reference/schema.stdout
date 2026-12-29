@@ -1,0 +1,111 @@
+PASS  a schema document parses
+##TEST {"name":"a schema document parses","status":"pass","file":"schema.ms","line":17}
+PASS  a field type is kept as written
+##TEST {"name":"a field type is kept as written","status":"pass","file":"schema.ms","line":18}
+PASS  a list of values is one type
+##TEST {"name":"a list of values is one type","status":"pass","file":"schema.ms","line":19}
+PASS  a quoted number is text where a number belongs
+##TEST {"name":"a quoted number is text where a number belongs","status":"pass","file":"schema.ms","line":24}
+PASS  unique(...) is kept as written
+##TEST {"name":"unique(...) is kept as written","status":"pass","file":"schema.ms","line":33}
+PASS  a wrapped value is checked against the type inside
+##TEST {"name":"a wrapped value is checked against the type inside","status":"pass","file":"schema.ms","line":34}
+PASS  and a refusal names that type, not the wrapper
+##TEST {"name":"and a refusal names that type, not the wrapper","status":"pass","file":"schema.ms","line":36}
+PASS  a wrapped list is still a list
+##TEST {"name":"a wrapped list is still a list","status":"pass","file":"schema.ms","line":38}
+PASS  unique() needs a type
+##TEST {"name":"unique() needs a type","status":"pass","file":"schema.ms","line":45}
+PASS  unique(...) wraps one type, not two
+##TEST {"name":"unique(...) wraps one type, not two","status":"pass","file":"schema.ms","line":46}
+PASS  unique(...) does not nest
+##TEST {"name":"unique(...) does not nest","status":"pass","file":"schema.ms","line":48}
+PASS  a bare unique is an ordinary value
+##TEST {"name":"a bare unique is an ordinary value","status":"pass","file":"schema.ms","line":50}
+PASS  comments and blank lines are skipped
+##TEST {"name":"comments and blank lines are skipped","status":"pass","file":"schema.ms","line":52}
+PASS  a schema may name a predicate with a digit section
+##TEST {"name":"a schema may name a predicate with a digit section","status":"pass","file":"schema.ms","line":58}
+PASS  a schema is refused when one of its names is not one
+##TEST {"name":"a schema is refused when one of its names is not one","status":"pass","file":"schema.ms","line":61}
+PASS  a line without two field types is refused
+##TEST {"name":"a line without two field types is refused","status":"pass","file":"schema.ms","line":68}
+PASS  the refusal names the line
+##TEST {"name":"the refusal names the line","status":"pass","file":"schema.ms","line":69}
+PASS  a number where a number belongs fits
+##TEST {"name":"a number where a number belongs fits","status":"pass","file":"schema.ms","line":74}
+PASS  a number is whole or fractional
+##TEST {"name":"a number is whole or fractional","status":"pass","file":"schema.ms","line":76}
+PASS  text where a number belongs does not
+##TEST {"name":"text where a number belongs does not","status":"pass","file":"schema.ms","line":79}
+PASS  the field that misses is the one named
+##TEST {"name":"the field that misses is the one named","status":"pass","file":"schema.ms","line":81}
+PASS  a boolean field takes either word
+##TEST {"name":"a boolean field takes either word","status":"pass","file":"schema.ms","line":83}
+PASS  a boolean field takes nothing else
+##TEST {"name":"a boolean field takes nothing else","status":"pass","file":"schema.ms","line":86}
+PASS  a number is not a boolean
+##TEST {"name":"a number is not a boolean","status":"pass","file":"schema.ms","line":89}
+PASS  a listed value fits
+##TEST {"name":"a listed value fits","status":"pass","file":"schema.ms","line":92}
+PASS  a value that is not listed does not
+##TEST {"name":"a value that is not listed does not","status":"pass","file":"schema.ms","line":94}
+PASS  a predicate the schema does not name fits
+##TEST {"name":"a predicate the schema does not name fits","status":"pass","file":"schema.ms","line":97}
+PASS  nothing to check against fits
+##TEST {"name":"nothing to check against fits","status":"pass","file":"schema.ms","line":99}
+PASS  a variable fits any type, being no value yet
+##TEST {"name":"a variable fits any type, being no value yet","status":"pass","file":"schema.ms","line":101}
+PASS  a second value for a unique field is a clash
+##TEST {"name":"a second value for a unique field is a clash","status":"pass","file":"schema.ms","line":107}
+PASS  another subject is another pair
+##TEST {"name":"another subject is another pair","status":"pass","file":"schema.ms","line":110}
+PASS  a unique subject is one per object
+##TEST {"name":"a unique subject is one per object","status":"pass","file":"schema.ms","line":115}
+PASS  a field that is not unique takes a second value
+##TEST {"name":"a field that is not unique takes a second value","status":"pass","file":"schema.ms","line":120}
+PASS  another moment is another pair for a unique field
+##TEST {"name":"another moment is another pair for a unique field","status":"pass","file":"schema.ms","line":128}
+PASS  one moment still takes one value
+##TEST {"name":"one moment still takes one value","status":"pass","file":"schema.ms","line":130}
+PASS  an untimed fact and a reading are two pairs
+##TEST {"name":"an untimed fact and a reading are two pairs","status":"pass","file":"schema.ms","line":136}
+PASS  two untimed facts are one moment
+##TEST {"name":"two untimed facts are one moment","status":"pass","file":"schema.ms","line":139}
+PASS  the schema module reads a value into the same kind of object
+##TEST {"name":"the schema module reads a value into the same kind of object","status":"pass","file":"schema.ms","line":145}
+PASS  data/schema.kb loads
+##TEST {"name":"data/schema.kb loads","status":"pass","file":"schema.ms","line":151}
+PASS  data/schema.kb names fifty predicates
+##TEST {"name":"data/schema.kb names fifty predicates","status":"pass","file":"schema.ms","line":153}
+PASS  a birthdate is a date, and one per person
+##TEST {"name":"a birthdate is a date, and one per person","status":"pass","file":"schema.ms","line":154}
+PASS  an age is a number the age rule works out
+##TEST {"name":"an age is a number the age rule works out","status":"pass","file":"schema.ms","line":156}
+PASS  a gender is one of two names, and one per person
+##TEST {"name":"a gender is one of two names, and one per person","status":"pass","file":"schema.ms","line":157}
+PASS  a spouse is not marked unique, so the rule that reverses it can run
+##TEST {"name":"a spouse is not marked unique, so the rule that reverses it can run","status":"pass","file":"schema.ms","line":159}
+PASS  a parent is text either way
+##TEST {"name":"a parent is text either way","status":"pass","file":"schema.ms","line":161}
+PASS  a derived relation is text either way
+##TEST {"name":"a derived relation is text either way","status":"pass","file":"schema.ms","line":164}
+PASS  a derived group is one of the words its rules write
+##TEST {"name":"a derived group is one of the words its rules write","status":"pass","file":"schema.ms","line":165}
+PASS  a place and the names it is known by are text either way
+##TEST {"name":"a place and the names it is known by are text either way","status":"pass","file":"schema.ms","line":173}
+PASS  its coordinates are numbers, one of each per place
+##TEST {"name":"its coordinates are numbers, one of each per place","status":"pass","file":"schema.ms","line":179}
+PASS  a second latitude for one place takes the first's place
+##TEST {"name":"a second latitude for one place takes the first's place","status":"pass","file":"schema.ms","line":182}
+PASS  and another place's latitude is another pair
+##TEST {"name":"and another place's latitude is another pair","status":"pass","file":"schema.ms","line":185}
+PASS  and what the place is comes from the rule, so only its word is typed
+##TEST {"name":"and what the place is comes from the rule, so only its word is typed","status":"pass","file":"schema.ms","line":188}
+PASS  the facts a lookup writes fit these lines
+##TEST {"name":"the facts a lookup writes fit these lines","status":"pass","file":"schema.ms","line":192}
+PASS  a coordinate written as text is refused
+##TEST {"name":"a coordinate written as text is refused","status":"pass","file":"schema.ms","line":196}
+
+54 passed, 0 failed
+##END {"passed":54,"failed":0,"skipped":0}

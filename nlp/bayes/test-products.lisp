@@ -1,0 +1,43 @@
+;;; Read-only full-data regression. Requires both verified TSVs and bag caches.
+;;; Never downloads, rebuilds bags, writes files or replaces app/model globals.
+(require "products.lisp")
+(when (main-module?)
+  (let* ((movie-rows (hutto-movies-read hutto-movies-default-path))
+         (product-rows (hutto-products-read hutto-products-default-path))
+         (quiet (lambda (done total) #f))
+         (movies (%bayes-cache-relink
+                   (%bayes-cache-load bayes-word-bags-cache-path '() %hutto-movies-sha256 quiet)
+                   movie-rows))
+         (products (%bayes-cache-relink
+                     (%bayes-cache-load bayes-products-cache-path '() %hutto-products-sha256 quiet)
+                     product-rows))
+         (model (bayes-train-sentiment movies))
+         (evaluation (%bayes-score-products model products))
+         (metrics (bayes-products-evaluation-metrics evaluation))
+         (checks 0))
+    (define (check condition label)
+      (unless condition (error "Products full-data test failed" label))
+      (set! checks (+ checks 1)))
+    ; Independent scikit-learn 1.7.2 results on these exact cached sparse bags,
+    ; default MultinomialNB fit to ALL movie snippets, no product fitting.
+    (for-each
+      (lambda (entry)
+        (check (< (abs (- (hash-table-ref metrics (car entry)) (cdr entry))) 1e-10)
+          (car entry)))
+      '(("count" . 3708) ("accuracy" . 0.557982740021575)
+        ("brier" . 0.3328267700115995) ("endpoint-mae" . 2.681540085038799)
+        ("endpoint-rmse" . 3.1641412583215387) ("mean-mae" . 1.5931366019944648)
+        ("mean-rmse" . 1.9697377027464198)))
+    (check (= (bayes-products-evaluation-positive-count evaluation) 2128) "positive count")
+    (check (= (bayes-products-evaluation-nonpositive-count evaluation) 1580) "nonpositive count")
+    (check (= (bayes-products-evaluation-unknown-tokens evaluation) 7236) "unseen tokens")
+    (check (= (bayes-products-evaluation-total-tokens evaluation) 68801) "all tokens")
+    (check (equal? (map bayes-prediction-id (bayes-products-evaluation-predictions evaluation))
+                   (map hutto-product-id product-rows)) "original IDs")
+    (check (equal? (map bayes-prediction-actual (bayes-products-evaluation-predictions evaluation))
+                   (map hutto-product-sentiment product-rows)) "unchanged ratings")
+    (check (= (bayes-sentiment-training-count model) 10605) "movie-only training")
+    (display "Movie-trained NB -> hutto_products (read-only cached regression).\n")
+    (bayes-predictions-view (bayes-products-evaluation-predictions evaluation) 5)
+    (%bayes-metrics-view metrics)
+    (display (format #f "Bayes products full data: ~D checks passed.~%" checks))))

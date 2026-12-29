@@ -1,0 +1,21 @@
+{
+  "revision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "scope": "Owner-authorized source review; not an executed differential or clean-release attestation.",
+  "files": {
+    "src/notebook.ms": "8b42b128432068e95d98eb15b335d0e8fac376edd97dbe1eaade084acd3d3108",
+    "vscode-knowledge/kbnb-file.js": "9cd0f905cda304b1259c2a8f790eb54e0acff7dad0425728108d7942b6618029",
+    "vscode-knowledge/kbnb-session.js": "916a5104244a5ce48c37660dafafbde0e845971ef73a9ef55aa04adb7677bb27",
+    "test/notebook.ms": "ba26c6457f63dc192ef97d956c98a2dc496a8f6f9c17ef4825b32bfff1875f0c",
+    "examples/explore.kbnb": "8d030bdd9fb5327ded9b9dd6936f4677d411160b1bd973ec65547cb37d9907c0"
+  },
+  "adaptations": [
+    "Require version 1, supported kind/language, scalar source and explicit budgets instead of permissive coercion.",
+    "Retain source arrays of strings by concatenation; never serialize outputs or execution metadata.",
+    "Backslash-escape reserved marker-like payload lines; both peers decode one escape.",
+    "An incoming cell while asking declines the ask and retains that cell start instead of consuming its source.",
+    "Precollect complete bounded cells, but retain per-line refusals and earlier committed state without claiming rollback.",
+    "Fresh compiled VM per notebook; queued cancellation skips execution; running cancellation/restart/close discards unsaved state.",
+    "Headless host is hard offline, omits credentials/provider attachment and uses explicit read-only domain snapshots.",
+    "Existing legacy Lisp inference, confidence, time/source evidence and distinct-binding semantics are not replaced by the weaker reference engine."
+  ]
+}

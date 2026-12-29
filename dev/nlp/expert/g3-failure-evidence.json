@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-17T14:59:11.007Z",
+  "wdos": "/home/trey/projects/wdos",
+  "node": "v25.8.2",
+  "runtime": "aa523f537f369ead13627f2f6bbd810b7f5bd2513cdddf87c6aa51e482230352",
+  "compiler": "8719ccb178b37dafc2a5c2356b3d0a7b8b830398edcd3d137bf05ca59e1c53ae",
+  "scope": "Disposable writable native home only; readiness-triggered signals, actual CLI deadline; no power-loss/fsync/durability proof.",
+  "records": [
+    {
+      "name": "existing-component",
+      "status": 0,
+      "signal": null,
+      "readiness": false,
+      "wallMs": 5707,
+      "leftovers": {},
+      "stdoutSha256": "92b34d2ac61da00a38145c944daba1a45cfeebf2362d97e5d2907dc07e9eb4af",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "existing-domain",
+      "status": 0,
+      "signal": null,
+      "readiness": false,
+      "wallMs": 6197,
+      "leftovers": {},
+      "stdoutSha256": "92b34d2ac61da00a38145c944daba1a45cfeebf2362d97e5d2907dc07e9eb4af",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ordinary-domain",
+      "status": 0,
+      "signal": null,
+      "readiness": false,
+      "wallMs": 5857,
+      "leftovers": {},
+      "stdoutSha256": "92b34d2ac61da00a38145c944daba1a45cfeebf2362d97e5d2907dc07e9eb4af",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "ordinary-component",
+      "status": 0,
+      "signal": null,
+      "readiness": false,
+      "wallMs": 5662,
+      "leftovers": {
+        "new-facts.kb": "partial"
+      },
+      "stdoutSha256": "92b34d2ac61da00a38145c944daba1a45cfeebf2362d97e5d2907dc07e9eb4af",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "domain-SIGINT",
+      "status": 130,
+      "signal": null,
+      "readiness": true,
+      "wallMs": 5919,
+      "leftovers": {
+        "new-domain/schema.kb": "p(text,number)\n"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "9073c8485f9e2d3f7efc1f178f4120eab89dbf52e33df420211e24637e826d4e"
+    },
+    {
+      "name": "domain-SIGTERM",
+      "status": 143,
+      "signal": null,
+      "readiness": true,
+      "wallMs": 5427,
+      "leftovers": {
+        "new-domain/schema.kb": "p(text,number)\n"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "9073c8485f9e2d3f7efc1f178f4120eab89dbf52e33df420211e24637e826d4e"
+    },
+    {
+      "name": "domain-SIGKILL",
+      "status": null,
+      "signal": "SIGKILL",
+      "readiness": true,
+      "wallMs": 5342,
+      "leftovers": {
+        "new-domain/schema.kb": "p(text,number)\n"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "domain-deadline",
+      "status": 124,
+      "signal": null,
+      "readiness": true,
+      "wallMs": 8121,
+      "leftovers": {
+        "new-domain/schema.kb": "p(text,number)\n"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "4301db84200c33c9d483ba49b73556ab915f76ea450c826e0f9831c0b62a5c7f"
+    },
+    {
+      "name": "component-SIGINT",
+      "status": 130,
+      "signal": null,
+      "readiness": true,
+      "wallMs": 5668,
+      "leftovers": {
+        "new-facts.kb": "partial"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "9073c8485f9e2d3f7efc1f178f4120eab89dbf52e33df420211e24637e826d4e"
+    },
+    {
+      "name": "component-SIGTERM",
+      "status": 143,
+      "signal": null,
+      "readiness": true,
+      "wallMs": 5594,
+      "leftovers": {
+        "new-facts.kb": "partial"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "9073c8485f9e2d3f7efc1f178f4120eab89dbf52e33df420211e24637e826d4e"
+    },
+    {
+      "name": "component-SIGKILL",
+      "status": null,
+      "signal": "SIGKILL",
+      "readiness": true,
+      "wallMs": 5447,
+      "leftovers": {
+        "new-facts.kb": "partial"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "component-deadline",
+      "status": 124,
+      "signal": null,
+      "readiness": true,
+      "wallMs": 8124,
+      "leftovers": {
+        "new-facts.kb": "partial"
+      },
+      "stdoutSha256": "2be962bd86ef5aa97dd45260ae54689c835084c989046116f3d1bd4cd87dadf2",
+      "stderrSha256": "4301db84200c33c9d483ba49b73556ab915f76ea450c826e0f9831c0b62a5c7f"
+    }
+  ],
+  "captures": "/tmp/opencode/expert-g3-failures-AtaQQ0"
+}

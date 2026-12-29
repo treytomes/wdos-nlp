@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "meaning": "Exact document bytes expected by unchanged Phase7-through-11 chains. Three later documents also have newer pre-manual versions; neither is rewritten. No engine/runtime source fallback.",
+  "files": {
+    "nlp/expert/docs/domain-contract.md": {
+      "archive": "dev/nlp/expert/documentation/archive/domain-contract.md",
+      "sha256": "501ff24a96503400dc6673c1bf64c433f5749fa8086e5c3081b7e35884a063c0",
+      "bytes": 10577,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/g1-recovery.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g1-recovery.md",
+      "sha256": "fd0b8477369ab731eab5a9864aa972d1bc4cf84a2b1a6ce59c291afbb202fa79",
+      "bytes": 5884,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/g2-optimization.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g2-optimization.md",
+      "sha256": "0d8b15976f9e9b870759d256ef7408b46f3d667546c941cc279a86f54ccf064a",
+      "bytes": 11251,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/g3-failures.md": {
+      "archive": "dev/nlp/expert/documentation/archive/g3-failures.md",
+      "sha256": "a94151bbb5900aef600499d9b9a37d136b7af4c2e20e8708fd129d77c46ae4c8",
+      "bytes": 9027,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/g4-reference.md": {
+      "archive": "dev/nlp/expert/documentation/pinned/f94182179dd5a0dffe15a10ab42318cb8063775c80a20e3cba14a30c396b9cd0/g4-reference.md",
+      "sha256": "f94182179dd5a0dffe15a10ab42318cb8063775c80a20e3cba14a30c396b9cd0",
+      "bytes": 7025,
+      "source": "8cf736a0935ab078e7a19d0fb4c5f7793c921779:nlp/expert/docs/g4-reference.md"
+    },
+    "nlp/expert/docs/indexing-evidence.json": {
+      "archive": "dev/nlp/expert/documentation/archive/indexing-evidence.json",
+      "sha256": "89dfa7dc42635fc1fadf6d1816aac40ccf3e6087b4e0f520442b3b6d684cb2ca",
+      "bytes": 7706,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/indexing-optimization.md": {
+      "archive": "dev/nlp/expert/documentation/archive/indexing-optimization.md",
+      "sha256": "5766dc0d698236203633345c9a33858c7227eba0b660a49a063532903270eded",
+      "bytes": 18666,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/known-gaps.md": {
+      "archive": "dev/nlp/expert/documentation/pinned/b1c96fd407f0bfc12237a6a29bcbc97c3912d5438d96800b8109c1ef751d77c1/known-gaps.md",
+      "sha256": "b1c96fd407f0bfc12237a6a29bcbc97c3912d5438d96800b8109c1ef751d77c1",
+      "bytes": 15585,
+      "source": "8cf736a0935ab078e7a19d0fb4c5f7793c921779:nlp/expert/docs/known-gaps.md"
+    },
+    "nlp/expert/docs/phase-1.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-1.md",
+      "sha256": "d626b17b3189cebe41c0522e383a0a25f55f07cb7ae1daf18749f57275abdeea",
+      "bytes": 13888,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-2.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-2.md",
+      "sha256": "32e91b706263d6db785ea37216b1d74a5f70e2624c034ff4e9896ecefea5541a",
+      "bytes": 8591,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-2b.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-2b.md",
+      "sha256": "6d16b3744940d84dc51292fc6955dc5b68b6dac0431066f735167e90a423b408",
+      "bytes": 13214,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-3.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-3.md",
+      "sha256": "4545f15c58dd5ba9ecce382a77e866bfe79ae82dbb8cd4e807473e969ed3faf3",
+      "bytes": 9854,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-4.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-4.md",
+      "sha256": "bea301bb5d2ee48f3ce9274ef719ba89cc6d87abb72ce01a2552dfef423657da",
+      "bytes": 11391,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-5-acceptance.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-5-acceptance.md",
+      "sha256": "29ef32e4e282e3efa6c1e61fd49cd08f251b45649613f5138021b2cd9c274f3d",
+      "bytes": 1684,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-5.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-5.md",
+      "sha256": "0298ba8bad1fe832f2c7e841c9bc768026fede6836f9c9068e9f07f1c71fb377",
+      "bytes": 10553,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-6.md": {
+      "archive": "dev/nlp/expert/documentation/pinned/74f2cc235995822af0af51bf0144b41ce66b2d941257f7f4d56252180ff503f2/phase-6.md",
+      "sha256": "74f2cc235995822af0af51bf0144b41ce66b2d941257f7f4d56252180ff503f2",
+      "bytes": 28009,
+      "source": "8cf736a0935ab078e7a19d0fb4c5f7793c921779:nlp/expert/docs/phase-6.md"
+    },
+    "nlp/expert/docs/parity-matrix.json": {
+      "archive": "dev/nlp/expert/documentation/archive/parity-matrix.json",
+      "sha256": "900b4798541d9ddac4299628b89dd00007dd2c481b283a61621a3190c4963ca6",
+      "bytes": 49100,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/parity-matrix.md": {
+      "archive": "dev/nlp/expert/documentation/archive/parity-matrix.md",
+      "sha256": "6aa44f29a3c0d04d2363e7ae6a9ab926ff99a41cc77e3530a8a16ef3f80afccf",
+      "bytes": 32879,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-9.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-9.md",
+      "sha256": "675c8a83e9dab5250bcbd395f6d69e579d92a668e1a300653ce5028e031fc742",
+      "bytes": 44634,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-10.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-10.md",
+      "sha256": "76ad219977052384dd36935072ecbfdfac4fa53165a49987e6e30e3c7ca037f4",
+      "bytes": 16956,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-11.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-11.md",
+      "sha256": "9557d87e559edc5c32f86554bf68ae04630e8d24591e5ab487f3a0a54c5e4f8f",
+      "bytes": 8174,
+      "source": "pre-manual document"
+    },
+    "nlp/expert/docs/phase-11-progress.md": {
+      "archive": "dev/nlp/expert/documentation/archive/phase-11-progress.md",
+      "sha256": "d1684239801223862519bc33eee5fb6eabe36f583f22eb05cdfb9eacddc21b34",
+      "bytes": 8451,
+      "source": "pre-manual document"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "binarySha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "replPin": "003384ab6e6550d050d4b3786f0232e1af2dc0ac",
+  "replSha256": "e31c5970eb821a3f93b5b6bd054456e170e8593522d422e1d157de494928c294",
+  "corpusSha256": "3cb9144771034787a90e9ed90e4f2e1282bcda1594257df5a2961fe3feb358c5",
+  "capture": "/tmp/opencode/expert-phase8-reference-CeLAcp",
+  "records": [
+    {
+      "id": "P8-C01",
+      "facts": "a,p,2",
+      "rules": 1,
+      "stdoutSha256": "8eac068c85a3dbd036d6671c1c45988ec489c49d1990dbaefc4fa3f7b5143cf1",
+      "driverSha256": "1369572861469c735840b756b7481a516c139e2fdf2c817f59af060ceb1bda55",
+      "stdout": "P8 SAY Type a fact, a question or a rule as 'head => conditions', or a value to see how it reads. /help lists the commands; /exit leaves.\nP8 ASK ? \nP8 SAY   added p(a, 2)\nP8 ASK ? \nP8 SAY   added rule q(?x, ?n) => p(?x, ?n)\nP8 ASK ? \nP8 SAY   q(a, 2)\nP8 ASK ? \nP8 FACTS a,p,2\nP8 RULES 1\nP8 END\n"
+    },
+    {
+      "id": "P8-C02",
+      "facts": "a,p,1;b,p,3",
+      "rules": 0,
+      "stdoutSha256": "e4c008ea515a48609ca95dac002dbaf5d0ac551633e50b56ce7d2cc67efbdca9",
+      "driverSha256": "b3e57abdda03f2100e0cb2131beedd3fe4770db0ef1c31673a1a8ef922897295",
+      "stdout": "P8 SAY Type a fact, a question or a rule as 'head => conditions', or a value to see how it reads. /help lists the commands; /exit leaves.\nP8 ASK ? \nP8 SAY   added p(a, 1)\nP8 ASK ? \nP8 SAY   added p(b, 3)\nP8 ASK ? \nP8 SAY   replaced p(a, 1) with p(a, 2)\nP8 ASK ? \nP8 SAY   took back p(a, 2), putting p(a, 1) back\nP8 ASK ? \nP8 FACTS a,p,1;b,p,3\nP8 RULES 0\nP8 END\n"
+    },
+    {
+      "id": "P8-C03",
+      "facts": "b,p,3;a,p,1",
+      "rules": 0,
+      "stdoutSha256": "85896ecc608a64061b0feb43e750333cd923c7ae8abcb07eee8e2b95923a20cf",
+      "driverSha256": "82f244f5ff9c1df213cafc9ccaaab4564db5720332c74acfa346fe4cedb3f454",
+      "stdout": "P8 SAY Type a fact, a question or a rule as 'head => conditions', or a value to see how it reads. /help lists the commands; /exit leaves.\nP8 ASK ? \nP8 SAY   added p(a, 1)\nP8 ASK ? \nP8 SAY   added p(b, 3)\nP8 ASK ? \nP8 SAY   retracted p(a, 1)\nP8 ASK ? \nP8 SAY   added p(a, 1)\nP8 ASK ? \nP8 FACTS b,p,3;a,p,1\nP8 RULES 0\nP8 END\n"
+    },
+    {
+      "id": "P8-C04",
+      "facts": "a,p,2",
+      "rules": 0,
+      "stdoutSha256": "ffcdeddbaf2f94f8fed623fabef7b93e4f85744280150c473f3bcce304171a48",
+      "driverSha256": "ba16b1fcd194132309ec257e5a9ef5cd0efe99fa5e67ffcb033779141d1a776f",
+      "stdout": "P8 SAY Type a fact, a question or a rule as 'head => conditions', or a value to see how it reads. /help lists the commands; /exit leaves.\nP8 ASK ? \nP8 SAY   added p(a, 2)\nP8 ASK ? \nP8 SAY   p(a, 2)\nP8 ASK ? \nP8 FACTS a,p,2\nP8 RULES 0\nP8 END\n"
+    },
+    {
+      "id": "P8-C05",
+      "facts": "a,p,24",
+      "rules": 1,
+      "stdoutSha256": "49a236924fc9327bd037472f8741182382de665d20725774da6ca169e026ea86",
+      "driverSha256": "100be9776a34373cb9b6a1c31eb068d57fab58c6fb3702d43b722fa2358335de",
+      "stdout": "P8 SAY Type a fact, a question or a rule as 'head => conditions', or a value to see how it reads. /help lists the commands; /exit leaves.\nP8 ASK ? \nP8 SAY   added rule q(?x, yes) => p(?x, ?n)\nP8 ASK ? \nP8 SAY   no solution found at depth 8\nP8 SAY   A solution would need one of these:\nP8 SAY     a fact like q(a, ?answer)\nP8 SAY     through rule q(?x, yes) => p(?x, ?n)\nP8 SAY       p(a, ?n)\nP8 SAY   p(a, ?n)\nP8 ASK   ?n = \nP8 SAY   added p(a, 24)\nP8 SAY   q(a, yes)\nP8 ASK ? \nP8 FACTS a,p,24\nP8 RULES 1\nP8 END\n"
+    },
+    {
+      "id": "P8-C06",
+      "facts": "a,p,green",
+      "rules": 0,
+      "stdoutSha256": "070d6372159331f6be1260e0bd17073753dab58742bcf7eb1b4f06ee5a88beb1",
+      "driverSha256": "1df6beccab8068ffb8d6c1591bf2c8bfb311c0a3f801d18eb92c89369dbec3e2",
+      "stdout": "P8 SAY Type a fact, a question or a rule as 'head => conditions', or a value to see how it reads. /help lists the commands; /exit leaves.\nP8 ASK ? \nP8 SAY   no solution found at depth 8\nP8 SAY   A solution would need one of these:\nP8 SAY     a fact like p(a, ?n)\nP8 SAY   1) red\nP8 SAY   2) green\nP8 ASK   ?n = \nP8 SAY   bad is not one of: red, green\nP8 SAY   1) red\nP8 SAY   2) green\nP8 ASK   ?n = \nP8 SAY   added p(a, green)\nP8 SAY   p(a, green)\nP8 ASK ? \nP8 FACTS a,p,green\nP8 RULES 0\nP8 END\n"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+;;; Unigrams + adjacent token bigrams. Quiet import, no training or I/O.
+(require "word-bags.lisp")
+
+(define (%bayes-ngram-unigram token)
+  (string-append "u:" (number->string (string-length token)) ":" token))
+(define (%bayes-ngram-bigram first second)
+  ; Length prefixes avoid ambiguous joins and keep unigram/bigram keys distinct.
+  (string-append "b:" (number->string (string-length first)) ":" first
+                 (number->string (string-length second)) ":" second))
+(define (%bayes-build-ngram-bags records options progress)
+  (%bayes-word-bag-options options)
+  (unless (and (list? records) (every hutto-movie? records))
+    (error "Bayes ngrams: expected source snippets"))
+  (let ((total (length records)))
+    (progress 0 total)
+    (let rows ((remaining records) (done 0) (out '()))
+      (if (null? remaining) (reverse out)
+          (let* ((record (car remaining))
+                 (tokens (apply casual-tokenize (cons (hutto-movie-text record) options)))
+                 (counts (make-hash-table)))
+            (define (add key)
+              (hash-table-set! counts key (+ 1 (hash-table-ref/default counts key 0))))
+            (let walk ((ts tokens) (previous #f))
+              (unless (null? ts)
+                (add (%bayes-ngram-unigram (car ts)))
+                (when previous (add (%bayes-ngram-bigram previous (car ts))))
+                (walk (cdr ts) (car ts))))
+            (progress (+ done 1) total)
+            (rows (cdr remaining) (+ done 1)
+              (cons (%make-bayes-word-bag record counts) out)))))))
+(define (bayes-build-ngram-bags records . options)
+  "Build linked unigram+bigram frequency bags; pairs never cross snippet boundaries."
+  (%bayes-build-ngram-bags records options (lambda (done total) #f)))

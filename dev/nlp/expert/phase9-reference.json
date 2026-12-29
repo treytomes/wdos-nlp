@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "binarySha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "corpusSha256": "b65768cb532887bbb25b444d82a8cb26e91f0fc1fd9cb1250b0222050d164d35",
+  "capture": "/tmp/opencode/expert-phase9-reference-K00NKv",
+  "records": [
+    {"id":"P9-C01","expected":"2019-04-01","stdout":"P9 P9-C01 2019-04-01\nP9 END\n","stdoutSha256":"8fbb574cf2d7f2ce4cb005d25dd20fc69e4d9352444cbd2765ddbb5f6e64a6ab","driverSha256":"4fb7b3125d9bf7d09a3ab29fc4f3a1952df1eee068c92900300699725a95d708"},
+    {"id":"P9-C02","expected":"09:30:00","stdout":"P9 P9-C02 09:30:00\nP9 END\n","stdoutSha256":"5a3d6eb4f7e44dec3abc359c99a2dfc28c32700556682fbe4b7473088abae398","driverSha256":"f3e3aa15dbb85e9ac2857f9d927ae9e13707e9a2ea7468fe6cdb9c76800cad1e"},
+    {"id":"P9-C03","expected":"1970-01-01 00:00:00","stdout":"P9 P9-C03 1970-01-01 00:00:00\nP9 END\n","stdoutSha256":"68ec029d8f4adeef490a21fd1574317a768a17e6f526edb747926222e57804a1","driverSha256":"4bc6c0597b55107832a913160ac3ade16ad5c3c3798d042fb850d0dc62a02d31"},
+    {"id":"P9-C04","expected":"2000-02-29 00:00:00","stdout":"P9 P9-C04 2000-02-29 00:00:00\nP9 END\n","stdoutSha256":"eccdb941e5f1962a75193010e2cbc5b0be5d6e7f0c3070a1bcf125ea63166c57","driverSha256":"fa58fce1ca5e0ea6d682784569cd7cafed4b97b2a1f2f4bf5d667e62b6142d00"},
+    {"id":"P9-C05","expected":"-00:30:00","stdout":"P9 P9-C05 -00:30:00\nP9 END\n","stdoutSha256":"15228daf7d28726eedc6bbc92a1190523a5956f15f5a0006f7b9b13cf3b22fdc","driverSha256":"73f64fbc7b8e09058b148e4ff484282432362d3cc1ac3a79f341c60483986c19"},
+    {"id":"P9-C06","expected":"REFUSE","stdout":"P9 P9-C06 REFUSE\nP9 END\n","stdoutSha256":"36523c416113628549a8d075360262fa071cb0460a5107e05ee0306d40b05d78","driverSha256":"83b05b59ffca98ee95507b450b6f2016c55cf71abc318db0e5a967f0d00a6bf6"},
+    {"id":"P9-C07","expected":"10|[09:00:00, 12:00:00]|one/read","stdout":"P9 P9-C07 10|[09:00:00, 12:00:00]|one/read\nP9 END\n","stdoutSha256":"6c52bae744f30122751de1fa31c1281bd48a2fdc256ad9a32054118d1a092e36","driverSha256":"585d54bf5ab08b7b08c6651d56d156a06dac77b73b29ba5815de7fd002e6fc86"},
+    {"id":"P9-C08","expected":"50|[10:00:00, 11:00:00]|one/read","stdout":"P9 P9-C08 50|[10:00:00, 11:00:00]|one/read\nP9 END\n","stdoutSha256":"d7cdc2239906f77d4c627ebff539f8e80576fdfa66c3fd3431e80ee7a6647569","driverSha256":"82b52d8cd7ee1bfedd2331b11c1d0f7d3066879004bdfc5b231d57e53c35785c"},
+    {"id":"P9-C09","expected":"0|09:00|none","stdout":"P9 P9-C09 0|09:00|none\nP9 END\n","stdoutSha256":"821367c7160ace493c69329a68d9bec18473772ee8be489cf0b4e9090fd8f654","driverSha256":"c786482802d327880b5119ab1134e68352b0df8451a0dfbdec4fe0fb41e02361"},
+    {"id":"P9-C10","expected":"50|[09:00:00, 11:00:00]|none","stdout":"P9 P9-C10 50|[09:00:00, 11:00:00]|none\nP9 END\n","stdoutSha256":"56825bc9c02c85f3823496b0b89a782d9f3f6e3ce6852553d9510de116977463","driverSha256":"a5a1d0f58755dc9f87ad86c1a7cab426da84dd9b3f9c7aec9f7bcddbda9158c4"},
+    {"id":"P9-C11","expected":"2026-12-18 00:30:00","stdout":"P9 P9-C11 2026-12-18 00:30:00\nP9 END\n","stdoutSha256":"9a5c81194436ee0e8918752e0c2e2944c23c3319c0b8c706ee41cf43378f3b20","driverSha256":"a9b972ecab33b8b519d4fe6b246b68daf20d467ce8e3ccbce33851799a83422a"},
+    {"id":"P9-C12","expected":"NO-VALUE","stdout":"P9 P9-C12 NO-VALUE\nP9 END\n","stdoutSha256":"52798480e75fe25fb1dab6b320dc1a3715c2caf98973c97095718a94c738c3ca","driverSha256":"32d7213f643fbd644f00724b10b83dd4c0f05ad7ddbe9fae6b9810121c41cfd7"}
+  ]
+}

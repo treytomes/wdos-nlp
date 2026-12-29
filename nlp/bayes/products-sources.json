@@ -1,0 +1,20 @@
+{
+  "dataset": "hutto_products",
+  "repository": "https://github.com/totalgood/nlpia",
+  "revision": "c3571dc28d497945ba097cc84f89202dbe9eefa8",
+  "nlpia_loader": "src/nlpia/loaders.py: DATA_NAMES['hutto_products']",
+  "nlpia_file": "src/nlpia/data/hutto_ICWSM_2014/amazonReviewSnippets_GroundTruth.csv.gz",
+  "nlpia_file_sha256": "f42a33e3ccf16fe9f52d9a44ad8577856241718a7127c82bfe27459c67ff9173",
+  "download_url": "https://raw.githubusercontent.com/totalgood/nlpia/c3571dc28d497945ba097cc84f89202dbe9eefa8/src/nlpia/data/hutto_ICWSM_2014/amazonReviewSnippets_GroundTruth.txt",
+  "sha256": "55299aa13332fdddadf015f4e9d9bca1f61b2777e8799bf5b96e66e07b003cd5",
+  "bytes": 373176,
+  "rows": 3708,
+  "reviews": 309,
+  "products": 5,
+  "format": "UTF-8 TSV; id, sentiment, text; CRLF; no final LF",
+  "id_format": "original review_snippet string (e.g. 1_1), not a generated integer",
+  "sentiment_scale": [-4, 4],
+  "readme_url": "https://raw.githubusercontent.com/totalgood/nlpia/c3571dc28d497945ba097cc84f89202dbe9eefa8/src/nlpia/data/hutto_ICWSM_2014/_README_.txt",
+  "citation": "Hutto, C.J. & Gilbert, E.E. (2014). VADER: A Parsimonious Rule-based Model for Sentiment Analysis of Social Media Text. ICWSM-14.",
+  "original_reviews": "Hu & Liu (2004); Hutto/Gilbert segmented and added human sentiment ratings."
+}

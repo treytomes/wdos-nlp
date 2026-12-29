@@ -1,0 +1,4689 @@
+{
+  "schemaVersion": 1,
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "binarySha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "version": "MiniScript 2.0.0\nBuild: C++ (goto) version, built Oct 22 2026 14:46:15",
+  "standardLibraryHashes": {
+    "json.ms": "c4bd4b0dba6ba11583062e7df6a5408387ddd4d1a75d647110db52b0ea4bc65e"
+  },
+  "isolation": "Pinned archive; private cwd/HOME/dummy .env; explicit pure import allowlist; clean env; EOF; 30s/1MiB per original suite; no launcher, HTTP, credentials, bootstrap or UI. Original JS fake-controller/file tests only.",
+  "captures": [
+    {
+      "suite": "display",
+      "summary": {
+        "passed": 71,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "597234cefcf241c9856add68c4d3c659e49da1a06a8bd427a79af279b1bd78b7",
+      "stdoutSha256": "f2855050a55a87216757c9598599dc644adde06e2dcef85c624dde9a2fda7365",
+      "records": [
+        {
+          "name": "display",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 14
+        },
+        {
+          "name": "display with variables",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 15
+        },
+        {
+          "name": "display with a variable predicate",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 16
+        },
+        {
+          "name": "a fact renders with its annotations, as a line and as a sentence",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 21
+        },
+        {
+          "name": "and that line reads back as itself",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 24
+        },
+        {
+          "name": "a triple reads as a sentence",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 32
+        },
+        {
+          "name": "each dash is a space",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 34
+        },
+        {
+          "name": "a number field is said as it stands",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 36
+        },
+        {
+          "name": "a digit inside a section is said too",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 38
+        },
+        {
+          "name": "a variable predicate has no name to say, so the fact form stands",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 40
+        },
+        {
+          "name": "parses the display form",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 46
+        },
+        {
+          "name": "the display form reads back",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 47
+        },
+        {
+          "name": "parses the pipe form",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 48
+        },
+        {
+          "name": "parses variables",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 49
+        },
+        {
+          "name": "spaces are trimmed",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 50
+        },
+        {
+          "name": "rejects one argument",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 52
+        },
+        {
+          "name": "rejects a pipe form inside a call",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 53
+        },
+        {
+          "name": "rejects two fields",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 54
+        },
+        {
+          "name": "rejects an empty field",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 55
+        },
+        {
+          "name": "a predicate may hold a digit in a later section",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 60
+        },
+        {
+          "name": "a predicate in capitals is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 62
+        },
+        {
+          "name": "a predicate that opens with a digit is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 64
+        },
+        {
+          "name": "a predicate with an empty section is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 66
+        },
+        {
+          "name": "a predicate with anything but letters and digits is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 68
+        },
+        {
+          "name": "a number field reads as a number",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 74
+        },
+        {
+          "name": "a number field displays as it was written",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 76
+        },
+        {
+          "name": "a number field meets a stored number",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 77
+        },
+        {
+          "name": "a number field does not meet the same digits as text",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 79
+        },
+        {
+          "name": "an exponent field reads as a number",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 85
+        },
+        {
+          "name": "a signed exponent reads too",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 87
+        },
+        {
+          "name": "an exponent displays as the number it is",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 90
+        },
+        {
+          "name": "an exponent needs digits on both sides",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 93
+        },
+        {
+          "name": "an exponent is not a second decimal",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 96
+        },
+        {
+          "name": "a number that prints in scientific notation reads back",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 101
+        },
+        {
+          "name": "a quoted comma stays in one field",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 118
+        },
+        {
+          "name": "a quoted value displays in quotes, so it reads back",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 120
+        },
+        {
+          "name": "a quoted value is the value its bare spelling is",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 129
+        },
+        {
+          "name": "and it meets the bare one",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 132
+        },
+        {
+          "name": "a value that needs no quotes is shown without them",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 135
+        },
+        {
+          "name": "a quoted number is text, not the number",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 138
+        },
+        {
+          "name": "it keeps its quotes when it displays, so a file reads it as text",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 140
+        },
+        {
+          "name": "and a number is written bare",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 142
+        },
+        {
+          "name": "a quoted bracket stays in one field",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 146
+        },
+        {
+          "name": "and it displays so it reads back",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 148
+        },
+        {
+          "name": "a quoted subject parses",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 153
+        },
+        {
+          "name": "and it displays in the call form, quoted",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 155
+        },
+        {
+          "name": "the pipe form takes a comma bare",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 162
+        },
+        {
+          "name": "the line it displays as reads back",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 164
+        },
+        {
+          "name": "a quoted '//' is part of the value",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 168
+        },
+        {
+          "name": "and it displays in quotes, so a data file reads it as the value",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 169
+        },
+        {
+          "name": "an unclosed quote is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 174
+        },
+        {
+          "name": "a constraint reads a quoted field too",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 177
+        },
+        {
+          "name": "a typed fact with no annotation is not time-bound and fully confident",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 186
+        },
+        {
+          "name": "a typed fact reads the moment it holds at",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 189
+        },
+        {
+          "name": "the annotations are part of the fact's own text",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 191
+        },
+        {
+          "name": "a confidence reads on its own, leaving the fact untimed",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 194
+        },
+        {
+          "name": "the two annotations may be typed in either order",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 197
+        },
+        {
+          "name": "a confidence may be zero",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 199
+        },
+        {
+          "name": "a confidence may be a fraction",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 201
+        },
+        {
+          "name": "a moment is kept as it was typed",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 206
+        },
+        {
+          "name": "a datetime keeps its one space",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 208
+        },
+        {
+          "name": "a span reads between its brackets",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 210
+        },
+        {
+          "name": "the pipe form takes the annotations after its last field",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 216
+        },
+        {
+          "name": "a quoted '@' is part of the value",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 220
+        },
+        {
+          "name": "a confidence past 100 is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 224
+        },
+        {
+          "name": "a negative confidence is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 226
+        },
+        {
+          "name": "a number with no '%' is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 228
+        },
+        {
+          "name": "one '@' is all a fact takes",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 230
+        },
+        {
+          "name": "a moment no reader takes is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 232
+        },
+        {
+          "name": "an annotation on a rule's head is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 237
+        },
+        {
+          "name": "an annotation on a condition is refused",
+          "status": "pass",
+          "file": "display.ms",
+          "line": 239
+        }
+      ]
+    },
+    {
+      "suite": "knowledge",
+      "summary": {
+        "passed": 154,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "a4692cb2b1c87cd88a7ef39d3f19f27f7729b8dbacc1f21d066b549d41ca4fee",
+      "stdoutSha256": "29900f92828fbfcfa9f50763d496fd2dc55c5d7e02619256ff029da98ba6e3e3",
+      "records": [
+        {
+          "name": "a rule line parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 29
+        },
+        {
+          "name": "one rule line is one rule",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 30
+        },
+        {
+          "name": "the head reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 31
+        },
+        {
+          "name": "one condition is a body of one",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 32
+        },
+        {
+          "name": "the condition reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 33
+        },
+        {
+          "name": "a comma list is one condition per comma",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 39
+        },
+        {
+          "name": "and(...) holds the same three",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 40
+        },
+        {
+          "name": "both forms read alike",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 41
+        },
+        {
+          "name": "the head is the same either way",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 42
+        },
+        {
+          "name": "and(...) nests",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 45
+        },
+        {
+          "name": "a constraint parses inside and(...)",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 50
+        },
+        {
+          "name": "a constraint reads as a call",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 51
+        },
+        {
+          "name": "a constraint is not a triple",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 53
+        },
+        {
+          "name": "equal parses as a constraint",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 56
+        },
+        {
+          "name": "equal is not a triple",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 57
+        },
+        {
+          "name": "equal reads back as a call",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 58
+        },
+        {
+          "name": "comments and blank lines are skipped",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 76
+        },
+        {
+          "name": "a rule may run over several lines",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 77
+        },
+        {
+          "name": "and again after the arrow",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 78
+        },
+        {
+          "name": "the rule after the break is whole",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 79
+        },
+        {
+          "name": "or(...) parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 84
+        },
+        {
+          "name": "or(...) is one condition",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 85
+        },
+        {
+          "name": "or(...) is a choice, not a triple",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 86
+        },
+        {
+          "name": "or(...) reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 87
+        },
+        {
+          "name": "or(...) sits among other conditions",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 91
+        },
+        {
+          "name": "the choice keeps its alternatives",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 92
+        },
+        {
+          "name": "an alternative of several conditions reads as and(...)",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 95
+        },
+        {
+          "name": "or(...) holds an and(...) alternative",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 96
+        },
+        {
+          "name": "not(...) parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 103
+        },
+        {
+          "name": "not(...) sits among other conditions",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 104
+        },
+        {
+          "name": "not(...) is a negation, not a triple",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 105
+        },
+        {
+          "name": "not(...) holds the body it negates",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 106
+        },
+        {
+          "name": "not(...) reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 108
+        },
+        {
+          "name": "not(...) around several conditions reads as and(...)",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 112
+        },
+        {
+          "name": "not(...) keeps both conditions of its body",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 114
+        },
+        {
+          "name": "a line without an arrow is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 118
+        },
+        {
+          "name": "a rule with no body is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 119
+        },
+        {
+          "name": "not(...) with no condition is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 120
+        },
+        {
+          "name": "not(...) of several conditions is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 122
+        },
+        {
+          "name": "the refusal says how to write it",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 124
+        },
+        {
+          "name": "a broken part refuses the whole rule",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 126
+        },
+        {
+          "name": "a refusal names the line",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 130
+        },
+        {
+          "name": "the line is the one that broke",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 132
+        },
+        {
+          "name": "a fact line parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 138
+        },
+        {
+          "name": "the fact reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 139
+        },
+        {
+          "name": "a number stays a number",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 140
+        },
+        {
+          "name": "a fraction is a number too",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 142
+        },
+        {
+          "name": "an exponent is a number too",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 145
+        },
+        {
+          "name": "comments and blank lines are skipped in a facts document",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 154
+        },
+        {
+          "name": "facts keep their order",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 155
+        },
+        {
+          "name": "a fact may open a later section with a digit",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 160
+        },
+        {
+          "name": "a fact's predicate is held to its shape",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 162
+        },
+        {
+          "name": "and the refusal says a name is lower case",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 164
+        },
+        {
+          "name": "a malformed fact is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 168
+        },
+        {
+          "name": "the fact's refusal names its line",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 170
+        },
+        {
+          "name": "a fact with no annotation is not time-bound and fully confident",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 211
+        },
+        {
+          "name": "a fact with a time is fully confident unless it says otherwise",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 213
+        },
+        {
+          "name": "a fact with a confidence is not time-bound unless it says otherwise",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 216
+        },
+        {
+          "name": "a date annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 220
+        },
+        {
+          "name": "a time annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 223
+        },
+        {
+          "name": "a datetime annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 225
+        },
+        {
+          "name": "a span annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 228
+        },
+        {
+          "name": "a short date annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 234
+        },
+        {
+          "name": "a date with one-digit parts annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 236
+        },
+        {
+          "name": "a short time annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 238
+        },
+        {
+          "name": "a span of two short dates annotates a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 240
+        },
+        {
+          "name": "a whole confidence reads as a number",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 245
+        },
+        {
+          "name": "a fractional confidence reads as it was written",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 247
+        },
+        {
+          "name": "a confidence may be 0%",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 249
+        },
+        {
+          "name": "a confidence may be 100%",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 251
+        },
+        {
+          "name": "a confidence written with a trailing zero is the same 100%",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 253
+        },
+        {
+          "name": "the annotations may stand either way round",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 257
+        },
+        {
+          "name": "no space is needed after the sign",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 262
+        },
+        {
+          "name": "a fact may say which service answered it, and when",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 268
+        },
+        {
+          "name": "and factsLines writes it back as the fact it is",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 271
+        },
+        {
+          "name": "while a fact with no '#' names no service",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 274
+        },
+        {
+          "name": "a '#' inside a value is part of the value",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 279
+        },
+        {
+          "name": "and only the '#' after the call opens the annotation",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 284
+        },
+        {
+          "name": "an annotation follows a quoted field",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 291
+        },
+        {
+          "name": "a comment after an annotation is still a comment",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 294
+        },
+        {
+          "name": "an annotation that is not a moment is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 300
+        },
+        {
+          "name": "a date the calendar does not have is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 302
+        },
+        {
+          "name": "a time the clock does not have is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 304
+        },
+        {
+          "name": "a span needs two moments",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 306
+        },
+        {
+          "name": "a span of three moments is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 308
+        },
+        {
+          "name": "a span needs its comma",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 310
+        },
+        {
+          "name": "a span does not run on to the next line",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 312
+        },
+        {
+          "name": "a confidence over 100 is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 314
+        },
+        {
+          "name": "a negative confidence is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 316
+        },
+        {
+          "name": "a confidence needs its number",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 318
+        },
+        {
+          "name": "a confidence needs its '%'",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 319
+        },
+        {
+          "name": "a confidence that is not a number is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 320
+        },
+        {
+          "name": "a fact may carry one '@'",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 322
+        },
+        {
+          "name": "a fact may carry one '~'",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 324
+        },
+        {
+          "name": "a bare '@' is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 325
+        },
+        {
+          "name": "a bare '~' is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 326
+        },
+        {
+          "name": "an annotation the grammar does not have is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 327
+        },
+        {
+          "name": "nothing follows the annotations",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 329
+        },
+        {
+          "name": "a rule's head takes no annotation",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 334
+        },
+        {
+          "name": "a rule's body takes no annotation",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 336
+        },
+        {
+          "name": "an annotated fact is written with its annotations",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 340
+        },
+        {
+          "name": "an annotated fact reads back after a save",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 346
+        },
+        {
+          "name": "a fact with no annotation is written as it was",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 348
+        },
+        {
+          "name": "a quoted comma is one field",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 363
+        },
+        {
+          "name": "it reads as it was written",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 365
+        },
+        {
+          "name": "a fact with a comma survives a save and a reload",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 372
+        },
+        {
+          "name": "a value with no comma is written bare",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 379
+        },
+        {
+          "name": "a quoted value is the value its bare spelling is",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 382
+        },
+        {
+          "name": "a quoted number is text in a data file",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 388
+        },
+        {
+          "name": "and it is written back in quotes",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 391
+        },
+        {
+          "name": "a quoted subject parses in a data file",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 397
+        },
+        {
+          "name": "and it is written back with its quotes",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 399
+        },
+        {
+          "name": "a quoted '//' is not a comment",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 404
+        },
+        {
+          "name": "a comment after a quoted value is still a comment",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 408
+        },
+        {
+          "name": "a quoted bracket does not close the call",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 412
+        },
+        {
+          "name": "and it does not run on to the next line",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 414
+        },
+        {
+          "name": "a quoted value in a rule body parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 421
+        },
+        {
+          "name": "and the rule is written back so it reads again",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 423
+        },
+        {
+          "name": "a quoted arrow is not the rule's arrow",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 426
+        },
+        {
+          "name": "an unclosed quote is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 432
+        },
+        {
+          "name": "a comparison parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 438
+        },
+        {
+          "name": "a comparison is a constraint, not a fact",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 439
+        },
+        {
+          "name": "a comparison reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 440
+        },
+        {
+          "name": "the symbol is kept",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 442
+        },
+        {
+          "name": "a number on the right is a number",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 443
+        },
+        {
+          "name": "greater-than-or-equal parses",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 447
+        },
+        {
+          "name": "less-than and greater-than parse",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 449
+        },
+        {
+          "name": "a comparison does not disturb the not-equal constraint",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 454
+        },
+        {
+          "name": "a constraint with one field is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 458
+        },
+        {
+          "name": "facts are written one per line",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 468
+        },
+        {
+          "name": "written facts read back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 471
+        },
+        {
+          "name": "rules are written with '=>', as the file spells it",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 480
+        },
+        {
+          "name": "a rule's alternatives read back as or(...)",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 482
+        },
+        {
+          "name": "a rule's negation reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 484
+        },
+        {
+          "name": "written rules read back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 487
+        },
+        {
+          "name": "the schema is written one predicate per line",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 492
+        },
+        {
+          "name": "a '|' list is written back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 494
+        },
+        {
+          "name": "written schema reads back",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 496
+        },
+        {
+          "name": "a session with no schema writes nothing",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 498
+        },
+        {
+          "name": "a bare name gets .kb",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 504
+        },
+        {
+          "name": "a name that has .kb keeps it",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 505
+        },
+        {
+          "name": "another extension is left alone",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 506
+        },
+        {
+          "name": "a dot in a folder name is not an extension",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 507
+        },
+        {
+          "name": "an empty name stays empty",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 509
+        },
+        {
+          "name": "a ~/ path expands under the home folder",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 517
+        },
+        {
+          "name": "a path without ~ is left alone",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 519
+        },
+        {
+          "name": "an empty shellArgs still finds a file beside its module",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 546
+        },
+        {
+          "name": "and a shellArgs the host provides still resolves an import name",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 549
+        },
+        {
+          "name": "a run started from another folder still finds the repository's data",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 565
+        },
+        {
+          "name": "one unit for a variable is no repeat",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 583
+        },
+        {
+          "name": "the same unit twice is one claim, not a repeat",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 584
+        },
+        {
+          "name": "two variables may each have their own unit",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 586
+        },
+        {
+          "name": "a second unit for one variable is refused",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 589
+        },
+        {
+          "name": "and the clash names the fact that holds the first unit",
+          "status": "pass",
+          "file": "knowledge.ms",
+          "line": 593
+        }
+      ]
+    },
+    {
+      "suite": "proofs",
+      "summary": {
+        "passed": 95,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "64d71136b3d203ed56e2bb5981786cb5cb2888b7b777c5574b4ddbad24b286b3",
+      "stdoutSha256": "b0c5abe81550ece1dabc073c30dd7a95f59039b7100d4dc9d9982bdd0b1acdc6",
+      "records": [
+        {
+          "name": "one entry per answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 32
+        },
+        {
+          "name": "first answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 33
+        },
+        {
+          "name": "second answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 34
+        },
+        {
+          "name": "both derivations kept",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 35
+        },
+        {
+          "name": "derivation one is the parent rule",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 36
+        },
+        {
+          "name": "derivation two is the guardian rule",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 37
+        },
+        {
+          "name": "the single answer keeps one derivation",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 38
+        },
+        {
+          "name": "tree renders every derivation",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 41
+        },
+        {
+          "name": "tree line one",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 42
+        },
+        {
+          "name": "tree line two",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 43
+        },
+        {
+          "name": "tree line three",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 44
+        },
+        {
+          "name": "tree line four",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 45
+        },
+        {
+          "name": "a said tree turns a fact into its sentence",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 50
+        },
+        {
+          "name": "and says the rule it came from the same way",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 52
+        },
+        {
+          "name": "duplicate facts are one answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 58
+        },
+        {
+          "name": "both fact derivations kept",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 59
+        },
+        {
+          "name": "one nested answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 74
+        },
+        {
+          "name": "nested tree depth",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 76
+        },
+        {
+          "name": "nested root uses the recursive rule",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 77
+        },
+        {
+          "name": "nested step uses the base rule",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 79
+        },
+        {
+          "name": "nested leaf is a fact",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 81
+        },
+        {
+          "name": "a variable predicate matches each fact with that subject",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 91
+        },
+        {
+          "name": "a variable predicate binds the predicate and object it found",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 92
+        },
+        {
+          "name": "a rule's answer carries the span of the reading it stood on",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 105
+        },
+        {
+          "name": "and the confidence that reading had",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 107
+        },
+        {
+          "name": "so the answer's line reads with both",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 108
+        },
+        {
+          "name": "a rule over two readings leaves the span they cover, and the weaker confidence",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 121
+        },
+        {
+          "name": "a body of bare facts concludes nothing about when or from where",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 129
+        },
+        {
+          "name": "a rule's answer keeps the service that answered the reading",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 138
+        },
+        {
+          "name": "and the day it was read",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 140
+        },
+        {
+          "name": "so the conclusion's line carries all four annotations",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 141
+        },
+        {
+          "name": "a fact answers with the service and day it was read",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 149
+        },
+        {
+          "name": "two services answering one reading are two answers",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 162
+        },
+        {
+          "name": "a binding made on a failing branch does not survive it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 178
+        },
+        {
+          "name": "and the answer is the candidate that carried through",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 179
+        },
+        {
+          "name": "a rule that fails in its body lets the next rule answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 190
+        },
+        {
+          "name": "the answer cites the rule that succeeded, once",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 191
+        },
+        {
+          "name": "and it is the fact the succeeding rule reached",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 194
+        },
+        {
+          "name": "an or(...) rule parses",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 200
+        },
+        {
+          "name": "with the two alternatives its body holds",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 201
+        },
+        {
+          "name": "the second alternative answers when the first fails",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 207
+        },
+        {
+          "name": "an only child is proved by finding no sibling",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 223
+        },
+        {
+          "name": "and the variable the negation searched with stays inside it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 224
+        },
+        {
+          "name": "a negation does not overwrite a binding the rule already made",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 233
+        },
+        {
+          "name": "a body that runs out of depth proves nothing, so the negation holds",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 248
+        },
+        {
+          "name": "and at a depth that reaches the end the same negation fails",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 251
+        },
+        {
+          "name": "where nobody is an ancestor the negation holds at any depth",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 255
+        },
+        {
+          "name": "a variable bound to itself derefs to itself instead of overflowing",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 263
+        },
+        {
+          "name": "a ring of two variables ends on a variable, not on a stack overflow",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 266
+        },
+        {
+          "name": "unifying a variable with itself leaves the map as it was",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 269
+        },
+        {
+          "name": "a variable is not bound to an alias it already stands for",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 273
+        },
+        {
+          "name": "and a goal asked under one still answers",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 281
+        },
+        {
+          "name": "a question reads a variable where the moment goes",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 290
+        },
+        {
+          "name": "and it reads as a question rather than a fact",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 292
+        },
+        {
+          "name": "every reading answers with the hour it holds for",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 294
+        },
+        {
+          "name": "a moment asked for picks the reading whose span holds it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 297
+        },
+        {
+          "name": "and a moment no span holds matches nothing",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 300
+        },
+        {
+          "name": "a moment asked for exactly picks that reading",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 303
+        },
+        {
+          "name": "a reading with no moment answers no moment question",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 306
+        },
+        {
+          "name": "and a rule's head and conditions still take no annotation",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 308
+        },
+        {
+          "name": "an and(...) question names the moment its reading has to hold for",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 312
+        },
+        {
+          "name": "while a rule body keeps its conditions bare",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 314
+        },
+        {
+          "name": "a question names its hour as a call",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 327
+        },
+        {
+          "name": "nine hours from the clock is the reading that covers it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 331
+        },
+        {
+          "name": "a moment a call reaches is matched where no span holds it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 334
+        },
+        {
+          "name": "the time can be asked for on its own",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 338
+        },
+        {
+          "name": "a clock question asks for no fact at all",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 340
+        },
+        {
+          "name": "a call is not a constraint a rule body checks",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 342
+        },
+        {
+          "name": "add-hours moves a moment, day and all",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 344
+        },
+        {
+          "name": "a cold body asks for the reading the call settles",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 350
+        },
+        {
+          "name": "the clock at the place the machine is in is its own",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 362
+        },
+        {
+          "name": "another place's clock is moved by how far the two stand from UTC",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 364
+        },
+        {
+          "name": "a place with no known clock has none",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 366
+        },
+        {
+          "name": "a span's ends can hold a variable and a call",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 372
+        },
+        {
+          "name": "both ends of a span name one variable, asked for once",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 379
+        },
+        {
+          "name": "a reading inside the window is an answer",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 381
+        },
+        {
+          "name": "a reading after the window's end is not",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 383
+        },
+        {
+          "name": "a reading before the window's start is not",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 385
+        },
+        {
+          "name": "the window is worked out under the bindings the question made",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 388
+        },
+        {
+          "name": "three hours from the place's clock is the reading that covers it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 392
+        },
+        {
+          "name": "a call in a constraint field is worked out before it is compared",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 401
+        },
+        {
+          "name": "and the check reads the value it yields",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 403
+        },
+        {
+          "name": "a call written with the wrong number of fields is refused where it is read",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 406
+        },
+        {
+          "name": "the four arithmetic calls work out their two fields",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 420
+        },
+        {
+          "name": "and nest, which is how a conversion is written",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 423
+        },
+        {
+          "name": "a field that is not a number has no value at all",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 425
+        },
+        {
+          "name": "and a division by zero is no value rather than an infinity",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 428
+        },
+        {
+          "name": "arithmetic is not a constraint a body checks, nor a fact a line stores",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 430
+        },
+        {
+          "name": "round cuts a value to the places it is given",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 433
+        },
+        {
+          "name": "while a value that is not a number has nothing to round",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 436
+        },
+        {
+          "name": "a rule converts through arithmetic, and the value is a number to compare",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 444
+        },
+        {
+          "name": "and the rule back again lands a floating hair from the reading it started from",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 450
+        },
+        {
+          "name": "rounding the way back makes the pair cancel exactly",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 456
+        },
+        {
+          "name": "a question about one hour takes only the conversion whose reading covers it",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 468
+        },
+        {
+          "name": "and ?when takes the hour the reading it converted held for",
+          "status": "pass",
+          "file": "proofs.ms",
+          "line": 472
+        }
+      ]
+    },
+    {
+      "suite": "absence",
+      "summary": {
+        "passed": 34,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "989fc81aefcfa93ee2c05e5bdba87f19175eeed7313b79f0067f6381c394fcd3",
+      "stdoutSha256": "c70a7a07476eb519d435d4b9761ee771bea4832fc545551ab9618b7d58f179aa",
+      "records": [
+        {
+          "name": "a missing answer is explained",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 27
+        },
+        {
+          "name": "the report names the needed fact",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 28
+        },
+        {
+          "name": "the needed fact keeps the query's variables",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 30
+        },
+        {
+          "name": "a ground goal asks for itself",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 34
+        },
+        {
+          "name": "the rule path is reported",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 48
+        },
+        {
+          "name": "the rule itself is named",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 49
+        },
+        {
+          "name": "the body condition that is missing is named",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 51
+        },
+        {
+          "name": "conditions behind the gap are listed",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 60
+        },
+        {
+          "name": "the first missing fact",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 61
+        },
+        {
+          "name": "the condition that fact would settle is marked, not asked for",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 63
+        },
+        {
+          "name": "a body whose conditions only hold apart still names its rule",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 80
+        },
+        {
+          "name": "the facts it would need are reported as one set",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 81
+        },
+        {
+          "name": "the condition those facts would settle is tagged",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 83
+        },
+        {
+          "name": "depth 0 reports facts only",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 89
+        },
+        {
+          "name": "both readings of the nested goal are offered",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 95
+        },
+        {
+          "name": "the nested rule's own condition is named as one to check",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 96
+        },
+        {
+          "name": "a rule variable that would read the same shows primed",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 106
+        },
+        {
+          "name": "the primed name is explained once, at the end",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 108
+        },
+        {
+          "name": "a condition the listed facts would bind is marked",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 111
+        },
+        {
+          "name": "both alternatives are offered",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 121
+        },
+        {
+          "name": "the query's own shape is offered too",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 122
+        },
+        {
+          "name": "the rule is named once per alternative",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 123
+        },
+        {
+          "name": "the first alternative names its fact",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 125
+        },
+        {
+          "name": "the second alternative names its fact",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 127
+        },
+        {
+          "name": "a negation that holds asks for no fact",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 138
+        },
+        {
+          "name": "the fact the body still needs is the one before it",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 139
+        },
+        {
+          "name": "the rule line prints the negation it checks",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 141
+        },
+        {
+          "name": "a body its negation rules out is not offered",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 153
+        },
+        {
+          "name": "only the query's own shape is left",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 154
+        },
+        {
+          "name": "an unpainted report stays plain text",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 159
+        },
+        {
+          "name": "a painted header opens and closes its line",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 166
+        },
+        {
+          "name": "a painted fact dims each variable inside it",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 168
+        },
+        {
+          "name": "a painted rule path opens with its rule",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 173
+        },
+        {
+          "name": "a painted rule path paints the facts under it",
+          "status": "pass",
+          "file": "absence.ms",
+          "line": 176
+        }
+      ]
+    },
+    {
+      "suite": "recursion",
+      "summary": {
+        "passed": 13,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "922d57dc8231a656140a6a91545d25a81b76aa2ae4dfe6483db18ad17ce4fe50",
+      "stdoutSha256": "a4bad4e024e23fbe2110759aed1536bece30b8c321cae0670836fd32ae0c624a",
+      "records": [
+        {
+          "name": "bill is an ancestor of anna",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 34
+        },
+        {
+          "name": "susan is an ancestor of anna",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 35
+        },
+        {
+          "name": "anna is not an ancestor of bill",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 36
+        },
+        {
+          "name": "depth bounds the recursion",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 37
+        },
+        {
+          "name": "rules are not mutated after use",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 39
+        },
+        {
+          "name": "exactly six ancestor pairs",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 47
+        },
+        {
+          "name": "bill reaches anna",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 48
+        },
+        {
+          "name": "bill reaches susan",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 49
+        },
+        {
+          "name": "tim reaches anna",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 50
+        },
+        {
+          "name": "a self-proving rule answers nothing",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 57
+        },
+        {
+          "name": "a two-rule cycle stops",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 63
+        },
+        {
+          "name": "a cycle under the bindings stops",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 71
+        },
+        {
+          "name": "real recursion still answers",
+          "status": "pass",
+          "file": "recursion.ms",
+          "line": 75
+        }
+      ]
+    },
+    {
+      "suite": "relations",
+      "summary": {
+        "passed": 104,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "ca8b4c4d23c654479596c732be720f6c842679b1cbec8526a6690fcfa3dc1769",
+      "stdoutSha256": "0b572d6402693e0b709c379a23733a042c1d3a82ce9d6bed79e24782392827ff",
+      "records": [
+        {
+          "name": "the stated direction holds",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 26
+        },
+        {
+          "name": "the stated direction is a fact",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 27
+        },
+        {
+          "name": "the reverse direction is derived",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 30
+        },
+        {
+          "name": "the reverse direction cites the rule",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 31
+        },
+        {
+          "name": "recursion collapses into one answer despite the depth",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 32
+        },
+        {
+          "name": "unrelated people are not married",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 34
+        },
+        {
+          "name": "marriage does not leak into other predicates",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 36
+        },
+        {
+          "name": "the symmetry rule derives its reversal once",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 38
+        },
+        {
+          "name": "both values of one pair",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 51
+        },
+        {
+          "name": "first value",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 52
+        },
+        {
+          "name": "second value",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 53
+        },
+        {
+          "name": "a repeated value merges into one answer",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 54
+        },
+        {
+          "name": "the pair can be asked directly",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 58
+        },
+        {
+          "name": "and it cites both listed facts",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 59
+        },
+        {
+          "name": "a rule sees every value",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 64
+        },
+        {
+          "name": "each value pairs with each",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 71
+        },
+        {
+          "name": "siblings are found",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 90
+        },
+        {
+          "name": "siblings are found in reverse",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 91
+        },
+        {
+          "name": "one shared parent is enough",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 92
+        },
+        {
+          "name": "two shared parents are one answer",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 93
+        },
+        {
+          "name": "strangers are not siblings",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 94
+        },
+        {
+          "name": "a parent is not a sibling",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 95
+        },
+        {
+          "name": "someone is not their own sibling",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 98
+        },
+        {
+          "name": "the rule prints its constraint",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 99
+        },
+        {
+          "name": "a two-parent sibling still has both derivations",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 101
+        },
+        {
+          "name": "no self pairs in an open query",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 104
+        },
+        {
+          "name": "a brother is a male sibling",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 139
+        },
+        {
+          "name": "a half-brother still counts",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 140
+        },
+        {
+          "name": "a sister is a female sibling",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 141
+        },
+        {
+          "name": "a sister is not a brother",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 142
+        },
+        {
+          "name": "a brother is not a sister",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 143
+        },
+        {
+          "name": "the gender belongs to the brother",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 144
+        },
+        {
+          "name": "a parent is neither",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 145
+        },
+        {
+          "name": "both rules are needed for an answer",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 146
+        },
+        {
+          "name": "the brother rule prints its conditions",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 148
+        },
+        {
+          "name": "an uncle is a male sibling of a parent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 196
+        },
+        {
+          "name": "an aunt is a female sibling of a parent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 197
+        },
+        {
+          "name": "a half-sibling of a parent still counts",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 198
+        },
+        {
+          "name": "an aunt is not an uncle",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 199
+        },
+        {
+          "name": "an uncle is not an aunt",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 200
+        },
+        {
+          "name": "a parent is neither",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 201
+        },
+        {
+          "name": "a grandpa is a male parent of a parent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 202
+        },
+        {
+          "name": "a grandma is a female parent of a parent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 203
+        },
+        {
+          "name": "a grandmother is not a grandfather",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 204
+        },
+        {
+          "name": "a parent is not a grandparent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 205
+        },
+        {
+          "name": "the uncle rule prints its conditions",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 206
+        },
+        {
+          "name": "the first alternative answers",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 229
+        },
+        {
+          "name": "the second alternative answers",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 230
+        },
+        {
+          "name": "a spouse is not an in-law",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 231
+        },
+        {
+          "name": "a blood relative is not an in-law",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 232
+        },
+        {
+          "name": "the proof leaves out the alternative that did not hold",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 234
+        },
+        {
+          "name": "the proof names what the alternative that held proved",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 236
+        },
+        {
+          "name": "the rule prints its alternatives",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 238
+        },
+        {
+          "name": "an or(...) among other conditions offers each alternative",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 252
+        },
+        {
+          "name": "each alternative binds the shared condition",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 253
+        },
+        {
+          "name": "a negation holds when its body has no proof",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 279
+        },
+        {
+          "name": "and it holds for either parent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 280
+        },
+        {
+          "name": "a negation fails when its body is proved",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 281
+        },
+        {
+          "name": "a negation binds nothing of its own",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 284
+        },
+        {
+          "name": "a negation adds no step to the proof",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 288
+        },
+        {
+          "name": "the proof names the fact that did hold",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 289
+        },
+        {
+          "name": "a negation of several conditions passes when they do not all hold",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 300
+        },
+        {
+          "name": "and fails when they do",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 302
+        },
+        {
+          "name": "a single parent is still a parent",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 303
+        },
+        {
+          "name": "the rule prints its negation",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 304
+        },
+        {
+          "name": "equal finds the other person of the same age",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 323
+        },
+        {
+          "name": "and it answers from either side",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 324
+        },
+        {
+          "name": "the two with different ages are not a pair",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 325
+        },
+        {
+          "name": "equal keeps the value the fact supplied",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 328
+        },
+        {
+          "name": "equal adds no step to the proof",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 333
+        },
+        {
+          "name": "the rule prints its equal",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 336
+        },
+        {
+          "name": "standardizeApart renames equal's variables",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 339
+        },
+        {
+          "name": "equal binds a variable no condition supplied",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 346
+        },
+        {
+          "name": "equal refuses a value that is not the one it names",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 351
+        },
+        {
+          "name": "equal accepts the value a fact did supply",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 353
+        },
+        {
+          "name": "a body whose constraint binds still reports the fact it needs",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 358
+        },
+        {
+          "name": "an unpinned day is the host's own",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 376
+        },
+        {
+          "name": "an unpinned age counts from the host's day",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 379
+        },
+        {
+          "name": "an age is counted from a birthdate",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 399
+        },
+        {
+          "name": "a birthday this year counts once the day comes",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 400
+        },
+        {
+          "name": "a day before the birthday is the year short",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 402
+        },
+        {
+          "name": "no birthdate, no age",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 404
+        },
+        {
+          "name": "a text that is not a date has no count",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 405
+        },
+        {
+          "name": "February the 30th is nobody's birthday",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 406
+        },
+        {
+          "name": "an age already settled is checked, not bound",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 407
+        },
+        {
+          "name": "the constraint prints as the call it is",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 409
+        },
+        {
+          "name": "standardizeApart renames the constraint's variables",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 412
+        },
+        {
+          "name": "the report offers the birthdate the age rule would need",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 419
+        },
+        {
+          "name": "and it still offers a fact shaped like the goal",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 421
+        },
+        {
+          "name": "the report offers the fact a comparison is waiting on",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 428
+        },
+        {
+          "name": "the report offers the birthdate a computed comparison is waiting on",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 438
+        },
+        {
+          "name": "a comparison holds below the line",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 463
+        },
+        {
+          "name": "a comparison holds at the line",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 464
+        },
+        {
+          "name": "a comparison drops the branch above it",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 465
+        },
+        {
+          "name": "an adult is not a child",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 466
+        },
+        {
+          "name": "a child is not an adult",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 467
+        },
+        {
+          "name": "a name where an age belongs never compares",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 468
+        },
+        {
+          "name": "no age at all is neither",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 470
+        },
+        {
+          "name": "a comparison adds no step to the proof",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 472
+        },
+        {
+          "name": "the proof names the age it read",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 473
+        },
+        {
+          "name": "the child rule prints its comparison",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 474
+        },
+        {
+          "name": "standardizeApart renames the comparison's variables",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 477
+        },
+        {
+          "name": "a comparison against an unbound variable cannot hold",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 479
+        },
+        {
+          "name": "everyone with an age falls into one group",
+          "status": "pass",
+          "file": "relations.ms",
+          "line": 482
+        }
+      ]
+    },
+    {
+      "suite": "temporal",
+      "summary": {
+        "passed": 79,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "16378bf0cc4890cfa6afb4360e9e2f1ed889c8463737ef39f3f7fdb288897952",
+      "stdoutSha256": "5c170efaa232c7d7d3af12282bfacdd8e62fc09851812b68b91a6bc05b94647f",
+      "records": [
+        {
+          "name": "date, time and datetime are field types",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 20
+        },
+        {
+          "name": "a calendar date fits",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 21
+        },
+        {
+          "name": "a date is not a value list",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 23
+        },
+        {
+          "name": "a day the calendar does not have is refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 26
+        },
+        {
+          "name": "a date written another way is refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 29
+        },
+        {
+          "name": "a clock time fits",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 32
+        },
+        {
+          "name": "a time is written to the second",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 34
+        },
+        {
+          "name": "there is no minute 60",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 37
+        },
+        {
+          "name": "a date and a time together fit a datetime",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 40
+        },
+        {
+          "name": "a date alone is not a datetime",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 42
+        },
+        {
+          "name": "unique(...) wraps a date as it wraps any type",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 45
+        },
+        {
+          "name": "a date without its day is not one a fact stores",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 49
+        },
+        {
+          "name": "a fitting text is read into a DateTime",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 57
+        },
+        {
+          "name": "it keeps its shape and its parts",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 58
+        },
+        {
+          "name": "it formats itself in the type's form",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 61
+        },
+        {
+          "name": "and in any format asked for",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 62
+        },
+        {
+          "name": "it moves by seconds",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 63
+        },
+        {
+          "name": "a time moves around midnight",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 64
+        },
+        {
+          "name": "a date before 1970 keeps the shape it was written in",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 69
+        },
+        {
+          "name": "an older date moves by seconds",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 70
+        },
+        {
+          "name": "a step back over 1970 does not stop at it",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 71
+        },
+        {
+          "name": "and the two sides order by their dates",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 73
+        },
+        {
+          "name": "an old datetime keeps its day and its clock",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 80
+        },
+        {
+          "name": "the last second of 1969 crosses into the host's year",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 82
+        },
+        {
+          "name": "and the first second of 1970 steps back out of it",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 84
+        },
+        {
+          "name": "an older datetime moves by seconds where it stands",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 86
+        },
+        {
+          "name": "it orders against its own kind",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 88
+        },
+        {
+          "name": "a bare time has no date",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 91
+        },
+        {
+          "name": "a datetime is written with a space, not a T",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 93
+        },
+        {
+          "name": "another kind is not compared",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 95
+        },
+        {
+          "name": "the kind is read off the text",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 96
+        },
+        {
+          "name": "a text of no kind is refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 98
+        },
+        {
+          "name": "a date written to the month is read as its first day",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 104
+        },
+        {
+          "name": "and prints in the calendar's full shape",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 107
+        },
+        {
+          "name": "it is the same value the full date is",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 108
+        },
+        {
+          "name": "a month the year does not have is refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 110
+        },
+        {
+          "name": "a year of three digits is not a date",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 111
+        },
+        {
+          "name": "a clock time without its seconds reads from the minute's start",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 113
+        },
+        {
+          "name": "there is still no minute 60",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 116
+        },
+        {
+          "name": "a datetime reads with a short clock",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 117
+        },
+        {
+          "name": "and with a short date",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 119
+        },
+        {
+          "name": "or with both short",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 121
+        },
+        {
+          "name": "a short text moved by seconds prints the full shape",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 123
+        },
+        {
+          "name": "space around a value is not part of it",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 128
+        },
+        {
+          "name": "but a fact does not store that padding",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 130
+        },
+        {
+          "name": "a month and a day may be one digit",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 137
+        },
+        {
+          "name": "a month on its own may be one digit",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 140
+        },
+        {
+          "name": "so may an hour",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 142
+        },
+        {
+          "name": "and an hour of one digit reads in a datetime",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 143
+        },
+        {
+          "name": "a part wider than its shape is still refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 145
+        },
+        {
+          "name": "a minute is still two digits",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 147
+        },
+        {
+          "name": "a short spelling is still not one a fact stores",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 148
+        },
+        {
+          "name": "a span between two values is a TimeSpan",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 157
+        },
+        {
+          "name": "it counts the seconds between them",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 158
+        },
+        {
+          "name": "and reads as a duration",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 160
+        },
+        {
+          "name": "a date's span counts whole days",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 162
+        },
+        {
+          "name": "a month of dates is whole days across a daylight-saving step",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 167
+        },
+        {
+          "name": "the same span the other way is negative",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 169
+        },
+        {
+          "name": "whole units round toward zero",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 172
+        },
+        {
+          "name": "only one kind is measured",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 175
+        },
+        {
+          "name": "a span is between values, not text",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 178
+        },
+        {
+          "name": "a span reads from two values in brackets",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 184
+        },
+        {
+          "name": "the later value may come first, and the span is negative",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 186
+        },
+        {
+          "name": "the values inside may be written short",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 188
+        },
+        {
+          "name": "a month to a month counts the days between them",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 190
+        },
+        {
+          "name": "a span with no brackets is refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 192
+        },
+        {
+          "name": "a span needs both values",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 194
+        },
+        {
+          "name": "and needs a comma between them",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 195
+        },
+        {
+          "name": "a span of two kinds is refused",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 197
+        },
+        {
+          "name": "a span keeps its two ends",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 203
+        },
+        {
+          "name": "a value gathered from text keeps them too",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 205
+        },
+        {
+          "name": "a value between the ends is inside",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 207
+        },
+        {
+          "name": "both ends are inside",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 209
+        },
+        {
+          "name": "a value outside either end is not",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 210
+        },
+        {
+          "name": "the same span written the other way round holds the same instants",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 213
+        },
+        {
+          "name": "a span of dates holds a day between them and their last day",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 216
+        },
+        {
+          "name": "a value of another kind is not asked about",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 220
+        },
+        {
+          "name": "nor is a text",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 222
+        },
+        {
+          "name": "a value that does not read is what the span says is wrong",
+          "status": "pass",
+          "file": "temporal.ms",
+          "line": 223
+        }
+      ]
+    },
+    {
+      "suite": "schema",
+      "summary": {
+        "passed": 54,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "854ff984cd948498eb5c363d3c898eb3d2f3a24b9c1ddc25935f6f7ab8d15ebe",
+      "stdoutSha256": "a553b13f7dd9ca16c37882994c0624701b8f95151a3218f2c2cdc453e03f4a6d",
+      "records": [
+        {
+          "name": "a schema document parses",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 17
+        },
+        {
+          "name": "a field type is kept as written",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 18
+        },
+        {
+          "name": "a list of values is one type",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 19
+        },
+        {
+          "name": "a quoted number is text where a number belongs",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 24
+        },
+        {
+          "name": "unique(...) is kept as written",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 33
+        },
+        {
+          "name": "a wrapped value is checked against the type inside",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 34
+        },
+        {
+          "name": "and a refusal names that type, not the wrapper",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 36
+        },
+        {
+          "name": "a wrapped list is still a list",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 38
+        },
+        {
+          "name": "unique() needs a type",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 45
+        },
+        {
+          "name": "unique(...) wraps one type, not two",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 46
+        },
+        {
+          "name": "unique(...) does not nest",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 48
+        },
+        {
+          "name": "a bare unique is an ordinary value",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 50
+        },
+        {
+          "name": "comments and blank lines are skipped",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 52
+        },
+        {
+          "name": "a schema may name a predicate with a digit section",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 58
+        },
+        {
+          "name": "a schema is refused when one of its names is not one",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 61
+        },
+        {
+          "name": "a line without two field types is refused",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 68
+        },
+        {
+          "name": "the refusal names the line",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 69
+        },
+        {
+          "name": "a number where a number belongs fits",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 74
+        },
+        {
+          "name": "a number is whole or fractional",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 76
+        },
+        {
+          "name": "text where a number belongs does not",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 79
+        },
+        {
+          "name": "the field that misses is the one named",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 81
+        },
+        {
+          "name": "a boolean field takes either word",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 83
+        },
+        {
+          "name": "a boolean field takes nothing else",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 86
+        },
+        {
+          "name": "a number is not a boolean",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 89
+        },
+        {
+          "name": "a listed value fits",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 92
+        },
+        {
+          "name": "a value that is not listed does not",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 94
+        },
+        {
+          "name": "a predicate the schema does not name fits",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 97
+        },
+        {
+          "name": "nothing to check against fits",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 99
+        },
+        {
+          "name": "a variable fits any type, being no value yet",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 101
+        },
+        {
+          "name": "a second value for a unique field is a clash",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 107
+        },
+        {
+          "name": "another subject is another pair",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 110
+        },
+        {
+          "name": "a unique subject is one per object",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 115
+        },
+        {
+          "name": "a field that is not unique takes a second value",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 120
+        },
+        {
+          "name": "another moment is another pair for a unique field",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 128
+        },
+        {
+          "name": "one moment still takes one value",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 130
+        },
+        {
+          "name": "an untimed fact and a reading are two pairs",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 136
+        },
+        {
+          "name": "two untimed facts are one moment",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 139
+        },
+        {
+          "name": "the schema module reads a value into the same kind of object",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 145
+        },
+        {
+          "name": "data/schema.kb loads",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 151
+        },
+        {
+          "name": "data/schema.kb names fifty predicates",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 153
+        },
+        {
+          "name": "a birthdate is a date, and one per person",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 154
+        },
+        {
+          "name": "an age is a number the age rule works out",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 156
+        },
+        {
+          "name": "a gender is one of two names, and one per person",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 157
+        },
+        {
+          "name": "a spouse is not marked unique, so the rule that reverses it can run",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 159
+        },
+        {
+          "name": "a parent is text either way",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 161
+        },
+        {
+          "name": "a derived relation is text either way",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 164
+        },
+        {
+          "name": "a derived group is one of the words its rules write",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 165
+        },
+        {
+          "name": "a place and the names it is known by are text either way",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 173
+        },
+        {
+          "name": "its coordinates are numbers, one of each per place",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 179
+        },
+        {
+          "name": "a second latitude for one place takes the first's place",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 182
+        },
+        {
+          "name": "and another place's latitude is another pair",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 185
+        },
+        {
+          "name": "and what the place is comes from the rule, so only its word is typed",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 188
+        },
+        {
+          "name": "the facts a lookup writes fit these lines",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 192
+        },
+        {
+          "name": "a coordinate written as text is refused",
+          "status": "pass",
+          "file": "schema.ms",
+          "line": 196
+        }
+      ]
+    },
+    {
+      "suite": "mermaid",
+      "summary": {
+        "passed": 49,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "10f1b907dc532deb894c64a905c0162bbd5539379ccc6f06d61df607bfe0455a",
+      "stdoutSha256": "25fbe2215dbdc8929f79befcab91b20949849ef6a3be8e612794447df2233b1b",
+      "records": [
+        {
+          "name": "a flowchart starts the diagram",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 47
+        },
+        {
+          "name": "a text object is another node",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 48
+        },
+        {
+          "name": "a relation is an edge between its two nodes",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 49
+        },
+        {
+          "name": "a value the schema does not type as text goes on its subject's label",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 51
+        },
+        {
+          "name": "a value is not a node of its own",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 53
+        },
+        {
+          "name": "the diagram is the header, two nodes and one edge",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 54
+        },
+        {
+          "name": "a date is a value too",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 58
+        },
+        {
+          "name": "two values sit on one label in the order the facts hold them",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 63
+        },
+        {
+          "name": "a number is written as the fact stores it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 66
+        },
+        {
+          "name": "a predicate the schema does not name is an edge",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 71
+        },
+        {
+          "name": "no schema draws every object as a node",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 75
+        },
+        {
+          "name": "a name with a space is an id with an underscore",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 80
+        },
+        {
+          "name": "an id that would start with a digit gets a prefix",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 84
+        },
+        {
+          "name": "two names that spell one id are numbered apart",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 88
+        },
+        {
+          "name": "a quote in a name is escaped rather than ending the label",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 91
+        },
+        {
+          "name": "a symmetric rule draws its relation with a plain link",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 102
+        },
+        {
+          "name": "and a one-way rule leaves the arrow",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 104
+        },
+        {
+          "name": "a rule about one person is not a symmetry",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 107
+        },
+        {
+          "name": "and a diagram drawn without rules keeps every arrow",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 111
+        },
+        {
+          "name": "an SVG document starts the picture",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 119
+        },
+        {
+          "name": "and closes it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 120
+        },
+        {
+          "name": "every node is a box, and the page is one more",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 125
+        },
+        {
+          "name": "a relation is a line across the picture",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 126
+        },
+        {
+          "name": "a one-way relation carries the arrowhead",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 127
+        },
+        {
+          "name": "the lines are drawn light and their labels dark, so a label reads over them",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 128
+        },
+        {
+          "name": "a label is drawn with a white halo under it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 130
+        },
+        {
+          "name": "a label on a short relation is written below the row, clear of the boxes",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 135
+        },
+        {
+          "name": "a relation a rule gives both ways does not",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 137
+        },
+        {
+          "name": "a parent is drawn above its child",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 139
+        },
+        {
+          "name": "a name is escaped for the picture, not pasted into it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 140
+        },
+        {
+          "name": "a fact that still holds a variable is not drawn",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 145
+        },
+        {
+          "name": "data/schema.kb loads for the exporter",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 153
+        },
+        {
+          "name": "unique(...) is read the way the schema's own reader reads it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 162
+        },
+        {
+          "name": "data/facts.kb and data/rules.kb load for the exporter",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 166
+        },
+        {
+          "name": "the family is fifteen people",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 177
+        },
+        {
+          "name": "and twenty-four stored relations",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 178
+        },
+        {
+          "name": "every one of the 54 facts reaches the diagram",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 187
+        },
+        {
+          "name": "a person's gender and birthdate are on the node",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 188
+        },
+        {
+          "name": "a parent edge is drawn from the fact itself",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 190
+        },
+        {
+          "name": "the shipped rule makes a marriage no one's arrow",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 192
+        },
+        {
+          "name": "the family's picture is the same fifteen boxes",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 199
+        },
+        {
+          "name": "the family's picture writes a label for every relation",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 261
+        },
+        {
+          "name": "every line and box is drawn before the first label, so nothing can cross one",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 273
+        },
+        {
+          "name": "a relation along a row keeps its label in the corridor under that row, not above it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 311
+        },
+        {
+          "name": "every label's halo is wider than the gap between its words",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 322
+        },
+        {
+          "name": "and no label lands under a box",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 324
+        },
+        {
+          "name": "or on top of another label",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 325
+        },
+        {
+          "name": "two relations between one pair are written as two labels, one under the other",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 348
+        },
+        {
+          "name": "the second of them steps down inside the corridor under the row, not above it",
+          "status": "pass",
+          "file": "mermaid.ms",
+          "line": 350
+        }
+      ]
+    },
+    {
+      "suite": "rete",
+      "summary": {
+        "passed": 92,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "407c67fcc5cf85f6884617ea87d64ea86106e07fe9e1aac24e85a4de4f75d88e",
+      "stdoutSha256": "1cfb7498c19b0c902c647fe620f6f61c89d18662f03e710b221c461a88ab2a04",
+      "records": [
+        {
+          "name": "a chain concludes from the facts it is given",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 88
+        },
+        {
+          "name": "and concludes each one once",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 90
+        },
+        {
+          "name": "the fact the rule read is still there",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 91
+        },
+        {
+          "name": "the working memory holds what was given and what was derived",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 92
+        },
+        {
+          "name": "a fact no condition asks about joins nothing",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 94
+        },
+        {
+          "name": "a fact already known is not added again",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 98
+        },
+        {
+          "name": "and it derives nothing further",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 99
+        },
+        {
+          "name": "a service's reading and a typed fact are one claim",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 104
+        },
+        {
+          "name": "the claim still answers as a fact",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 106
+        },
+        {
+          "name": "an annotated fact derives an annotated conclusion",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 119
+        },
+        {
+          "name": "the conclusion is as sure as the least sure reading",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 131
+        },
+        {
+          "name": "and holds the shared window, certainty and service as its own",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 135
+        },
+        {
+          "name": "two hours that abut conclude over both",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 147
+        },
+        {
+          "name": "a body of bare facts concludes a fact with no annotations",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 154
+        },
+        {
+          "name": "one parent fact proves no siblings yet",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 167
+        },
+        {
+          "name": "the second parent fact makes the pair",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 170
+        },
+        {
+          "name": "both directions are derived",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 172
+        },
+        {
+          "name": "and the fact that arrived is joined a handful of times, not a closure's worth",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 175
+        },
+        {
+          "name": "nobody is their own sibling",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 180
+        },
+        {
+          "name": "two rules asking one shape share one memory",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 191
+        },
+        {
+          "name": "each condition still has its own join node",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 192
+        },
+        {
+          "name": "a settled field narrows the memory it belongs to",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 198
+        },
+        {
+          "name": "and only the fact that passes it is used",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 200
+        },
+        {
+          "name": "a rule read two ways is two chains",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 217
+        },
+        {
+          "name": "the first reading answers",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 218
+        },
+        {
+          "name": "and the second does too",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 219
+        },
+        {
+          "name": "every pair the two readings give is concluded once",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 220
+        },
+        {
+          "name": "a body holding not(...) is left out of the network",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 230
+        },
+        {
+          "name": "and says so",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 231
+        },
+        {
+          "name": "the rules that can run still run",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 232
+        },
+        {
+          "name": "nothing is concluded from an absence",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 233
+        },
+        {
+          "name": "a head that concludes an unbound variable is left out",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 239
+        },
+        {
+          "name": "and says which rule and why",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 240
+        },
+        {
+          "name": "a chain with nothing to conclude derives nothing",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 243
+        },
+        {
+          "name": "an explained fact names the rule that concluded it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 248
+        },
+        {
+          "name": "and the fact it stood on",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 250
+        },
+        {
+          "name": "a fact that was given rather than derived says so",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 251
+        },
+        {
+          "name": "a fact taken back takes what stood on it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 267
+        },
+        {
+          "name": "and leaves what did not stand on it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 268
+        },
+        {
+          "name": "the fact taken back is out of working memory",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 271
+        },
+        {
+          "name": "a fact two rules agree on is one fact with two reasons",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 279
+        },
+        {
+          "name": "taking one reason back leaves the fact the other concludes",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 282
+        },
+        {
+          "name": "and the last reason takes it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 286
+        },
+        {
+          "name": "putting the fact back gives the closure it had",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 291
+        },
+        {
+          "name": "a retraction leaves the facts in the order they arrived",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 310
+        },
+        {
+          "name": "and leaves the conclusions in the order they were drawn",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 313
+        },
+        {
+          "name": "putting it back adds the fact at the end, not in the place it left",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 323
+        },
+        {
+          "name": "and draws the same conclusions again, after the ones that stayed",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 334
+        },
+        {
+          "name": "holding the facts it already has changes nothing",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 343
+        },
+        {
+          "name": "holding a smaller world takes the rest back",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 346
+        },
+        {
+          "name": "a fact the caller added stays when its rule's reason goes",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 354
+        },
+        {
+          "name": "a retracted network holds what one built on what is left holds",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 366
+        },
+        {
+          "name": "taking every given fact back empties the closure",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 378
+        },
+        {
+          "name": "and leaves the network a build on nothing makes",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 380
+        },
+        {
+          "name": "a conclusion the caller never added is not theirs to take back",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 391
+        },
+        {
+          "name": "and it still says which rule drew it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 394
+        },
+        {
+          "name": "a fact the caller adds that a rule had concluded stops being a conclusion",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 398
+        },
+        {
+          "name": "and taking it back hands it to the chain rather than out of working memory",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 400
+        },
+        {
+          "name": "and the fact it stood on still takes it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 407
+        },
+        {
+          "name": "the same fact twice is taken once, and a conclusion is handed back once",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 413
+        },
+        {
+          "name": "a conclusion handed back stands on the fact it came back with",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 426
+        },
+        {
+          "name": "and that fact still takes it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 428
+        },
+        {
+          "name": "a fact the caller holds before the rule concludes it is theirs, not a conclusion",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 435
+        },
+        {
+          "name": "the rule concludes it and it is still the caller's fact",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 438
+        },
+        {
+          "name": "taking that fact back hands the claim to the chain",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 441
+        },
+        {
+          "name": "and the fact it stood on still takes it away",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 445
+        },
+        {
+          "name": "a chain stops at its ceiling and refuses the fact that would cross it",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 459
+        },
+        {
+          "name": "a retraction that makes room lets the chain take facts again",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 464
+        },
+        {
+          "name": "the refused fact is new when it is offered again, and concludes",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 469
+        },
+        {
+          "name": "the ceiling still stops a chain that fills up again",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 472
+        },
+        {
+          "name": "the shipped knowledge base derives a closure",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 492
+        },
+        {
+          "name": "two rules are left to backward chaining",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 493
+        },
+        {
+          "name": "the age groups are where the absences are",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 494
+        },
+        {
+          "name": "the two engines agree about is-child-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about is-sibling-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about is-brother-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about is-sister-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about is-uncle-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about is-grandpa-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about is-grandma-of",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the two engines agree about has-age",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 511
+        },
+        {
+          "name": "the chain finds every in-law",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 520
+        },
+        {
+          "name": "the open question reaches only the ones a stored marriage gives",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 521
+        },
+        {
+          "name": "and a ground question proves each one the open question missed",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 529
+        },
+        {
+          "name": "the search still answers through a negated rule",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 534
+        },
+        {
+          "name": "a child the chain did conclude is the same child",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 535
+        },
+        {
+          "name": "an age is worked out for everyone with a birthdate",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 540
+        },
+        {
+          "name": "a computed age is a fact the chain states",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 541
+        },
+        {
+          "name": "the child group is derived",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 542
+        },
+        {
+          "name": "and the adult group waits for backward chaining",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 543
+        },
+        {
+          "name": "a fact arriving later completes the closure",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 561
+        },
+        {
+          "name": "and it is joined only with what it can meet",
+          "status": "pass",
+          "file": "rete.ms",
+          "line": 565
+        }
+      ]
+    },
+    {
+      "suite": "domain",
+      "summary": {
+        "passed": 10,
+        "failed": 0,
+        "skipped": 0
+      },
+      "driverSha256": "8f2a18653688d502b68d14ba74de240a6fe23669735a54850c3720e0e74bdae0",
+      "stdoutSha256": "af37bd121489f2bed3570f24720ba675f4d5970d9b8cfa5c83127f6908911c2a",
+      "records": [
+        {
+          "name": "no options reads data/facts.kb",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 8
+        },
+        {
+          "name": "no options reads data/rules.kb",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 9
+        },
+        {
+          "name": "no options reads data/schema.kb",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 10
+        },
+        {
+          "name": "a domain folder holds the three files",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 14
+        },
+        {
+          "name": "--facts overrides the folder's facts",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 23
+        },
+        {
+          "name": "the folder still provides the rules",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 24
+        },
+        {
+          "name": "--schema overrides the folder's schema",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 26
+        },
+        {
+          "name": "a blank option falls back to the default",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 31
+        },
+        {
+          "name": "a blank folder falls back to data/",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 33
+        },
+        {
+          "name": "--facts alone replaces the default facts file",
+          "status": "pass",
+          "file": "domain.ms",
+          "line": 39
+        }
+      ]
+    }
+  ],
+  "extension": {
+    "files": [
+      "kbnb-file.test.js",
+      "kbnb.test.js"
+    ],
+    "passed": 9,
+    "stdoutSha256": "3cba71d5179f7f471c68dfd87e2367892cfacd27278694fe1480eb73c774fad9"
+  },
+  "unexecuted": [
+    "test/run.ms full import graph",
+    "session/services/providers/notebook MiniScript suites",
+    "vscode-knowledge/test/kbnb-session.test.js physical-process tests",
+    "submodule suites",
+    "physical editor/rendering"
+  ]
+}

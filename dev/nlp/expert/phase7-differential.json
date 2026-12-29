@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "binarySha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "version": "MiniScript 2.0.0\nBuild: C++ (goto) version, built Oct 22 2026 14:46:15",
+  "corpusSha256": "08725eabcaed05de3fa3542de06fded2cdb6239a597d04be342ce5f482248829",
+  "records": [
+    {
+      "id": "P7-C01",
+      "result": "1:",
+      "driverSha256": "c08e57d2ac17c3a6750ef50966ec4ca48d03c6a8c18cb31668be84ab73cac3bc",
+      "stdoutSha256": "8db19e0b3a576e3ac5f466fa430421c656c4f16991a45caf2a16716aee175fcb"
+    },
+    {
+      "id": "P7-C02",
+      "result": "0:",
+      "driverSha256": "64829954f017ce98770b229ee28964f7189cfb5f769be8c4c1c09730cfc1cb05",
+      "stdoutSha256": "a2b3b302023c033ab906bd83951ae46ea053c681a828d48a57646f200daac477"
+    },
+    {
+      "id": "P7-C03",
+      "result": "1:7",
+      "driverSha256": "8116a62af9a5d999bc2473a255833f5eff27a274ae6da22d184eef7c96faee68",
+      "stdoutSha256": "4aca4c243778f421a06c735b7a1d42d3fa9cd356a6dee123e704b57738cfd4c0"
+    },
+    {
+      "id": "P7-C04",
+      "result": "1:b",
+      "driverSha256": "0155979c1fb8d29072edb29f63886b65d04ec9f07ff2624aeda825d017539627",
+      "stdoutSha256": "eefe8750d19cebcfc56a51aca5004a4319833331204fe3bfc99905e099625adf"
+    },
+    {
+      "id": "P7-C05",
+      "result": "0:",
+      "driverSha256": "4677de31e4509fd731f51e3428a6566db9f22a1f77e1b6b234984afaf2fc8348",
+      "stdoutSha256": "fb21fe3017eda06d197cb1e33e46acccdb1bcaedb936f6f36b3ab71e59bd708b"
+    },
+    {
+      "id": "P7-C06",
+      "result": "REFUSE",
+      "driverSha256": "c60dd0b334201bbb43b71c32d0ea897838854ba64940808d5d621d1cea92c705",
+      "stdoutSha256": "7761dbade16053f8529116e7a812081a42c5d3b3f2c2eefa79b9fa8168225bc1"
+    },
+    {
+      "id": "P7-C07",
+      "result": "REFUSE",
+      "driverSha256": "fe3035273fe1e8459156bb6ec1408eb4de4482b3c3e492d6b253c1f41859b8bc",
+      "stdoutSha256": "0aa1800797329d49a9222cf4c8fde24bd4faf91fe8fb32191988ae3fb5654494"
+    },
+    {
+      "id": "P7-C08",
+      "result": "1:",
+      "driverSha256": "68a4e880dc0b0fc89e6f0c13b5885ea424860f6d88df464483e3997164ca6e88",
+      "stdoutSha256": "f848b7957230ae329e451008dc85541007c2d106c29f4a17ef72c48fc99db83b"
+    },
+    {
+      "id": "P7-C09",
+      "result": "0:",
+      "driverSha256": "5bad702ad5f96d8ceb4bc116989693971d85391f6a40b9a7211a5ae5c7c2b6e6",
+      "stdoutSha256": "0ad91d02493b1c008671d5b240339f14656c0f690bd69b74fcabaa97516296d2"
+    },
+    {
+      "id": "P7-C10",
+      "result": "2:10:00;9:30",
+      "driverSha256": "3ea1f115d6535b38baf5b1afbc002db96cc1c4ec0ea5baa2df82be9e134ddb64",
+      "stdoutSha256": "b4ad91ba5bb6b6f1bc4460e5cbb8c27c4e419f12262ddda921472e5bf87e5439"
+    },
+    {
+      "id": "P7-C11",
+      "result": "1:",
+      "driverSha256": "333c48e5ed965bb4c2a2144e7887e1c1798a0cfff0bc99e43e80cdaae1c49703",
+      "stdoutSha256": "cc448b4322d4f167289503c3860df14eda85b6986489ae96d5b93f127b3ec44f"
+    },
+    {
+      "id": "P7-C12",
+      "result": "1:",
+      "driverSha256": "debe5c039c0c1a2801ea64d46cd50d491ee13c3e3f07ad9ae85cf161b050cbff",
+      "stdoutSha256": "618855ef297ab8494022dd080033b19aad202077351206d5e528f1e75695f8bd"
+    },
+    {
+      "id": "P7-C13",
+      "result": "1:a,b",
+      "driverSha256": "7b3e1c6c904372a12201999a1a234c42af196b0d98fb60543f01adf7b75bbdcb",
+      "stdoutSha256": "32b658bfe3ae7375dc52214a5058ca98c57a17dd683ca740cd4fb80a6b75096b"
+    },
+    {
+      "id": "P7-C14",
+      "result": "3:a,b;a,c;b,c",
+      "driverSha256": "84a555ec7b1fc9673cd968ad60c9ceb6215577e0ac2228ea8daba36f5b863acb",
+      "stdoutSha256": "c1aa0bf147811d53b27bab1765b391ea946fc1eaa77bb6dd3197873657992fa9"
+    },
+    {
+      "id": "P7-C15",
+      "result": "1:b",
+      "driverSha256": "962defac36d78f36e1ed385d1e5a373a848f460b38a07203475163c03ea77a73",
+      "stdoutSha256": "61c0c8303f5cf802db84cf7e4d89f2d337ec21753150655f270a44c6171c0898"
+    },
+    {
+      "id": "P7-C16",
+      "result": "0:",
+      "driverSha256": "139f23dd4b61ce16194491e2e9f779b0cd83beb81bd2255d31e966f9dc0f1ab1",
+      "stdoutSha256": "9529ecdc55b7073c1732da3b51a8ff1b1ca65171a4ab2b6ef43581ad35d9b32a"
+    },
+    {
+      "id": "P7-C17",
+      "result": "0:",
+      "driverSha256": "35ee2afdb4fbec2c9612d5a4070e9e84d3b1a5bb8a5bf435aa156c489b72471b",
+      "stdoutSha256": "18090b702662d01148e800ff3fdf3ab7f7ac98552f8194b693b827f3c697d489"
+    },
+    {
+      "id": "P7-C18",
+      "result": "1:",
+      "driverSha256": "cfb4a81ce0b3f4843554c10ce8dc8473cd20c6e7e6375589f389d233480a46c6",
+      "stdoutSha256": "28f53d2e06a2417c62e05fd3f7fcc703b177f135cc3ee6a0cd01396d31106885"
+    },
+    {
+      "id": "P7-C19",
+      "result": "REFUSE",
+      "driverSha256": "3cc9420d0f45448348414444a7ee07eece8920f592ac3db6618c384d42615e50",
+      "stdoutSha256": "59c7b035982c4099afe9d052f864f8b6dad71463c3a89fc6d9d4744d1f8b3bc0"
+    },
+    {
+      "id": "P7-C20",
+      "result": "1:1.3",
+      "driverSha256": "6f51bc8b2ef2725663eff4f0979e6f7d2edd578f7930a0ad65626d129a99d272",
+      "stdoutSha256": "bba2bc56c8d3f11afbb8b34d6ed243a7205f0e921978bcbbca66e903e77dff53"
+    },
+    {
+      "id": "P7-C21",
+      "result": "0:",
+      "driverSha256": "53802d7cf8736b6203e3911410929539c116cd333946a3d33a7d40ac7dddfb33",
+      "stdoutSha256": "79962a417bd1eeee182e3899ace64c99ae9b189684bdeaac9024e69af9868a26"
+    },
+    {
+      "id": "P7-C22",
+      "result": "ACCEPT",
+      "driverSha256": "a6d686aeb38910684c8f6f38d19d5c13e8eb969e66b3936734167a1f15f49ac4",
+      "stdoutSha256": "dadba4c2c5d4eba81826fbb884ea0458f7508f0362dd42a83b9f7351abcd12f9"
+    },
+    {
+      "id": "P7-C23",
+      "result": "2:a,b;b,a",
+      "driverSha256": "5f1c05c37b2bba6276d07166e55ed118e79001ff35cfea508cb7e9320752e2ca",
+      "stdoutSha256": "c374fc31928d08d09168401f58c559697e292c7eead0822a2821dba914a84b5f"
+    },
+    {
+      "id": "P7-C24",
+      "result": "1:",
+      "driverSha256": "432289e4ab160074e046a6fc3a902e23eefaa582b4ad1ff7df14db00bab4fa00",
+      "stdoutSha256": "22d6a983354a6d8c9bee906e396b80894fa06240d4f4dd8a412deaef6643474c"
+    }
+  ],
+  "targets": [
+    {
+      "vm": "reference",
+      "passed": 24,
+      "results": [
+        {
+          "id": "P7-C01",
+          "result": "1:",
+          "driverSha256": "96c6436dc6345ec5178a76f6d5d99e1cbd6545b3f904083269c4501cab434366"
+        },
+        {
+          "id": "P7-C02",
+          "result": "0:",
+          "driverSha256": "c842b6e199f3b134d1e61fad3206853932fdc34945314ea0b117a163a6397409"
+        },
+        {
+          "id": "P7-C03",
+          "result": "1:7",
+          "driverSha256": "29a547456ed3f15b3cb6860e0211dc815a8dd7811d614db72fbd39897d06c915"
+        },
+        {
+          "id": "P7-C04",
+          "result": "1:b",
+          "driverSha256": "c44991d2cbe07e1c97357f27b0da35ab56946a7cd8b8526f6429e43c0f5a6c8f"
+        },
+        {
+          "id": "P7-C05",
+          "result": "0:",
+          "driverSha256": "09b260e324397dbc2ef92840a27153d36b8a2b318374db746e6f4e8d788240ac"
+        },
+        {
+          "id": "P7-C06",
+          "result": "REFUSE",
+          "driverSha256": "10253e5c49df4e859ccf60bb5d58e006078a13bc59206576e4e2cd07b4a0e496"
+        },
+        {
+          "id": "P7-C07",
+          "result": "REFUSE",
+          "driverSha256": "98f525f4b93d5fa36556e1f7facfa57907e4cc238386476782a53e8c533ca12b"
+        },
+        {
+          "id": "P7-C08",
+          "result": "1:",
+          "driverSha256": "aa264615bdfb3cb0667de0b836f009ff93b38a61016b3af6ea9fae620af9ef63"
+        },
+        {
+          "id": "P7-C09",
+          "result": "0:",
+          "driverSha256": "1a4595ce8c8ff6206212d0568c3679ee95bf10f3915c28595da643fb9adf20ef"
+        },
+        {
+          "id": "P7-C10",
+          "result": "2:10:00;9:30",
+          "driverSha256": "1d403665ed64062d67249516566fb2eb695812492cfb82ebea7f4f7cbe182695"
+        },
+        {
+          "id": "P7-C11",
+          "result": "0:",
+          "driverSha256": "9817e1d878fd4101ca728a37fd40dfb92c8444744a0ea9f37aca9921ec6ab767"
+        },
+        {
+          "id": "P7-C12",
+          "result": "0:",
+          "driverSha256": "162e4f573c05c08425b994ad548330f4788bcdb4d4060fc753b4230075d408de"
+        },
+        {
+          "id": "P7-C13",
+          "result": "1:a,b",
+          "driverSha256": "773a2b0178ed4a8a2a4a266e11152abba3d14c70cbcba13a179d4d966506b88c"
+        },
+        {
+          "id": "P7-C14",
+          "result": "3:a,b;a,c;b,c",
+          "driverSha256": "5038d5f4a5461dd4f06b828ca771917776497d5b2a80f60df0343bd42774f7e4"
+        },
+        {
+          "id": "P7-C15",
+          "result": "1:b",
+          "driverSha256": "5791779b0a2119a50466f1c9388f00b29672cf25495a51e4c12bc9e764310767"
+        },
+        {
+          "id": "P7-C16",
+          "result": "1:",
+          "driverSha256": "0db9e237fc1fa94495bc8f0ad08290b4196058bf0566210dd45c168eea9c19f6"
+        },
+        {
+          "id": "P7-C17",
+          "result": "0:",
+          "driverSha256": "a94cfa853ab9ddabf5a3449c07bddc435badd4a84271345f4747085125b7cd85"
+        },
+        {
+          "id": "P7-C18",
+          "result": "1:",
+          "driverSha256": "5b1da8e5a795000e1b80b3c185a9d36086faf950cd5e7f251913c5150d3e174f"
+        },
+        {
+          "id": "P7-C19",
+          "result": "REFUSE",
+          "driverSha256": "882da5633a4c405ade8e28f24e265735487613434b7bcfc9aac8c861abfd1b3c"
+        },
+        {
+          "id": "P7-C20",
+          "result": "0:",
+          "driverSha256": "26baafd926021b2296d734f7e92322c63145face0755ecd3ea8d77fe019aaa38"
+        },
+        {
+          "id": "P7-C21",
+          "result": "0:",
+          "driverSha256": "3b0685b0c8015bb8bcb6bd9c48296ba3ae81d00e78754a2b9a0e370252c22c9f"
+        },
+        {
+          "id": "P7-C22",
+          "result": "ACCEPT",
+          "driverSha256": "429956ffff7aa4d966419ea1078805f352696bc02bab0ee40798457b9126ff13"
+        },
+        {
+          "id": "P7-C23",
+          "result": "2:a,b;b,a",
+          "driverSha256": "08c5238f7230bc7a1dabc48998e651fcfe292b6fafb5ec30bb9748e6373fd588"
+        },
+        {
+          "id": "P7-C24",
+          "result": "1:",
+          "driverSha256": "964c9c01f1d6ffaf5c295ae9ad5d7f0ed25b93f1546b85c6f265f2cdd7ed6a59"
+        }
+      ]
+    },
+    {
+      "vm": "compiled",
+      "passed": 24,
+      "results": [
+        {
+          "id": "P7-C01",
+          "result": "1:",
+          "driverSha256": "96c6436dc6345ec5178a76f6d5d99e1cbd6545b3f904083269c4501cab434366"
+        },
+        {
+          "id": "P7-C02",
+          "result": "0:",
+          "driverSha256": "c842b6e199f3b134d1e61fad3206853932fdc34945314ea0b117a163a6397409"
+        },
+        {
+          "id": "P7-C03",
+          "result": "1:7",
+          "driverSha256": "29a547456ed3f15b3cb6860e0211dc815a8dd7811d614db72fbd39897d06c915"
+        },
+        {
+          "id": "P7-C04",
+          "result": "1:b",
+          "driverSha256": "c44991d2cbe07e1c97357f27b0da35ab56946a7cd8b8526f6429e43c0f5a6c8f"
+        },
+        {
+          "id": "P7-C05",
+          "result": "0:",
+          "driverSha256": "09b260e324397dbc2ef92840a27153d36b8a2b318374db746e6f4e8d788240ac"
+        },
+        {
+          "id": "P7-C06",
+          "result": "REFUSE",
+          "driverSha256": "10253e5c49df4e859ccf60bb5d58e006078a13bc59206576e4e2cd07b4a0e496"
+        },
+        {
+          "id": "P7-C07",
+          "result": "REFUSE",
+          "driverSha256": "98f525f4b93d5fa36556e1f7facfa57907e4cc238386476782a53e8c533ca12b"
+        },
+        {
+          "id": "P7-C08",
+          "result": "1:",
+          "driverSha256": "aa264615bdfb3cb0667de0b836f009ff93b38a61016b3af6ea9fae620af9ef63"
+        },
+        {
+          "id": "P7-C09",
+          "result": "0:",
+          "driverSha256": "1a4595ce8c8ff6206212d0568c3679ee95bf10f3915c28595da643fb9adf20ef"
+        },
+        {
+          "id": "P7-C10",
+          "result": "2:10:00;9:30",
+          "driverSha256": "1d403665ed64062d67249516566fb2eb695812492cfb82ebea7f4f7cbe182695"
+        },
+        {
+          "id": "P7-C11",
+          "result": "0:",
+          "driverSha256": "9817e1d878fd4101ca728a37fd40dfb92c8444744a0ea9f37aca9921ec6ab767"
+        },
+        {
+          "id": "P7-C12",
+          "result": "0:",
+          "driverSha256": "162e4f573c05c08425b994ad548330f4788bcdb4d4060fc753b4230075d408de"
+        },
+        {
+          "id": "P7-C13",
+          "result": "1:a,b",
+          "driverSha256": "773a2b0178ed4a8a2a4a266e11152abba3d14c70cbcba13a179d4d966506b88c"
+        },
+        {
+          "id": "P7-C14",
+          "result": "3:a,b;a,c;b,c",
+          "driverSha256": "5038d5f4a5461dd4f06b828ca771917776497d5b2a80f60df0343bd42774f7e4"
+        },
+        {
+          "id": "P7-C15",
+          "result": "1:b",
+          "driverSha256": "5791779b0a2119a50466f1c9388f00b29672cf25495a51e4c12bc9e764310767"
+        },
+        {
+          "id": "P7-C16",
+          "result": "1:",
+          "driverSha256": "0db9e237fc1fa94495bc8f0ad08290b4196058bf0566210dd45c168eea9c19f6"
+        },
+        {
+          "id": "P7-C17",
+          "result": "0:",
+          "driverSha256": "a94cfa853ab9ddabf5a3449c07bddc435badd4a84271345f4747085125b7cd85"
+        },
+        {
+          "id": "P7-C18",
+          "result": "1:",
+          "driverSha256": "5b1da8e5a795000e1b80b3c185a9d36086faf950cd5e7f251913c5150d3e174f"
+        },
+        {
+          "id": "P7-C19",
+          "result": "REFUSE",
+          "driverSha256": "882da5633a4c405ade8e28f24e265735487613434b7bcfc9aac8c861abfd1b3c"
+        },
+        {
+          "id": "P7-C20",
+          "result": "0:",
+          "driverSha256": "26baafd926021b2296d734f7e92322c63145face0755ecd3ea8d77fe019aaa38"
+        },
+        {
+          "id": "P7-C21",
+          "result": "0:",
+          "driverSha256": "3b0685b0c8015bb8bcb6bd9c48296ba3ae81d00e78754a2b9a0e370252c22c9f"
+        },
+        {
+          "id": "P7-C22",
+          "result": "ACCEPT",
+          "driverSha256": "429956ffff7aa4d966419ea1078805f352696bc02bab0ee40798457b9126ff13"
+        },
+        {
+          "id": "P7-C23",
+          "result": "2:a,b;b,a",
+          "driverSha256": "08c5238f7230bc7a1dabc48998e651fcfe292b6fafb5ec30bb9748e6373fd588"
+        },
+        {
+          "id": "P7-C24",
+          "result": "1:",
+          "driverSha256": "964c9c01f1d6ffaf5c295ae9ad5d7f0ed25b93f1546b85c6f265f2cdd7ed6a59"
+        }
+      ]
+    }
+  ],
+  "differences": [
+    {
+      "id": "P7-C11",
+      "decision": "P7-D01",
+      "reference": "1:",
+      "target": "0:"
+    },
+    {
+      "id": "P7-C12",
+      "decision": "P7-D01",
+      "reference": "1:",
+      "target": "0:"
+    },
+    {
+      "id": "P7-C16",
+      "decision": "P7-D06",
+      "reference": "0:",
+      "target": "1:"
+    },
+    {
+      "id": "P7-C20",
+      "decision": "P7-D07",
+      "reference": "1:1.3",
+      "target": "0:"
+    }
+  ],
+  "runtime": {
+    "assets/wasm/wdos-runtime.wasm": "ac473cbbf1661ef11d79320d32ef4734c15090f6a46676b2fa336dcdfe11bbc8",
+    "assets/wasm/wdos-compiler.wasm": "8719ccb178b37dafc2a5c2356b3d0a7b8b830398edcd3d137bf05ca59e1c53ae",
+    "src/cog/interpreter.js": "0bef98efa13f99471355583489f6ef911c58346c755e44522c8a87304a9461c8"
+  },
+  "scope": "Finite answer-set/refusal/lifecycle cases only; fixed clock; no proof-order, full confidence, temporal-conclusion, session, service, notebook or physical-host parity."
+}

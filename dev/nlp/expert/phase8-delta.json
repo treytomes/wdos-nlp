@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "historicalSnapshot": "8cf736a",
+  "historicalManifest": "phase7-preserved.json",
+  "scope": "Approved later catalog/staging implementation changes only. Original fixtures, expected data, tests, engines and historical Phase7 evidence remain byte-exact.",
+  "files": {
+    "dev/nlp/run-expert-tests.mjs": {
+      "from": "14d386d2822c55559eacce41a3b16bf87a1c21be4426431a90a26d1023b55639",
+      "to": "a4117d9af256d61e2a89084bf5baf8871bf2401e4b53f4601db95d033372c705",
+      "reason": "Register four actual Phase8 VM suites and17 exact compiled CLI cases; preserve every old catalog entry/count."
+    },
+    "dev/nlp/expert/stage-check.mjs": {
+      "from": "3ba3c20fce7bb94d7c8aae682b1434bc79465593d32e5676a44d1434806aac75",
+      "to": "a309abac9258a194b88f12e327579b0cf1c720032eb20cdc1352b56c463afbc6",
+      "reason": "Include the two Phase8 runner tools in the source-free staged allowlist required by the extended catalog."
+    }
+  }
+}

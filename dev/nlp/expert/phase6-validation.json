@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-16",
+  "captureRoot": "/tmp/opencode/expert-phase6-validation-v5lGho",
+  "unified": {
+    "command": "node dev/nlp/run-expert-tests.mjs",
+    "status": 0,
+    "checks": 3162,
+    "isolatedRuns": 59,
+    "perVM": 1558,
+    "compiledCLI": 14,
+    "consolePerVM": 16,
+    "summaryValidatorHostOnly": 9,
+    "cliCaptures": "/tmp/opencode/expert-phase5-cli-FiPPrz",
+    "phase6Metrics": [
+      {"vm":"reference","suite":"phase6-recovery","wallMs":243,"maxRSSKiB":113440,"checks":33},
+      {"vm":"compiled","suite":"phase6-recovery","wallMs":4542,"maxRSSKiB":291664,"checks":33},
+      {"vm":"reference","suite":"phase6-coexistence","wallMs":849,"maxRSSKiB":281704,"checks":12},
+      {"vm":"compiled","suite":"phase6-coexistence","wallMs":7653,"maxRSSKiB":406920,"checks":12}
+    ],
+    "metricsScope": "Whole fresh child/VM boot/import/suite, not per-reset allocation or recovery-only time."
+  },
+  "initialStaged": {
+    "command": "node dev/nlp/expert/stage-check.mjs",
+    "status": 1,
+    "root": "/tmp/opencode/expert-delivery-loFfFJ",
+    "hashInventoriedFiles": 248,
+    "failureSuite": "forward-family/reference",
+    "failure": "error: interrupted: the form ran past its time budget",
+    "observation": "Existing compound family test had emitted the first35 checks before its final repeated-forward scope, then lacked a complete suite summary. The failure is retained and rejected. No missing-summary/timeout pass or automatic retry.",
+    "scope": "Disposable package/peer/runtime-runner tree with only explicit external WDOS_ROOT, no root personal init/images, source generators or original source checkout. This initial run is NOT staged acceptance."
+  },
+  "explicitFreshStagedRerun": {
+    "command": "node dev/nlp/expert/stage-check.mjs",
+    "status": 0,
+    "root": "/tmp/opencode/expert-delivery-hSCMsN",
+    "hashInventoriedFiles": 248,
+    "checks": 3162,
+    "isolatedRuns": 59,
+    "captureRoot": "/tmp/opencode/expert-phase6-final-Npuhog",
+    "cliCaptures": "/tmp/opencode/expert-phase5-cli-dRZwKh",
+    "scope": "Fresh independent delivery tree, frozen source/test/domain data and notices, selected real runners plus real peers. Only external WDOS_ROOT. Metadata acceptance record was added afterwards, not an input to the passed run. No automatic retry, discarded failure or broader reference timing guarantee."
+  },
+  "currentDiagnosticSmoke": {
+    "command": "node dev/nlp/expert/benchmark.mjs --workload backward-8 --diagnostics on",
+    "status": 0,
+    "pass": "2/2 actual evaluators",
+    "capture": "/tmp/opencode/expert-benchmark-SPQzNc",
+    "scope": "Current benchmark revision includes independent frozen family SHA/length verification and bounded key-outline instrumentation."
+  },
+  "staticChecks": {
+    "selectorRefusals": 6,
+    "nodeSyntaxFiles": 6,
+    "actualReaderLispFiles": 62,
+    "evidenceJSONFiles": 3,
+    "scopedWhitespace": "pass"
+  },
+  "completion": "Unified and one explicit fresh staged tree pass3162/3162. Initial staged failure remains retained; G2 full-rule workload and larger recursion fail unchanged production budgets. No full Phase6 or universal repeatability/performance completion claim."
+}

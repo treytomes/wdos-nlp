@@ -1,0 +1,145 @@
+PASS  display
+##TEST {"name":"display","status":"pass","file":"display.ms","line":14}
+PASS  display with variables
+##TEST {"name":"display with variables","status":"pass","file":"display.ms","line":15}
+PASS  display with a variable predicate
+##TEST {"name":"display with a variable predicate","status":"pass","file":"display.ms","line":16}
+PASS  a fact renders with its annotations, as a line and as a sentence
+##TEST {"name":"a fact renders with its annotations, as a line and as a sentence","status":"pass","file":"display.ms","line":21}
+PASS  and that line reads back as itself
+##TEST {"name":"and that line reads back as itself","status":"pass","file":"display.ms","line":24}
+PASS  a triple reads as a sentence
+##TEST {"name":"a triple reads as a sentence","status":"pass","file":"display.ms","line":32}
+PASS  each dash is a space
+##TEST {"name":"each dash is a space","status":"pass","file":"display.ms","line":34}
+PASS  a number field is said as it stands
+##TEST {"name":"a number field is said as it stands","status":"pass","file":"display.ms","line":36}
+PASS  a digit inside a section is said too
+##TEST {"name":"a digit inside a section is said too","status":"pass","file":"display.ms","line":38}
+PASS  a variable predicate has no name to say, so the fact form stands
+##TEST {"name":"a variable predicate has no name to say, so the fact form stands","status":"pass","file":"display.ms","line":40}
+PASS  parses the display form
+##TEST {"name":"parses the display form","status":"pass","file":"display.ms","line":46}
+PASS  the display form reads back
+##TEST {"name":"the display form reads back","status":"pass","file":"display.ms","line":47}
+PASS  parses the pipe form
+##TEST {"name":"parses the pipe form","status":"pass","file":"display.ms","line":48}
+PASS  parses variables
+##TEST {"name":"parses variables","status":"pass","file":"display.ms","line":49}
+PASS  spaces are trimmed
+##TEST {"name":"spaces are trimmed","status":"pass","file":"display.ms","line":50}
+PASS  rejects one argument
+##TEST {"name":"rejects one argument","status":"pass","file":"display.ms","line":52}
+PASS  rejects a pipe form inside a call
+##TEST {"name":"rejects a pipe form inside a call","status":"pass","file":"display.ms","line":53}
+PASS  rejects two fields
+##TEST {"name":"rejects two fields","status":"pass","file":"display.ms","line":54}
+PASS  rejects an empty field
+##TEST {"name":"rejects an empty field","status":"pass","file":"display.ms","line":55}
+PASS  a predicate may hold a digit in a later section
+##TEST {"name":"a predicate may hold a digit in a later section","status":"pass","file":"display.ms","line":60}
+PASS  a predicate in capitals is refused
+##TEST {"name":"a predicate in capitals is refused","status":"pass","file":"display.ms","line":62}
+PASS  a predicate that opens with a digit is refused
+##TEST {"name":"a predicate that opens with a digit is refused","status":"pass","file":"display.ms","line":64}
+PASS  a predicate with an empty section is refused
+##TEST {"name":"a predicate with an empty section is refused","status":"pass","file":"display.ms","line":66}
+PASS  a predicate with anything but letters and digits is refused
+##TEST {"name":"a predicate with anything but letters and digits is refused","status":"pass","file":"display.ms","line":68}
+PASS  a number field reads as a number
+##TEST {"name":"a number field reads as a number","status":"pass","file":"display.ms","line":74}
+PASS  a number field displays as it was written
+##TEST {"name":"a number field displays as it was written","status":"pass","file":"display.ms","line":76}
+PASS  a number field meets a stored number
+##TEST {"name":"a number field meets a stored number","status":"pass","file":"display.ms","line":77}
+PASS  a number field does not meet the same digits as text
+##TEST {"name":"a number field does not meet the same digits as text","status":"pass","file":"display.ms","line":79}
+PASS  an exponent field reads as a number
+##TEST {"name":"an exponent field reads as a number","status":"pass","file":"display.ms","line":85}
+PASS  a signed exponent reads too
+##TEST {"name":"a signed exponent reads too","status":"pass","file":"display.ms","line":87}
+PASS  an exponent displays as the number it is
+##TEST {"name":"an exponent displays as the number it is","status":"pass","file":"display.ms","line":90}
+PASS  an exponent needs digits on both sides
+##TEST {"name":"an exponent needs digits on both sides","status":"pass","file":"display.ms","line":93}
+PASS  an exponent is not a second decimal
+##TEST {"name":"an exponent is not a second decimal","status":"pass","file":"display.ms","line":96}
+PASS  a number that prints in scientific notation reads back
+##TEST {"name":"a number that prints in scientific notation reads back","status":"pass","file":"display.ms","line":101}
+PASS  a quoted comma stays in one field
+##TEST {"name":"a quoted comma stays in one field","status":"pass","file":"display.ms","line":118}
+PASS  a quoted value displays in quotes, so it reads back
+##TEST {"name":"a quoted value displays in quotes, so it reads back","status":"pass","file":"display.ms","line":120}
+PASS  a quoted value is the value its bare spelling is
+##TEST {"name":"a quoted value is the value its bare spelling is","status":"pass","file":"display.ms","line":129}
+PASS  and it meets the bare one
+##TEST {"name":"and it meets the bare one","status":"pass","file":"display.ms","line":132}
+PASS  a value that needs no quotes is shown without them
+##TEST {"name":"a value that needs no quotes is shown without them","status":"pass","file":"display.ms","line":135}
+PASS  a quoted number is text, not the number
+##TEST {"name":"a quoted number is text, not the number","status":"pass","file":"display.ms","line":138}
+PASS  it keeps its quotes when it displays, so a file reads it as text
+##TEST {"name":"it keeps its quotes when it displays, so a file reads it as text","status":"pass","file":"display.ms","line":140}
+PASS  and a number is written bare
+##TEST {"name":"and a number is written bare","status":"pass","file":"display.ms","line":142}
+PASS  a quoted bracket stays in one field
+##TEST {"name":"a quoted bracket stays in one field","status":"pass","file":"display.ms","line":146}
+PASS  and it displays so it reads back
+##TEST {"name":"and it displays so it reads back","status":"pass","file":"display.ms","line":148}
+PASS  a quoted subject parses
+##TEST {"name":"a quoted subject parses","status":"pass","file":"display.ms","line":153}
+PASS  and it displays in the call form, quoted
+##TEST {"name":"and it displays in the call form, quoted","status":"pass","file":"display.ms","line":155}
+PASS  the pipe form takes a comma bare
+##TEST {"name":"the pipe form takes a comma bare","status":"pass","file":"display.ms","line":162}
+PASS  the line it displays as reads back
+##TEST {"name":"the line it displays as reads back","status":"pass","file":"display.ms","line":164}
+PASS  a quoted '//' is part of the value
+##TEST {"name":"a quoted '//' is part of the value","status":"pass","file":"display.ms","line":168}
+PASS  and it displays in quotes, so a data file reads it as the value
+##TEST {"name":"and it displays in quotes, so a data file reads it as the value","status":"pass","file":"display.ms","line":169}
+PASS  an unclosed quote is refused
+##TEST {"name":"an unclosed quote is refused","status":"pass","file":"display.ms","line":174}
+PASS  a constraint reads a quoted field too
+##TEST {"name":"a constraint reads a quoted field too","status":"pass","file":"display.ms","line":177}
+PASS  a typed fact with no annotation is not time-bound and fully confident
+##TEST {"name":"a typed fact with no annotation is not time-bound and fully confident","status":"pass","file":"display.ms","line":186}
+PASS  a typed fact reads the moment it holds at
+##TEST {"name":"a typed fact reads the moment it holds at","status":"pass","file":"display.ms","line":189}
+PASS  the annotations are part of the fact's own text
+##TEST {"name":"the annotations are part of the fact's own text","status":"pass","file":"display.ms","line":191}
+PASS  a confidence reads on its own, leaving the fact untimed
+##TEST {"name":"a confidence reads on its own, leaving the fact untimed","status":"pass","file":"display.ms","line":194}
+PASS  the two annotations may be typed in either order
+##TEST {"name":"the two annotations may be typed in either order","status":"pass","file":"display.ms","line":197}
+PASS  a confidence may be zero
+##TEST {"name":"a confidence may be zero","status":"pass","file":"display.ms","line":199}
+PASS  a confidence may be a fraction
+##TEST {"name":"a confidence may be a fraction","status":"pass","file":"display.ms","line":201}
+PASS  a moment is kept as it was typed
+##TEST {"name":"a moment is kept as it was typed","status":"pass","file":"display.ms","line":206}
+PASS  a datetime keeps its one space
+##TEST {"name":"a datetime keeps its one space","status":"pass","file":"display.ms","line":208}
+PASS  a span reads between its brackets
+##TEST {"name":"a span reads between its brackets","status":"pass","file":"display.ms","line":210}
+PASS  the pipe form takes the annotations after its last field
+##TEST {"name":"the pipe form takes the annotations after its last field","status":"pass","file":"display.ms","line":216}
+PASS  a quoted '@' is part of the value
+##TEST {"name":"a quoted '@' is part of the value","status":"pass","file":"display.ms","line":220}
+PASS  a confidence past 100 is refused
+##TEST {"name":"a confidence past 100 is refused","status":"pass","file":"display.ms","line":224}
+PASS  a negative confidence is refused
+##TEST {"name":"a negative confidence is refused","status":"pass","file":"display.ms","line":226}
+PASS  a number with no '%' is refused
+##TEST {"name":"a number with no '%' is refused","status":"pass","file":"display.ms","line":228}
+PASS  one '@' is all a fact takes
+##TEST {"name":"one '@' is all a fact takes","status":"pass","file":"display.ms","line":230}
+PASS  a moment no reader takes is refused
+##TEST {"name":"a moment no reader takes is refused","status":"pass","file":"display.ms","line":232}
+PASS  an annotation on a rule's head is refused
+##TEST {"name":"an annotation on a rule's head is refused","status":"pass","file":"display.ms","line":237}
+PASS  an annotation on a condition is refused
+##TEST {"name":"an annotation on a condition is refused","status":"pass","file":"display.ms","line":239}
+
+71 passed, 0 failed
+##END {"passed":71,"failed":0,"skipped":0}

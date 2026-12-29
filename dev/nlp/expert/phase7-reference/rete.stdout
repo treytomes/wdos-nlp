@@ -1,0 +1,187 @@
+PASS  a chain concludes from the facts it is given
+##TEST {"name":"a chain concludes from the facts it is given","status":"pass","file":"rete.ms","line":88}
+PASS  and concludes each one once
+##TEST {"name":"and concludes each one once","status":"pass","file":"rete.ms","line":90}
+PASS  the fact the rule read is still there
+##TEST {"name":"the fact the rule read is still there","status":"pass","file":"rete.ms","line":91}
+PASS  the working memory holds what was given and what was derived
+##TEST {"name":"the working memory holds what was given and what was derived","status":"pass","file":"rete.ms","line":92}
+PASS  a fact no condition asks about joins nothing
+##TEST {"name":"a fact no condition asks about joins nothing","status":"pass","file":"rete.ms","line":94}
+PASS  a fact already known is not added again
+##TEST {"name":"a fact already known is not added again","status":"pass","file":"rete.ms","line":98}
+PASS  and it derives nothing further
+##TEST {"name":"and it derives nothing further","status":"pass","file":"rete.ms","line":99}
+PASS  a service's reading and a typed fact are one claim
+##TEST {"name":"a service's reading and a typed fact are one claim","status":"pass","file":"rete.ms","line":104}
+PASS  the claim still answers as a fact
+##TEST {"name":"the claim still answers as a fact","status":"pass","file":"rete.ms","line":106}
+PASS  an annotated fact derives an annotated conclusion
+##TEST {"name":"an annotated fact derives an annotated conclusion","status":"pass","file":"rete.ms","line":119}
+PASS  the conclusion is as sure as the least sure reading
+##TEST {"name":"the conclusion is as sure as the least sure reading","status":"pass","file":"rete.ms","line":131}
+PASS  and holds the shared window, certainty and service as its own
+##TEST {"name":"and holds the shared window, certainty and service as its own","status":"pass","file":"rete.ms","line":135}
+PASS  two hours that abut conclude over both
+##TEST {"name":"two hours that abut conclude over both","status":"pass","file":"rete.ms","line":147}
+PASS  a body of bare facts concludes a fact with no annotations
+##TEST {"name":"a body of bare facts concludes a fact with no annotations","status":"pass","file":"rete.ms","line":154}
+PASS  one parent fact proves no siblings yet
+##TEST {"name":"one parent fact proves no siblings yet","status":"pass","file":"rete.ms","line":167}
+PASS  the second parent fact makes the pair
+##TEST {"name":"the second parent fact makes the pair","status":"pass","file":"rete.ms","line":170}
+PASS  both directions are derived
+##TEST {"name":"both directions are derived","status":"pass","file":"rete.ms","line":172}
+PASS  and the fact that arrived is joined a handful of times, not a closure's worth
+##TEST {"name":"and the fact that arrived is joined a handful of times, not a closure's worth","status":"pass","file":"rete.ms","line":175}
+PASS  nobody is their own sibling
+##TEST {"name":"nobody is their own sibling","status":"pass","file":"rete.ms","line":180}
+PASS  two rules asking one shape share one memory
+##TEST {"name":"two rules asking one shape share one memory","status":"pass","file":"rete.ms","line":191}
+PASS  each condition still has its own join node
+##TEST {"name":"each condition still has its own join node","status":"pass","file":"rete.ms","line":192}
+PASS  a settled field narrows the memory it belongs to
+##TEST {"name":"a settled field narrows the memory it belongs to","status":"pass","file":"rete.ms","line":198}
+PASS  and only the fact that passes it is used
+##TEST {"name":"and only the fact that passes it is used","status":"pass","file":"rete.ms","line":200}
+PASS  a rule read two ways is two chains
+##TEST {"name":"a rule read two ways is two chains","status":"pass","file":"rete.ms","line":217}
+PASS  the first reading answers
+##TEST {"name":"the first reading answers","status":"pass","file":"rete.ms","line":218}
+PASS  and the second does too
+##TEST {"name":"and the second does too","status":"pass","file":"rete.ms","line":219}
+PASS  every pair the two readings give is concluded once
+##TEST {"name":"every pair the two readings give is concluded once","status":"pass","file":"rete.ms","line":220}
+PASS  a body holding not(...) is left out of the network
+##TEST {"name":"a body holding not(...) is left out of the network","status":"pass","file":"rete.ms","line":230}
+PASS  and says so
+##TEST {"name":"and says so","status":"pass","file":"rete.ms","line":231}
+PASS  the rules that can run still run
+##TEST {"name":"the rules that can run still run","status":"pass","file":"rete.ms","line":232}
+PASS  nothing is concluded from an absence
+##TEST {"name":"nothing is concluded from an absence","status":"pass","file":"rete.ms","line":233}
+PASS  a head that concludes an unbound variable is left out
+##TEST {"name":"a head that concludes an unbound variable is left out","status":"pass","file":"rete.ms","line":239}
+PASS  and says which rule and why
+##TEST {"name":"and says which rule and why","status":"pass","file":"rete.ms","line":240}
+PASS  a chain with nothing to conclude derives nothing
+##TEST {"name":"a chain with nothing to conclude derives nothing","status":"pass","file":"rete.ms","line":243}
+PASS  an explained fact names the rule that concluded it
+##TEST {"name":"an explained fact names the rule that concluded it","status":"pass","file":"rete.ms","line":248}
+PASS  and the fact it stood on
+##TEST {"name":"and the fact it stood on","status":"pass","file":"rete.ms","line":250}
+PASS  a fact that was given rather than derived says so
+##TEST {"name":"a fact that was given rather than derived says so","status":"pass","file":"rete.ms","line":251}
+PASS  a fact taken back takes what stood on it
+##TEST {"name":"a fact taken back takes what stood on it","status":"pass","file":"rete.ms","line":267}
+PASS  and leaves what did not stand on it
+##TEST {"name":"and leaves what did not stand on it","status":"pass","file":"rete.ms","line":268}
+PASS  the fact taken back is out of working memory
+##TEST {"name":"the fact taken back is out of working memory","status":"pass","file":"rete.ms","line":271}
+PASS  a fact two rules agree on is one fact with two reasons
+##TEST {"name":"a fact two rules agree on is one fact with two reasons","status":"pass","file":"rete.ms","line":279}
+PASS  taking one reason back leaves the fact the other concludes
+##TEST {"name":"taking one reason back leaves the fact the other concludes","status":"pass","file":"rete.ms","line":282}
+PASS  and the last reason takes it
+##TEST {"name":"and the last reason takes it","status":"pass","file":"rete.ms","line":286}
+PASS  putting the fact back gives the closure it had
+##TEST {"name":"putting the fact back gives the closure it had","status":"pass","file":"rete.ms","line":291}
+PASS  a retraction leaves the facts in the order they arrived
+##TEST {"name":"a retraction leaves the facts in the order they arrived","status":"pass","file":"rete.ms","line":310}
+PASS  and leaves the conclusions in the order they were drawn
+##TEST {"name":"and leaves the conclusions in the order they were drawn","status":"pass","file":"rete.ms","line":313}
+PASS  putting it back adds the fact at the end, not in the place it left
+##TEST {"name":"putting it back adds the fact at the end, not in the place it left","status":"pass","file":"rete.ms","line":323}
+PASS  and draws the same conclusions again, after the ones that stayed
+##TEST {"name":"and draws the same conclusions again, after the ones that stayed","status":"pass","file":"rete.ms","line":334}
+PASS  holding the facts it already has changes nothing
+##TEST {"name":"holding the facts it already has changes nothing","status":"pass","file":"rete.ms","line":343}
+PASS  holding a smaller world takes the rest back
+##TEST {"name":"holding a smaller world takes the rest back","status":"pass","file":"rete.ms","line":346}
+PASS  a fact the caller added stays when its rule's reason goes
+##TEST {"name":"a fact the caller added stays when its rule's reason goes","status":"pass","file":"rete.ms","line":354}
+PASS  a retracted network holds what one built on what is left holds
+##TEST {"name":"a retracted network holds what one built on what is left holds","status":"pass","file":"rete.ms","line":366}
+PASS  taking every given fact back empties the closure
+##TEST {"name":"taking every given fact back empties the closure","status":"pass","file":"rete.ms","line":378}
+PASS  and leaves the network a build on nothing makes
+##TEST {"name":"and leaves the network a build on nothing makes","status":"pass","file":"rete.ms","line":380}
+PASS  a conclusion the caller never added is not theirs to take back
+##TEST {"name":"a conclusion the caller never added is not theirs to take back","status":"pass","file":"rete.ms","line":391}
+PASS  and it still says which rule drew it
+##TEST {"name":"and it still says which rule drew it","status":"pass","file":"rete.ms","line":394}
+PASS  a fact the caller adds that a rule had concluded stops being a conclusion
+##TEST {"name":"a fact the caller adds that a rule had concluded stops being a conclusion","status":"pass","file":"rete.ms","line":398}
+PASS  and taking it back hands it to the chain rather than out of working memory
+##TEST {"name":"and taking it back hands it to the chain rather than out of working memory","status":"pass","file":"rete.ms","line":400}
+PASS  and the fact it stood on still takes it
+##TEST {"name":"and the fact it stood on still takes it","status":"pass","file":"rete.ms","line":407}
+PASS  the same fact twice is taken once, and a conclusion is handed back once
+##TEST {"name":"the same fact twice is taken once, and a conclusion is handed back once","status":"pass","file":"rete.ms","line":413}
+PASS  a conclusion handed back stands on the fact it came back with
+##TEST {"name":"a conclusion handed back stands on the fact it came back with","status":"pass","file":"rete.ms","line":426}
+PASS  and that fact still takes it
+##TEST {"name":"and that fact still takes it","status":"pass","file":"rete.ms","line":428}
+PASS  a fact the caller holds before the rule concludes it is theirs, not a conclusion
+##TEST {"name":"a fact the caller holds before the rule concludes it is theirs, not a conclusion","status":"pass","file":"rete.ms","line":435}
+PASS  the rule concludes it and it is still the caller's fact
+##TEST {"name":"the rule concludes it and it is still the caller's fact","status":"pass","file":"rete.ms","line":438}
+PASS  taking that fact back hands the claim to the chain
+##TEST {"name":"taking that fact back hands the claim to the chain","status":"pass","file":"rete.ms","line":441}
+PASS  and the fact it stood on still takes it away
+##TEST {"name":"and the fact it stood on still takes it away","status":"pass","file":"rete.ms","line":445}
+PASS  a chain stops at its ceiling and refuses the fact that would cross it
+##TEST {"name":"a chain stops at its ceiling and refuses the fact that would cross it","status":"pass","file":"rete.ms","line":459}
+PASS  a retraction that makes room lets the chain take facts again
+##TEST {"name":"a retraction that makes room lets the chain take facts again","status":"pass","file":"rete.ms","line":464}
+PASS  the refused fact is new when it is offered again, and concludes
+##TEST {"name":"the refused fact is new when it is offered again, and concludes","status":"pass","file":"rete.ms","line":469}
+PASS  the ceiling still stops a chain that fills up again
+##TEST {"name":"the ceiling still stops a chain that fills up again","status":"pass","file":"rete.ms","line":472}
+PASS  the shipped knowledge base derives a closure
+##TEST {"name":"the shipped knowledge base derives a closure","status":"pass","file":"rete.ms","line":492}
+PASS  two rules are left to backward chaining
+##TEST {"name":"two rules are left to backward chaining","status":"pass","file":"rete.ms","line":493}
+PASS  the age groups are where the absences are
+##TEST {"name":"the age groups are where the absences are","status":"pass","file":"rete.ms","line":494}
+PASS  the two engines agree about is-child-of
+##TEST {"name":"the two engines agree about is-child-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about is-sibling-of
+##TEST {"name":"the two engines agree about is-sibling-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about is-brother-of
+##TEST {"name":"the two engines agree about is-brother-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about is-sister-of
+##TEST {"name":"the two engines agree about is-sister-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about is-uncle-of
+##TEST {"name":"the two engines agree about is-uncle-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about is-grandpa-of
+##TEST {"name":"the two engines agree about is-grandpa-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about is-grandma-of
+##TEST {"name":"the two engines agree about is-grandma-of","status":"pass","file":"rete.ms","line":511}
+PASS  the two engines agree about has-age
+##TEST {"name":"the two engines agree about has-age","status":"pass","file":"rete.ms","line":511}
+PASS  the chain finds every in-law
+##TEST {"name":"the chain finds every in-law","status":"pass","file":"rete.ms","line":520}
+PASS  the open question reaches only the ones a stored marriage gives
+##TEST {"name":"the open question reaches only the ones a stored marriage gives","status":"pass","file":"rete.ms","line":521}
+PASS  and a ground question proves each one the open question missed
+##TEST {"name":"and a ground question proves each one the open question missed","status":"pass","file":"rete.ms","line":529}
+PASS  the search still answers through a negated rule
+##TEST {"name":"the search still answers through a negated rule","status":"pass","file":"rete.ms","line":534}
+PASS  a child the chain did conclude is the same child
+##TEST {"name":"a child the chain did conclude is the same child","status":"pass","file":"rete.ms","line":535}
+PASS  an age is worked out for everyone with a birthdate
+##TEST {"name":"an age is worked out for everyone with a birthdate","status":"pass","file":"rete.ms","line":540}
+PASS  a computed age is a fact the chain states
+##TEST {"name":"a computed age is a fact the chain states","status":"pass","file":"rete.ms","line":541}
+PASS  the child group is derived
+##TEST {"name":"the child group is derived","status":"pass","file":"rete.ms","line":542}
+PASS  and the adult group waits for backward chaining
+##TEST {"name":"and the adult group waits for backward chaining","status":"pass","file":"rete.ms","line":543}
+PASS  a fact arriving later completes the closure
+##TEST {"name":"a fact arriving later completes the closure","status":"pass","file":"rete.ms","line":561}
+PASS  and it is joined only with what it can meet
+##TEST {"name":"and it is joined only with what it can meet","status":"pass","file":"rete.ms","line":565}
+
+92 passed, 0 failed
+##END {"passed":92,"failed":0,"skipped":0}

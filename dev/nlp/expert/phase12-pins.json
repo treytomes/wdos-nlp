@@ -1,0 +1,7 @@
+{
+  "runtimeManifestSha256": "5c83d34e6bd4f146d6d656e50b3f4f5e595ec059e95d207a327be7dfb0231b27",
+  "runtimeInventoryDigest": "f0d1f7c1f7e3bc85fda746bf3c841a22deba0c9d273074eca3fe61c9af4cd187",
+  "runtimeFiles": 575,
+  "runtimeDirectory": "/tmp/opencode/wdos-runtime-CP7OWi",
+  "scope": "Private dirty-working-tree runtime/native-source/manual snapshot; not a clean release. Phase11 historical pins remain unchanged."
+}

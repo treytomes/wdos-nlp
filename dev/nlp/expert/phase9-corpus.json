@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "authority": "Hand-derived from pinned temporal/triples contracts before reference capture; no expectation update path.",
+  "cases": [
+    {"id":"P9-C01","expected":"2019-04-01","reference":"result = d.DateTime.receive(\"2019-4\").str","target":"(define result (expert-temporal-format (expert-temporal-read \"2019-4\")))"},
+    {"id":"P9-C02","expected":"09:30:00","reference":"result = d.DateTime.receive(\"9:30\").str","target":"(define result (expert-temporal-format (expert-temporal-read \"9:30\")))"},
+    {"id":"P9-C03","expected":"1970-01-01 00:00:00","reference":"result = d.DateTime.receive(\"1969-12-31 23:59:59\").addSeconds(1).str","target":"(define result (expert-temporal-format (expert-temporal-add-seconds (expert-temporal-read \"1969-12-31 23:59:59\") 1)))"},
+    {"id":"P9-C04","expected":"2000-02-29 00:00:00","reference":"result = d.DateTime.receive(\"2000-02-28 23:59:59\").addSeconds(1).str","target":"(define result (expert-temporal-format (expert-temporal-add-seconds (expert-temporal-read \"2000-02-28 23:59:59\") 1)))"},
+    {"id":"P9-C05","expected":"-00:30:00","reference":"result = d.TimeSpan.receive(\"[10:00,09:30]\").str","target":"(define result (expert-temporal-duration (expert-temporal-span \"[10:00,09:30]\")))"},
+    {"id":"P9-C06","expected":"REFUSE","reference":"result = \"ACCEPT\"\nif d.DateTime.receiveStrict(\"2019-4\") isa error then result = \"REFUSE\"","target":"(define result (guard (e (#t \"REFUSE\")) (expert-temporal-read \"2019-4\" #t) \"ACCEPT\"))"},
+    {"id":"P9-C07","expected":"10|[09:00:00, 12:00:00]|one/read","facts":"p(a,2) @ [09:00,10:00] ~ 10% # one/read 2026-12-17\nr(a,2) @ [11:00,12:00] ~ 80% # two/read 2026-12-17","rules":"q(?x,?n) => and(p(?x,?n),r(?x,?n))","query":"q(a,?n)"},
+    {"id":"P9-C08","expected":"50|[10:00:00, 11:00:00]|one/read","facts":"p(a,2) @ [09:00,11:00] ~ 50% # one/read 2026-12-17\nr(a,2) @ [10:00,12:00] ~ 80% # two/read 2026-12-17","rules":"q(?x,?n) => and(p(?x,?n),r(?x,?n))","query":"q(a,?n) @ ?when"},
+    {"id":"P9-C09","expected":"0|09:00|none","facts":"p(a,2) @ 09:00 ~ 0%","rules":"","query":"p(a,?n)"},
+    {"id":"P9-C10","expected":"50|[09:00:00, 11:00:00]|none","facts":"p(a,2) @ [09:00,10:00] ~ 50%\nr(a,2) @ [10:00,11:00] ~ 80%","rules":"q(?x,?n) => and(p(?x,?n),r(?x,?n))","query":"q(a,?n)"},
+    {"id":"P9-C11","expected":"2026-12-18 00:30:00","reference":"t.clock = \"2026-12-17 23:30:00\"\nresult = t.evaluate(t.Call.make(\"add-hours\", [t.Call.make(\"has-time\", [\"session\", t.var(\"now\")]), 1]), {}).value","target":"(define s (expert-session-open))\n(define result (parameterize ((%expert-claim-budget (vector 0)) (%expert-claim-clock '(\"2026-12-17 23:30:00\" 0 ()))) (car (%expert-claim-value (%expert-claim-term \"add-hours(has-time(session,?now),1)\" 0) '() 0))))\n(expert-session-close! s)"},
+    {"id":"P9-C12","expected":"NO-VALUE","reference":"t.clock = \"2026-12-17 23:30:00\"\nt.machineOffset = 0\nt.placeOffsets = {}\nresult = \"NO-VALUE\"\nif t.evaluate(t.Call.make(\"has-time\", [\"missing\", t.var(\"now\")]), {}) != null then result = \"VALUE\"","target":"(define s (expert-session-open))\n(define result (if (null? (expert-session-answers s \"has-time(missing,?now)\" 'reference '(\"2026-12-17 23:30:00\" 0 ()))) \"NO-VALUE\" \"VALUE\"))\n(expert-session-close! s)"}
+  ]
+}

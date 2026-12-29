@@ -1,0 +1,211 @@
+PASS  the stated direction holds
+##TEST {"name":"the stated direction holds","status":"pass","file":"relations.ms","line":26}
+PASS  the stated direction is a fact
+##TEST {"name":"the stated direction is a fact","status":"pass","file":"relations.ms","line":27}
+PASS  the reverse direction is derived
+##TEST {"name":"the reverse direction is derived","status":"pass","file":"relations.ms","line":30}
+PASS  the reverse direction cites the rule
+##TEST {"name":"the reverse direction cites the rule","status":"pass","file":"relations.ms","line":31}
+PASS  recursion collapses into one answer despite the depth
+##TEST {"name":"recursion collapses into one answer despite the depth","status":"pass","file":"relations.ms","line":32}
+PASS  unrelated people are not married
+##TEST {"name":"unrelated people are not married","status":"pass","file":"relations.ms","line":34}
+PASS  marriage does not leak into other predicates
+##TEST {"name":"marriage does not leak into other predicates","status":"pass","file":"relations.ms","line":36}
+PASS  the symmetry rule derives its reversal once
+##TEST {"name":"the symmetry rule derives its reversal once","status":"pass","file":"relations.ms","line":38}
+PASS  both values of one pair
+##TEST {"name":"both values of one pair","status":"pass","file":"relations.ms","line":51}
+PASS  first value
+##TEST {"name":"first value","status":"pass","file":"relations.ms","line":52}
+PASS  second value
+##TEST {"name":"second value","status":"pass","file":"relations.ms","line":53}
+PASS  a repeated value merges into one answer
+##TEST {"name":"a repeated value merges into one answer","status":"pass","file":"relations.ms","line":54}
+PASS  the pair can be asked directly
+##TEST {"name":"the pair can be asked directly","status":"pass","file":"relations.ms","line":58}
+PASS  and it cites both listed facts
+##TEST {"name":"and it cites both listed facts","status":"pass","file":"relations.ms","line":59}
+PASS  a rule sees every value
+##TEST {"name":"a rule sees every value","status":"pass","file":"relations.ms","line":64}
+PASS  each value pairs with each
+##TEST {"name":"each value pairs with each","status":"pass","file":"relations.ms","line":71}
+PASS  siblings are found
+##TEST {"name":"siblings are found","status":"pass","file":"relations.ms","line":90}
+PASS  siblings are found in reverse
+##TEST {"name":"siblings are found in reverse","status":"pass","file":"relations.ms","line":91}
+PASS  one shared parent is enough
+##TEST {"name":"one shared parent is enough","status":"pass","file":"relations.ms","line":92}
+PASS  two shared parents are one answer
+##TEST {"name":"two shared parents are one answer","status":"pass","file":"relations.ms","line":93}
+PASS  strangers are not siblings
+##TEST {"name":"strangers are not siblings","status":"pass","file":"relations.ms","line":94}
+PASS  a parent is not a sibling
+##TEST {"name":"a parent is not a sibling","status":"pass","file":"relations.ms","line":95}
+PASS  someone is not their own sibling
+##TEST {"name":"someone is not their own sibling","status":"pass","file":"relations.ms","line":98}
+PASS  the rule prints its constraint
+##TEST {"name":"the rule prints its constraint","status":"pass","file":"relations.ms","line":99}
+PASS  a two-parent sibling still has both derivations
+##TEST {"name":"a two-parent sibling still has both derivations","status":"pass","file":"relations.ms","line":101}
+PASS  no self pairs in an open query
+##TEST {"name":"no self pairs in an open query","status":"pass","file":"relations.ms","line":104}
+PASS  a brother is a male sibling
+##TEST {"name":"a brother is a male sibling","status":"pass","file":"relations.ms","line":139}
+PASS  a half-brother still counts
+##TEST {"name":"a half-brother still counts","status":"pass","file":"relations.ms","line":140}
+PASS  a sister is a female sibling
+##TEST {"name":"a sister is a female sibling","status":"pass","file":"relations.ms","line":141}
+PASS  a sister is not a brother
+##TEST {"name":"a sister is not a brother","status":"pass","file":"relations.ms","line":142}
+PASS  a brother is not a sister
+##TEST {"name":"a brother is not a sister","status":"pass","file":"relations.ms","line":143}
+PASS  the gender belongs to the brother
+##TEST {"name":"the gender belongs to the brother","status":"pass","file":"relations.ms","line":144}
+PASS  a parent is neither
+##TEST {"name":"a parent is neither","status":"pass","file":"relations.ms","line":145}
+PASS  both rules are needed for an answer
+##TEST {"name":"both rules are needed for an answer","status":"pass","file":"relations.ms","line":146}
+PASS  the brother rule prints its conditions
+##TEST {"name":"the brother rule prints its conditions","status":"pass","file":"relations.ms","line":148}
+PASS  an uncle is a male sibling of a parent
+##TEST {"name":"an uncle is a male sibling of a parent","status":"pass","file":"relations.ms","line":196}
+PASS  an aunt is a female sibling of a parent
+##TEST {"name":"an aunt is a female sibling of a parent","status":"pass","file":"relations.ms","line":197}
+PASS  a half-sibling of a parent still counts
+##TEST {"name":"a half-sibling of a parent still counts","status":"pass","file":"relations.ms","line":198}
+PASS  an aunt is not an uncle
+##TEST {"name":"an aunt is not an uncle","status":"pass","file":"relations.ms","line":199}
+PASS  an uncle is not an aunt
+##TEST {"name":"an uncle is not an aunt","status":"pass","file":"relations.ms","line":200}
+PASS  a parent is neither
+##TEST {"name":"a parent is neither","status":"pass","file":"relations.ms","line":201}
+PASS  a grandpa is a male parent of a parent
+##TEST {"name":"a grandpa is a male parent of a parent","status":"pass","file":"relations.ms","line":202}
+PASS  a grandma is a female parent of a parent
+##TEST {"name":"a grandma is a female parent of a parent","status":"pass","file":"relations.ms","line":203}
+PASS  a grandmother is not a grandfather
+##TEST {"name":"a grandmother is not a grandfather","status":"pass","file":"relations.ms","line":204}
+PASS  a parent is not a grandparent
+##TEST {"name":"a parent is not a grandparent","status":"pass","file":"relations.ms","line":205}
+PASS  the uncle rule prints its conditions
+##TEST {"name":"the uncle rule prints its conditions","status":"pass","file":"relations.ms","line":206}
+PASS  the first alternative answers
+##TEST {"name":"the first alternative answers","status":"pass","file":"relations.ms","line":229}
+PASS  the second alternative answers
+##TEST {"name":"the second alternative answers","status":"pass","file":"relations.ms","line":230}
+PASS  a spouse is not an in-law
+##TEST {"name":"a spouse is not an in-law","status":"pass","file":"relations.ms","line":231}
+PASS  a blood relative is not an in-law
+##TEST {"name":"a blood relative is not an in-law","status":"pass","file":"relations.ms","line":232}
+PASS  the proof leaves out the alternative that did not hold
+##TEST {"name":"the proof leaves out the alternative that did not hold","status":"pass","file":"relations.ms","line":234}
+PASS  the proof names what the alternative that held proved
+##TEST {"name":"the proof names what the alternative that held proved","status":"pass","file":"relations.ms","line":236}
+PASS  the rule prints its alternatives
+##TEST {"name":"the rule prints its alternatives","status":"pass","file":"relations.ms","line":238}
+PASS  an or(...) among other conditions offers each alternative
+##TEST {"name":"an or(...) among other conditions offers each alternative","status":"pass","file":"relations.ms","line":252}
+PASS  each alternative binds the shared condition
+##TEST {"name":"each alternative binds the shared condition","status":"pass","file":"relations.ms","line":253}
+PASS  a negation holds when its body has no proof
+##TEST {"name":"a negation holds when its body has no proof","status":"pass","file":"relations.ms","line":279}
+PASS  and it holds for either parent
+##TEST {"name":"and it holds for either parent","status":"pass","file":"relations.ms","line":280}
+PASS  a negation fails when its body is proved
+##TEST {"name":"a negation fails when its body is proved","status":"pass","file":"relations.ms","line":281}
+PASS  a negation binds nothing of its own
+##TEST {"name":"a negation binds nothing of its own","status":"pass","file":"relations.ms","line":284}
+PASS  a negation adds no step to the proof
+##TEST {"name":"a negation adds no step to the proof","status":"pass","file":"relations.ms","line":288}
+PASS  the proof names the fact that did hold
+##TEST {"name":"the proof names the fact that did hold","status":"pass","file":"relations.ms","line":289}
+PASS  a negation of several conditions passes when they do not all hold
+##TEST {"name":"a negation of several conditions passes when they do not all hold","status":"pass","file":"relations.ms","line":300}
+PASS  and fails when they do
+##TEST {"name":"and fails when they do","status":"pass","file":"relations.ms","line":302}
+PASS  a single parent is still a parent
+##TEST {"name":"a single parent is still a parent","status":"pass","file":"relations.ms","line":303}
+PASS  the rule prints its negation
+##TEST {"name":"the rule prints its negation","status":"pass","file":"relations.ms","line":304}
+PASS  equal finds the other person of the same age
+##TEST {"name":"equal finds the other person of the same age","status":"pass","file":"relations.ms","line":323}
+PASS  and it answers from either side
+##TEST {"name":"and it answers from either side","status":"pass","file":"relations.ms","line":324}
+PASS  the two with different ages are not a pair
+##TEST {"name":"the two with different ages are not a pair","status":"pass","file":"relations.ms","line":325}
+PASS  equal keeps the value the fact supplied
+##TEST {"name":"equal keeps the value the fact supplied","status":"pass","file":"relations.ms","line":328}
+PASS  equal adds no step to the proof
+##TEST {"name":"equal adds no step to the proof","status":"pass","file":"relations.ms","line":333}
+PASS  the rule prints its equal
+##TEST {"name":"the rule prints its equal","status":"pass","file":"relations.ms","line":336}
+PASS  standardizeApart renames equal's variables
+##TEST {"name":"standardizeApart renames equal's variables","status":"pass","file":"relations.ms","line":339}
+PASS  equal binds a variable no condition supplied
+##TEST {"name":"equal binds a variable no condition supplied","status":"pass","file":"relations.ms","line":346}
+PASS  equal refuses a value that is not the one it names
+##TEST {"name":"equal refuses a value that is not the one it names","status":"pass","file":"relations.ms","line":351}
+PASS  equal accepts the value a fact did supply
+##TEST {"name":"equal accepts the value a fact did supply","status":"pass","file":"relations.ms","line":353}
+PASS  a body whose constraint binds still reports the fact it needs
+##TEST {"name":"a body whose constraint binds still reports the fact it needs","status":"pass","file":"relations.ms","line":358}
+PASS  an unpinned day is the host's own
+##TEST {"name":"an unpinned day is the host's own","status":"pass","file":"relations.ms","line":376}
+PASS  an unpinned age counts from the host's day
+##TEST {"name":"an unpinned age counts from the host's day","status":"pass","file":"relations.ms","line":379}
+PASS  an age is counted from a birthdate
+##TEST {"name":"an age is counted from a birthdate","status":"pass","file":"relations.ms","line":399}
+PASS  a birthday this year counts once the day comes
+##TEST {"name":"a birthday this year counts once the day comes","status":"pass","file":"relations.ms","line":400}
+PASS  a day before the birthday is the year short
+##TEST {"name":"a day before the birthday is the year short","status":"pass","file":"relations.ms","line":402}
+PASS  no birthdate, no age
+##TEST {"name":"no birthdate, no age","status":"pass","file":"relations.ms","line":404}
+PASS  a text that is not a date has no count
+##TEST {"name":"a text that is not a date has no count","status":"pass","file":"relations.ms","line":405}
+PASS  February the 30th is nobody's birthday
+##TEST {"name":"February the 30th is nobody's birthday","status":"pass","file":"relations.ms","line":406}
+PASS  an age already settled is checked, not bound
+##TEST {"name":"an age already settled is checked, not bound","status":"pass","file":"relations.ms","line":407}
+PASS  the constraint prints as the call it is
+##TEST {"name":"the constraint prints as the call it is","status":"pass","file":"relations.ms","line":409}
+PASS  standardizeApart renames the constraint's variables
+##TEST {"name":"standardizeApart renames the constraint's variables","status":"pass","file":"relations.ms","line":412}
+PASS  the report offers the birthdate the age rule would need
+##TEST {"name":"the report offers the birthdate the age rule would need","status":"pass","file":"relations.ms","line":419}
+PASS  and it still offers a fact shaped like the goal
+##TEST {"name":"and it still offers a fact shaped like the goal","status":"pass","file":"relations.ms","line":421}
+PASS  the report offers the fact a comparison is waiting on
+##TEST {"name":"the report offers the fact a comparison is waiting on","status":"pass","file":"relations.ms","line":428}
+PASS  the report offers the birthdate a computed comparison is waiting on
+##TEST {"name":"the report offers the birthdate a computed comparison is waiting on","status":"pass","file":"relations.ms","line":438}
+PASS  a comparison holds below the line
+##TEST {"name":"a comparison holds below the line","status":"pass","file":"relations.ms","line":463}
+PASS  a comparison holds at the line
+##TEST {"name":"a comparison holds at the line","status":"pass","file":"relations.ms","line":464}
+PASS  a comparison drops the branch above it
+##TEST {"name":"a comparison drops the branch above it","status":"pass","file":"relations.ms","line":465}
+PASS  an adult is not a child
+##TEST {"name":"an adult is not a child","status":"pass","file":"relations.ms","line":466}
+PASS  a child is not an adult
+##TEST {"name":"a child is not an adult","status":"pass","file":"relations.ms","line":467}
+PASS  a name where an age belongs never compares
+##TEST {"name":"a name where an age belongs never compares","status":"pass","file":"relations.ms","line":468}
+PASS  no age at all is neither
+##TEST {"name":"no age at all is neither","status":"pass","file":"relations.ms","line":470}
+PASS  a comparison adds no step to the proof
+##TEST {"name":"a comparison adds no step to the proof","status":"pass","file":"relations.ms","line":472}
+PASS  the proof names the age it read
+##TEST {"name":"the proof names the age it read","status":"pass","file":"relations.ms","line":473}
+PASS  the child rule prints its comparison
+##TEST {"name":"the child rule prints its comparison","status":"pass","file":"relations.ms","line":474}
+PASS  standardizeApart renames the comparison's variables
+##TEST {"name":"standardizeApart renames the comparison's variables","status":"pass","file":"relations.ms","line":477}
+PASS  a comparison against an unbound variable cannot hold
+##TEST {"name":"a comparison against an unbound variable cannot hold","status":"pass","file":"relations.ms","line":479}
+PASS  everyone with an age falls into one group
+##TEST {"name":"everyone with an age falls into one group","status":"pass","file":"relations.ms","line":482}
+
+104 passed, 0 failed
+##END {"passed":104,"failed":0,"skipped":0}

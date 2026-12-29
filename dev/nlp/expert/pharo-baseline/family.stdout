@@ -1,0 +1,162 @@
+────────────────────────────────── The family ──────────────────────────────────
+╭─ Knowledge base ──╮
+│ base facts     46 │
+│ derived facts  0  │
+│ rules          4  │
+│ frames         14 │
+╰───────────────────╯
+
+Grandparent A      Parent C      Partner C
+├── Parent A       └── Child C   └── Child C
+│   └── Child A
+├── Parent B
+│   ├── Child B1
+│   ├── Child B2
+│   ├── Child B3
+│   └── Child B4
+└── Parent C
+    └── Child C
+
+── (?p has-parent parent-b) ────────────────────────────────────────────────────
+╭──────────┬─────╮
+│ ?p       │  CF │
+├──────────┼─────┤
+│ child-b1 │ 1.0 │
+│ child-b2 │ 1.0 │
+│ child-b3 │ 1.0 │
+│ child-b4 │ 1.0 │
+╰──────────┴─────╯
+── (?c has-child child-b1) ─────────────────────────────────────────────────────
+╭───────────┬─────╮
+│ ?c        │  CF │
+├───────────┼─────┤
+│ parent-b  │ 1.0 │
+│ partner-b │ 1.0 │
+╰───────────┴─────╯
+── (child-b1 has-gender ?g) ────────────────────────────────────────────────────
+╭────────┬─────╮
+│ ?g     │  CF │
+├────────┼─────┤
+│ female │ 1.0 │
+╰────────┴─────╯
+── (parent-b has-sibling ?p) ───────────────────────────────────────────────────
+╭──────────┬─────╮
+│ ?p       │  CF │
+├──────────┼─────┤
+│ parent-a │ 1.0 │
+│ parent-c │ 1.0 │
+╰──────────┴─────╯
+── (?p has-uncle parent-a) ─────────────────────────────────────────────────────
+╭──────────┬─────╮
+│ ?p       │  CF │
+├──────────┼─────┤
+│ child-c  │ 1.0 │
+│ child-b1 │ 1.0 │
+│ child-b2 │ 1.0 │
+│ child-b3 │ 1.0 │
+│ child-b4 │ 1.0 │
+╰──────────┴─────╯
+── (child-b1 has-uncle ?p) ─────────────────────────────────────────────────────
+╭──────────┬─────╮
+│ ?p       │  CF │
+├──────────┼─────┤
+│ parent-a │ 1.0 │
+│ parent-c │ 1.0 │
+╰──────────┴─────╯
+
+───────────────────────────────────── Why ──────────────────────────────────────
+── (parent-a has-uncle ?p) ─────────────────────────────────────────────────────
+╭──────────────┬────╮
+│ ?p           │ CF │
+├──────────────┼────┤
+│ no solutions │    │
+╰──────────────┴────╯
+                               Missing facts
+╭───────────────────────────────────┬──────────────────────────────────────╮
+│ Missing fact                      │ Needed for                           │
+├───────────────────────────────────┼──────────────────────────────────────┤
+│ (?parent has-child grandparent-a) │ (grandparent-a has-sibling ?sibling) │
+│ (?parent has-child grandparent-b) │ (grandparent-b has-sibling ?sibling) │
+╰───────────────────────────────────┴──────────────────────────────────────╯
+── (child-b1 has-uncle parent-a) ───────────────────────────────────────────────
+╭───────────────────────────────┬────────┬─────╮
+│ Goal                          │ Answer │  CF │
+├───────────────────────────────┼────────┼─────┤
+│ (child-b1 has-uncle parent-a) │ Yes    │ 1.0 │
+╰───────────────────────────────┴────────┴─────╯
+rule (child-b1 has-uncle parent-a)
+├── rule (child-b1 has-parent parent-b)
+│   └── fact (parent-b has-child child-b1)
+├── rule (parent-b has-sibling parent-a)
+│   ├── fact (grandparent-a has-child parent-b)
+│   ├── fact (grandparent-a has-child parent-a)
+│   └── test (not-equal parent-b parent-a)
+└── fact (parent-a has-gender male)
+
+--- Textual explanation: parent-a has-uncle ?p ---
+[?] (parent-a has-uncle ?p)
+[goal] (parent-a has-uncle ?p) 
+  [rule] (parent-a has-uncle ?uncle)
+    [goal] (parent-a has-parent ?parent) 
+      [rule] (parent-a has-parent ?parent)
+        [goal] (?parent has-child parent-a) -> 2 fact(s)
+      -> rule succeeded
+    [goal] (grandparent-a has-sibling ?uncle) 
+      [rule] (grandparent-a has-sibling ?sibling)
+        [goal] (?parent has-child grandparent-a) 
+          -> MISSING
+      -> rule failed
+      -> fail
+  -> rule failed
+  -> fail
+
+Missing facts:
+  (?parent has-child grandparent-a)  (needed for (grandparent-a has-sibling ?sibling))
+  (?parent has-child grandparent-b)  (needed for (grandparent-b has-sibling ?sibling))
+
+────────────────── Working memory, certainty and inheritance ───────────────────
+── (alice has-child ?c) ────────────────────────────────────────────────────────
+╭─────┬─────╮
+│ ?c  │  CF │
+├─────┼─────┤
+│ bob │ 1.0 │
+╰─────┴─────╯
+── (bob has-skill ?s) ──────────────────────────────────────────────────────────
+╭──────┬─────╮
+│ ?s   │  CF │
+├──────┼─────┤
+│ lisp │ 0.8 │
+╰──────┴─────╯
+                     Working memory
+╭─────────┬───────────┬────────┬─────┬────────┬─────────╮
+│ Subject │ Predicate │ Object │  CF │ Holds  │ Kind    │
+├─────────┼───────────┼────────┼─────┼────────┼─────────┤
+│ alice   │ has-child │ bob    │ 1.0 │ always │ derived │
+│ bob     │ has-skill │ lisp   │ 0.8 │ always │ derived │
+╰─────────┴───────────┴────────┴─────┴────────┴─────────╯
+── (fido has-gender ?g) ────────────────────────────────────────────────────────
+╭─────────┬─────╮
+│ ?g      │  CF │
+├─────────┼─────┤
+│ unknown │ 1.0 │
+╰─────────┴─────╯
+── (inherits? dog animal) ──────────────────────────────────────────────────────
+╭────────────────────────┬────────┬─────╮
+│ Goal                   │ Answer │  CF │
+├────────────────────────┼────────┼─────┤
+│ (inherits? dog animal) │ Yes    │ 1.0 │
+╰────────────────────────┴────────┴─────╯
+at 1500: (((*cf* . 1.0)))
+at 500: ()
+
+                     Time of day
+╭───────┬────────┬────────┬──────┬───────────────────╮
+│ Hour  │ Bright │ Cloudy │ Rain │ Reading           │
+├───────┼────────┼────────┼──────┼───────────────────┤
+│ 6:00  │   -    │   -    │  -   │ Dark.             │
+│ 9:00  │  1.0   │   -    │  -   │ Bright and clear. │
+│ 11:00 │  1.0   │  0.6   │  -   │ Cloudy skies.     │
+│ 13:00 │  1.0   │  0.6   │ 0.4  │ Rain is possible. │
+│ 15:00 │  1.0   │   -    │  -   │ Bright and clear. │
+│ 19:00 │   -    │   -    │  -   │ Dark.             │
+╰───────┴────────┴────────┴──────┴───────────────────╯

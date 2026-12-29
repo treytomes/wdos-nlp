@@ -1,0 +1,16 @@
+;;; Runtime-relative loading regression, not a compiler-flattened literal load.
+(require (string-append "demo-" "ngrams.lisp"))
+(unless (and (char=? (string-ref %bayes-ngram-root 0) #\/)
+             (char=? (string-ref %bayes-cache-root 0) #\/))
+  (error "Bayes source roots must be absolute"))
+(let ((source (%bayes-ngram-source %hutto-movies-sha256))
+      (fingerprints (%bayes-cache-fingerprints))
+      (cwd (current-directory)))
+  (dynamic-wind
+    (lambda () (change-directory "/tmp"))
+    (lambda ()
+      (unless (and (string=? source (%bayes-ngram-source %hutto-movies-sha256))
+                   (equal? fingerprints (%bayes-cache-fingerprints)))
+        (error "Bayes fingerprints must not depend on cwd or active relative load")))
+    (lambda () (change-directory cwd))))
+(display "Bayes runtime-relative source paths: passed.\n")

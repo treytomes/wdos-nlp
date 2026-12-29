@@ -1,0 +1,113 @@
+{
+  "evidence": "Independent source-test contracts and hand derivations; NOT original-runtime captures or migrated-engine outputs.",
+  "sourceRevision": "9af692cc77d756cd12ad51c3f05708090f0cb6ed",
+  "domainRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "sourceSuiteWitnesses": [
+    {
+      "suite": "knowledge-base",
+      "reference": "expert/test/test-knowledge-base.lisp:12-50,183-190,252-253",
+      "contract": "Missing OAV slots return (); add promotes x then y to (y x), retains duplicate (x x); SPO assertions dedup.",
+      "cfInputsAndExpected": [[0.5,0.5,0.75],[-0.5,-0.5,-0.75],[0.5,-0.5,0],[1,-1,0]]
+    },
+    {
+      "suite": "inference-core",
+      "reference": "expert/test/test-inference-core.lisp:18-35",
+      "contract": "Reject empty/nonlist/dotted goals. A head variable must be bound in every or branch. Reject unbound variables under old Lisp not.",
+      "expectedError": "rule head contains an unbound variable"
+    },
+    {
+      "suite": "names",
+      "reference": "expert/test/test-names.lisp:8-17",
+      "capitalizations": [["lisp","Lisp"],["Lisp","Lisp"],["x","X"],["",""]],
+      "displayNames": [["sample-person","Sample Person"],["child-b1","Child B1"],["alice","Alice"]]
+    },
+    {
+      "suite": "data",
+      "reference": "expert/test/test-data.lisp:17-49; expert/data.lisp:13-34",
+      "expectedRuleCount": 4,
+      "handDerivedChildrenOfParentB": ["child-b1","child-b2","child-b3","child-b4"],
+      "contract": "Repeated explicit family setup leaves facts/children/rules unchanged; preexisting CF 1 rule matches default 1.0."
+    },
+    {
+      "suite": "temporal",
+      "reference": "expert/test/test-temporal.lisp:16-62",
+      "validAtInputsAndExpected": [[5,false],[10,true],[15,true],[19.9,true],[20,false],[25,false]],
+      "interval": [10,20],
+      "contract": "Back-to-back readings [3600,7200) -> 1, [7200,10800) -> 2 answer 2 at 7200 and 1 at 7199; with-time restores #f after ordinary error."
+    },
+    {
+      "suite": "backward-chaining",
+      "reference": "expert/test/test-backward-chaining.lisp:33-74,123-124",
+      "contract": "walk unbound ?x -> ?x; chain ?x->?y->7 -> 7; unify unequal atoms or unequal-length lists -> #f; occurs-check refuses ?x in its own structure; empty goals -> one empty environment.",
+      "emptyGoalsExpectedLisp": "(())"
+    },
+    {
+      "suite": "forward-chaining",
+      "reference": "expert/test/test-forward-chaining.lisp:68-77",
+      "baseTriples": [["a","parent","b"],["b","parent","c"]],
+      "expectedDerivedSet": [["a","ancestor","b"],["b","ancestor","c"],["a","ancestor","c"]],
+      "expectedWorkingMemoryCount": 3,
+      "contract": "No forward run until explicitly requested. Reconciliation/retraction and independent support tests remain required."
+    },
+    {
+      "suite": "explanation",
+      "reference": "expert/test/test-explanation.lisp:21-25,42-56,76-100",
+      "contract": "Known fact succeeds, absent fact fails; missing-facts known fact -> (); missing-facts-on-failure of successful or -> (); child-b1 has-uncle parent-a has a nonempty rule proof; parent-a has-uncle ?p -> ()."
+    },
+    {
+      "suite": "persistence",
+      "reference": "expert/test/test-persistence.lisp:18-44",
+      "expectedBaseOrder": [["event","occurs","now"],["alice","likes","lisp"]],
+      "expectedRulesLisp": "(((alice knows lisp) ((alice likes lisp)) 0.8 7))",
+      "expectedCFs": [0.6,0.7],
+      "expectedEventInterval": [100,200],
+      "expectedWorkingMemoryOnLoad": 0,
+      "contract": "Preserve recency/clock, omit derived/discarded facts; alice knows lisp absent until explicit run-inference. Version 1 excludes OAV and settings."
+    },
+    {
+      "suite": "views",
+      "reference": "expert/test/test-views.lisp:50-68,72-83",
+      "goalTextExpected": "(a has-child ?x)",
+      "utcExamples": [[1762689600,"2025-11-09 12:00"],[951782400,"2000-02-29 00:00"],[1500,"1500"]],
+      "cfTextExpected": [[0.9,"0.9\n"],[0.333,"0.33\n"]],
+      "factRows": [["tweety","is-a","bird","1.0","always","base"],["tweety","can","fly","0.6","always","derived"]],
+      "contract": "Preserve report data, not Pharo render/Unicode box layout or console style APIs."
+    }
+  ],
+  "frozenFamily": {
+    "origin": "Hand-derived from the frozen 54 facts and 18 rule bodies, independently of any port. Answers are sets. As-of date explicitly chosen, not the host date.",
+    "asOf": "2026-12-16",
+    "entryCounts": {"facts":54,"rules":18,"schema":50},
+    "queries": [
+      {"goal":"is-sibling-of(bill, ?x)","answers":["george","henry"]},
+      {"goal":"is-sibling-of(anna, ?x)","answers":["mark"]},
+      {"goal":"is-sibling-of(oliver, ?x)","answers":["clara","jack","nina"]},
+      {"goal":"is-sibling-of(tim, ?x)","answers":[]},
+      {"goal":"is-uncle-of(?x, tim)","answers":["george","henry"]},
+      {"goal":"is-aunt-of(?x, tim)","answers":[]},
+      {"goal":"is-grandpa-of(?x, tim)","answers":["walter"]},
+      {"goal":"is-grandma-of(?x, tim)","answers":["doris"]},
+      {"goal":"is-only-child-of(tim, ?x)","answers":["bill","susan"]},
+      {"goal":"is-only-child-of(anna, ?x)","answers":[]},
+      {"goal":"married-to(doris, ?x)","answers":["walter"]},
+      {"goal":"belongs-to-age-group(?x, child)","answers":["mark","clara","jack","nina","oliver"]},
+      {"goal":"belongs-to-age-group(?x, adult)","answers":["walter","doris","bill","george","henry","susan","diane","rachel","tim","anna"]},
+      {"goal":"shares-age-group-with(oliver, ?x)","answers":["mark","clara","jack","nina"]}
+    ],
+    "ages": {"walter":78,"doris":76,"bill":54,"george":51,"henry":47,"susan":52,"diane":49,"rachel":45,"tim":24,"anna":21,"mark":18,"clara":15,"jack":13,"nina":10,"oliver":7},
+    "injectedConversions": [
+      {"input":"has-temperature-2m(test-place, 0)","fahrenheit":32,"celsius":0},
+      {"input":"has-temperature-2m(test-place, 10.4)","fahrenheit":50.72,"celsius":10.4,"comparison":"numeric tolerance for intermediate inexact values; round to 6 decimal places on reverse"},
+      {"input":"has-temperature-2m(test-place, -40)","fahrenheit":-40,"celsius":-40}
+    ],
+    "derivationNotes": [
+      "Bill, George and Henry share Walter/Doris; Tim has no siblings.",
+      "Anna/Mark share George/Diane; Clara/Jack/Nina/Oliver share Henry/Rachel.",
+      "Two shared parents produce duplicate supports, not duplicate answer values.",
+      "Child is <=18, so Mark is still child at the fixed date; equality must bind the second age-group variable.",
+      "No shipped coordinate or temperature facts exist; conversions require explicit fresh injected facts.",
+      "Source relations.ms uses additional independent custom families; do not confuse those datasets with the shipped family."
+    ]
+  },
+  "unavailable": ["Executed original expert suite summaries","Executed original finite family transcript","Executed original persistence transcript","Executed MiniScript parser/family baseline","MiniScript round exact-half policy"]
+}

@@ -1,0 +1,101 @@
+PASS  a flowchart starts the diagram
+##TEST {"name":"a flowchart starts the diagram","status":"pass","file":"mermaid.ms","line":47}
+PASS  a text object is another node
+##TEST {"name":"a text object is another node","status":"pass","file":"mermaid.ms","line":48}
+PASS  a relation is an edge between its two nodes
+##TEST {"name":"a relation is an edge between its two nodes","status":"pass","file":"mermaid.ms","line":49}
+PASS  a value the schema does not type as text goes on its subject's label
+##TEST {"name":"a value the schema does not type as text goes on its subject's label","status":"pass","file":"mermaid.ms","line":51}
+PASS  a value is not a node of its own
+##TEST {"name":"a value is not a node of its own","status":"pass","file":"mermaid.ms","line":53}
+PASS  the diagram is the header, two nodes and one edge
+##TEST {"name":"the diagram is the header, two nodes and one edge","status":"pass","file":"mermaid.ms","line":54}
+PASS  a date is a value too
+##TEST {"name":"a date is a value too","status":"pass","file":"mermaid.ms","line":58}
+PASS  two values sit on one label in the order the facts hold them
+##TEST {"name":"two values sit on one label in the order the facts hold them","status":"pass","file":"mermaid.ms","line":63}
+PASS  a number is written as the fact stores it
+##TEST {"name":"a number is written as the fact stores it","status":"pass","file":"mermaid.ms","line":66}
+PASS  a predicate the schema does not name is an edge
+##TEST {"name":"a predicate the schema does not name is an edge","status":"pass","file":"mermaid.ms","line":71}
+PASS  no schema draws every object as a node
+##TEST {"name":"no schema draws every object as a node","status":"pass","file":"mermaid.ms","line":75}
+PASS  a name with a space is an id with an underscore
+##TEST {"name":"a name with a space is an id with an underscore","status":"pass","file":"mermaid.ms","line":80}
+PASS  an id that would start with a digit gets a prefix
+##TEST {"name":"an id that would start with a digit gets a prefix","status":"pass","file":"mermaid.ms","line":84}
+PASS  two names that spell one id are numbered apart
+##TEST {"name":"two names that spell one id are numbered apart","status":"pass","file":"mermaid.ms","line":88}
+PASS  a quote in a name is escaped rather than ending the label
+##TEST {"name":"a quote in a name is escaped rather than ending the label","status":"pass","file":"mermaid.ms","line":91}
+PASS  a symmetric rule draws its relation with a plain link
+##TEST {"name":"a symmetric rule draws its relation with a plain link","status":"pass","file":"mermaid.ms","line":102}
+PASS  and a one-way rule leaves the arrow
+##TEST {"name":"and a one-way rule leaves the arrow","status":"pass","file":"mermaid.ms","line":104}
+PASS  a rule about one person is not a symmetry
+##TEST {"name":"a rule about one person is not a symmetry","status":"pass","file":"mermaid.ms","line":107}
+PASS  and a diagram drawn without rules keeps every arrow
+##TEST {"name":"and a diagram drawn without rules keeps every arrow","status":"pass","file":"mermaid.ms","line":111}
+PASS  an SVG document starts the picture
+##TEST {"name":"an SVG document starts the picture","status":"pass","file":"mermaid.ms","line":119}
+PASS  and closes it
+##TEST {"name":"and closes it","status":"pass","file":"mermaid.ms","line":120}
+PASS  every node is a box, and the page is one more
+##TEST {"name":"every node is a box, and the page is one more","status":"pass","file":"mermaid.ms","line":125}
+PASS  a relation is a line across the picture
+##TEST {"name":"a relation is a line across the picture","status":"pass","file":"mermaid.ms","line":126}
+PASS  a one-way relation carries the arrowhead
+##TEST {"name":"a one-way relation carries the arrowhead","status":"pass","file":"mermaid.ms","line":127}
+PASS  the lines are drawn light and their labels dark, so a label reads over them
+##TEST {"name":"the lines are drawn light and their labels dark, so a label reads over them","status":"pass","file":"mermaid.ms","line":128}
+PASS  a label is drawn with a white halo under it
+##TEST {"name":"a label is drawn with a white halo under it","status":"pass","file":"mermaid.ms","line":130}
+PASS  a label on a short relation is written below the row, clear of the boxes
+##TEST {"name":"a label on a short relation is written below the row, clear of the boxes","status":"pass","file":"mermaid.ms","line":135}
+PASS  a relation a rule gives both ways does not
+##TEST {"name":"a relation a rule gives both ways does not","status":"pass","file":"mermaid.ms","line":137}
+PASS  a parent is drawn above its child
+##TEST {"name":"a parent is drawn above its child","status":"pass","file":"mermaid.ms","line":139}
+PASS  a name is escaped for the picture, not pasted into it
+##TEST {"name":"a name is escaped for the picture, not pasted into it","status":"pass","file":"mermaid.ms","line":140}
+PASS  a fact that still holds a variable is not drawn
+##TEST {"name":"a fact that still holds a variable is not drawn","status":"pass","file":"mermaid.ms","line":145}
+PASS  data/schema.kb loads for the exporter
+##TEST {"name":"data/schema.kb loads for the exporter","status":"pass","file":"mermaid.ms","line":153}
+PASS  unique(...) is read the way the schema's own reader reads it
+##TEST {"name":"unique(...) is read the way the schema's own reader reads it","status":"pass","file":"mermaid.ms","line":162}
+PASS  data/facts.kb and data/rules.kb load for the exporter
+##TEST {"name":"data/facts.kb and data/rules.kb load for the exporter","status":"pass","file":"mermaid.ms","line":166}
+PASS  the family is fifteen people
+##TEST {"name":"the family is fifteen people","status":"pass","file":"mermaid.ms","line":177}
+PASS  and twenty-four stored relations
+##TEST {"name":"and twenty-four stored relations","status":"pass","file":"mermaid.ms","line":178}
+PASS  every one of the 54 facts reaches the diagram
+##TEST {"name":"every one of the 54 facts reaches the diagram","status":"pass","file":"mermaid.ms","line":187}
+PASS  a person's gender and birthdate are on the node
+##TEST {"name":"a person's gender and birthdate are on the node","status":"pass","file":"mermaid.ms","line":188}
+PASS  a parent edge is drawn from the fact itself
+##TEST {"name":"a parent edge is drawn from the fact itself","status":"pass","file":"mermaid.ms","line":190}
+PASS  the shipped rule makes a marriage no one's arrow
+##TEST {"name":"the shipped rule makes a marriage no one's arrow","status":"pass","file":"mermaid.ms","line":192}
+PASS  the family's picture is the same fifteen boxes
+##TEST {"name":"the family's picture is the same fifteen boxes","status":"pass","file":"mermaid.ms","line":199}
+PASS  the family's picture writes a label for every relation
+##TEST {"name":"the family's picture writes a label for every relation","status":"pass","file":"mermaid.ms","line":261}
+PASS  every line and box is drawn before the first label, so nothing can cross one
+##TEST {"name":"every line and box is drawn before the first label, so nothing can cross one","status":"pass","file":"mermaid.ms","line":273}
+PASS  a relation along a row keeps its label in the corridor under that row, not above it
+##TEST {"name":"a relation along a row keeps its label in the corridor under that row, not above it","status":"pass","file":"mermaid.ms","line":311}
+PASS  every label's halo is wider than the gap between its words
+##TEST {"name":"every label's halo is wider than the gap between its words","status":"pass","file":"mermaid.ms","line":322}
+PASS  and no label lands under a box
+##TEST {"name":"and no label lands under a box","status":"pass","file":"mermaid.ms","line":324}
+PASS  or on top of another label
+##TEST {"name":"or on top of another label","status":"pass","file":"mermaid.ms","line":325}
+PASS  two relations between one pair are written as two labels, one under the other
+##TEST {"name":"two relations between one pair are written as two labels, one under the other","status":"pass","file":"mermaid.ms","line":348}
+PASS  the second of them steps down inside the corridor under the row, not above it
+##TEST {"name":"the second of them steps down inside the corridor under the row, not above it","status":"pass","file":"mermaid.ms","line":350}
+
+49 passed, 0 failed
+##END {"passed":49,"failed":0,"skipped":0}

@@ -1,0 +1,87 @@
+{
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "policy": "Inputs and selected facts authored independently before the target implementation. Full reference outputs are captured only from pinned MiniScript modules.",
+  "cases": [
+    {
+      "id": "geocode-search",
+      "document": "geocode",
+      "endpoint": "search",
+      "asked": {"q": "Fort Worth"},
+      "reply": [{
+        "osm_type": "relation", "osm_id": 123,
+        "name": "Fort Worth", "lat": "32.75", "lon": "-97.25",
+        "address": {"city": "Fort Worth", "country": "United States"}
+      }],
+      "subject": "relation/123",
+      "expectedFacts": [
+        ["relation/123", "has-name", "Fort Worth", null, 100, null],
+        ["relation/123", "has-latitude", 32.75, null, 100, null],
+        ["relation/123", "has-longitude", -97.25, null, 100, null],
+        ["relation/123", "has-city", "Fort Worth", null, 100, null],
+        ["relation/123", "has-country", "United States", null, 100, null],
+        ["relation/123", "was-answer-to", "Fort Worth", null, 100, null]
+      ],
+      "expectedSkippedCount": 16
+    },
+    {
+      "id": "ipwhois-lookup",
+      "document": "ipwhois",
+      "endpoint": "lookup",
+      "asked": {},
+      "reply": {
+        "success": true, "city": "Fort Worth", "region": "Texas", "country": "United States",
+        "continent": "North America", "latitude": 32.75, "longitude": -97.25,
+        "timezone": {"offset": "-21600"}
+      },
+      "subject": "place-f1d6b283a52a28dc",
+      "expectedFacts": [
+        ["session", "has-location", "place-f1d6b283a52a28dc", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-continent", "North America", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-country", "United States", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-region", "Texas", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-city", "Fort Worth", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-latitude", 32.75, null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-longitude", -97.25, null, 100, null],
+        ["session", "has-utc-offset", -21600, null, 100, null]
+      ],
+      "expectedSkippedCount": 0
+    },
+    {
+      "id": "openmeteo-forecast",
+      "document": "openmeteo",
+      "endpoint": "forecast",
+      "asked": {"place": "place-f1d6b283a52a28dc", "hourly": ["temperature_2m", "precipitation"]},
+      "reply": {
+        "latitude": 32.75, "longitude": -97.25,
+        "timezone": "America/Chicago", "utc_offset_seconds": -21600,
+        "hourly": {
+          "time": ["2026-12-18T10:00", "2026-12-18T11:00"],
+          "temperature_2m": [12, 13], "precipitation": [0.5, 0],
+          "precipitation_probability": [40, 60]
+        },
+        "hourly_units": {"temperature_2m": "°C", "precipitation": "mm"}
+      },
+      "subject": "place-f1d6b283a52a28dc",
+      "expectedFacts": [
+        ["place-f1d6b283a52a28dc", "has-temperature-2m", 12, "[2026-12-18 10:00, 2026-12-18 11:00]", 100, null],
+        ["place-f1d6b283a52a28dc", "has-precipitation", 0.5, "[2026-12-18 10:00, 2026-12-18 11:00]", 40, null],
+        ["place-f1d6b283a52a28dc", "has-temperature-2m", 13, "2026-12-18 11:00", 100, null],
+        ["place-f1d6b283a52a28dc", "has-precipitation", 0, "2026-12-18 11:00", 60, null],
+        ["temperature_2m", "has-unit", "celsius", null, 100, null],
+        ["precipitation", "has-unit", "mm", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-timezone", "America/Chicago", null, 100, null],
+        ["place-f1d6b283a52a28dc", "has-utc-offset", -21600, null, 100, null]
+      ],
+      "expectedSkippedCount": 0
+    }
+  ],
+  "uidCases": [
+    {"kind": "place", "parts": ["Fort Worth", "Texas", "United States"], "expected": "place-f1d6b283a52a28dc"},
+    {"kind": "place", "parts": ["  FORT   WORTH ", "texas", "United States  "], "expected": "place-f1d6b283a52a28dc"},
+    {"kind": "city", "parts": ["Fort Worth", "Texas", "United States"], "expected": "city-f1d6b283a52a28dc"},
+    {"kind": "place", "parts": [{}, "Fort Worth", [], "Texas", null, "United States"], "expected": "place-f1d6b283a52a28dc"},
+    {"kind": "place", "parts": [], "expected": ""},
+    {"kind": "place", "parts": ["  "], "expected": ""},
+    {"kind": "", "parts": ["Fort Worth"], "expected": ""}
+  ]
+}

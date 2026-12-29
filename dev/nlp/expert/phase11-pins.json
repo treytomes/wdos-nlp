@@ -1,0 +1,24 @@
+{
+  "referenceRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "binarySha256": "62d64cb4bde00dea84c0114156b5db90a05744a9aaca8e94f9da5b61198b84f7",
+  "runtimeManifestSha256": "30d329bbe9cfd822257d7ef615ea90cee35c4a61154b1707f76e04d454080274",
+  "files": {
+    "services/geocode.grfon": "0ad4f2980986a8768cb497ca7079d340b237d7236ebf26c55764415edb520543",
+    "services/ipwhois.grfon": "e70ff3753e709edc36fccfd7d0627eaddffe50029a2f076be52badbf3178e12d",
+    "services/openmeteo.grfon": "508774c4359df16e0ce62365c47641587c187ea744fd415ca11b57c1b2c45576",
+    "src/services/document.ms": "6ca0898b308dbb5864e0129ada46e2a9bbb2b85845bff1b4912e1314d468a7f5",
+    "src/services/declared.ms": "021ca8a2a866a5871234ebbb77edfcc793dc4e77186eb044c19c093295764199",
+    "src/uid.ms": "f3f0443bf0d01de749563a93e5922c03ce0040c2d3da76e12318487f6a1d7a1a",
+    "src/api/http_client.ms": "777278cc282d5e934b5ae087b00f8d86adb20253859ffca8336dacfcb35e5bc0",
+    "src/triples.ms": "faee9bd294c4eff314dcb682217292621216d730b5263658cb0ea6733ce6e51a",
+    "src/temporal.ms": "a5f619e5e870f7f4ab5133fa1cfc0a729bc95ad2f2936e1bc379b3280f0a7435",
+    "test/uid.ms": "2f5e3530f0fc0dcc869bebd820adf32b64f647131a8da524c30814d67b2821b6",
+    "LICENSE": "4cd7487405352968a68f29a9bb6570dfe598570b4c7d1c56d67e1296ed263259"
+  },
+  "externalDataLibraries": {
+    "grfon.ms": "b9402209caab77fee1e7e36478609adff47be03d8125e42a4b12fba11ad17c86",
+    "json.ms": "c4bd4b0dba6ba11583062e7df6a5408387ddd4d1a75d647110db52b0ea4bc65e"
+  },
+  "externalDataLibraryPolicy": "Private capture inputs only, not redistributed port source; vendor hashes are separate from the reference Git revision.",
+  "serviceLicense": "MIT; Copyright (c) 2026 Trey Tomes; retain the exact pinned LICENSE when distributing declarations."
+}

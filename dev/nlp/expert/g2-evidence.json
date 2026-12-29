@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-17",
+  "scope": "Exact full frozen family post-forward full-rule shares-age-group-with(?x,?y), independent110 ordered unequal within-group pairs. Not every combined query or general Prolog certification.",
+  "closure":"Fulfilled for the retained110-pair full-rule contract in both evaluators under unchanged production limits; broader recursive/performance/native-host gates remain separate.",
+  "sourceRevision": "9af692cc77d756cd12ad51c3f05708090f0cb6ed",
+  "familyRevision": "274dda965bd1fdadc7274c6241abef9d8d3267a8",
+  "familyState": {"base":54,"rules":18,"schema":50,"derived":250,"asOf":"2026-12-16"},
+  "runtime": {
+    "root": "/home/trey/projects/wdos",
+    "revision": "d17497e38db764b472e0e536e9cc966f7ffb0f73",
+    "dirty": true,
+    "runtimeSHA256": "e76b1ce568e1661fed8315a08c173372597dec9b89d1bc04fc58046ac7ec1a05",
+    "compilerSHA256": "8719ccb178b37dafc2a5c2356b3d0a7b8b830398edcd3d137bf05ca59e1c53ae",
+    "interpreterSHA256": "0bef98efa13f99471355583489f6ef911c58346c755e44522c8a87304a9461c8",
+    "node": "v25.8.2",
+    "host": "linux x64; AMD Ryzen 7 PRO 7840U w/ Radeon 780M Graphics",
+    "note": "Observed adjacent working-tree runtime, never edited by this effort. Historical Phase6 baseline used a different runtime SHA; do not interpret that comparison as same-build speedup."
+  },
+  "limits": {"childMs":90000,"transcriptMs":60000,"outputBytes":1048576,"reference":"unchanged production per-datum budget"},
+  "methodology": "Fresh actual Machine and child per workload; load, forward, query separate datums. Lisp monotonic phase clocks; whole-child wall and host maxRSS high-water KiB include compilation/worker, not Lisp allocations. No forced GC. Heavy benchmarks sequential; repeated full-rule samples separate invocations. Optional diagnostics are not uninstrumented timings.",
+  "mechanism": [
+    "Reject incompatible fixed symbol rule-head predicates before freshening, only for known pure matching policies; unknown/variable/nested/non-symbol predicates retain full search.",
+    "Reject incompatible fixed symbol fact predicates before full unification under known pure matching policies; unknown unifiers retain full matching.",
+    "Read CF/window metadata after successful fact unification. No new cache/index/tabling/dedup, no rule removal or WM-only default."
+  ],
+  "historicalBaseline": {"file":"phase6-baseline.json","capture":"/tmp/opencode/expert-benchmark-nB84iA","status":1,"pass":15,"total":20,"g2Reference":"datum-budget failure","g2Compiled":"transcript60s failure"},
+  "sameRuntimeBeforeG2": {
+    "command":"node dev/nlp/expert/benchmark.mjs --workload g2-full-rule --implementation before-g2",
+    "capture":"/tmp/opencode/expert-benchmark-AdmLdT",
+    "status":1,
+    "passed":0,
+    "total":2,
+    "portRevision":"4086950",
+    "overlay":"Only three committed port engine files in fresh memory VFS; no checkout/host/source/runtime changes",
+    "runtimeSHA256":"e76b1ce568e1661fed8315a08c173372597dec9b89d1bc04fc58046ac7ec1a05",
+    "reference":{"pass":false,"wallMs":9900,"phaseMs":[418,4080],"maxRSSKiB":253992,"failure":"post-forward query datum-budget failure"},
+    "compiled":{"pass":false,"wallMs":60140,"phaseMs":[146,7210],"maxRSSKiB":373888,"failure":"transcript60s deadline; no completed query or invented query timing"}
+  },
+  "intermediate": {
+    "capture":"/tmp/opencode/expert-benchmark-4WjW1n",
+    "command":"node dev/nlp/expert/benchmark.mjs --workload g2-full-rule",
+    "status":1,
+    "reference":{"pass":false,"wallMs":8786,"loadMs":460,"forwardMs":2906,"maxRSSKiB":246872,"failure":"datum-budget failure"},
+    "compiled":{"pass":true,"wallMs":19675,"loadMs":166,"forwardMs":3831,"queryMs":9381,"maxRSSKiB":381528,"answers":110},
+    "queryOnlyDiagnostic":{"capture":"/tmp/opencode/expert-benchmark-j7InqM","vm":"reference","status":1,"calls":8565,"memoHits":0,"memoMisses":8565,"freshen":2521,"visited":0,"memoAfterUnwind":0}
+  },
+  "successfulFullRuleSamples": [
+    {"capture":"/tmp/opencode/expert-benchmark-runHvH","diagnostics":"off","reference":{"status":0,"answers":110,"phaseMs":[447,2656,3043],"wallMs":6522,"maxRSSKiB":253556},"compiled":{"status":0,"answers":110,"phaseMs":[150,3363,5451],"wallMs":14899,"maxRSSKiB":386780}},
+    {"capture":"/tmp/opencode/expert-benchmark-i6DtIR","diagnostics":"off","reference":{"status":0,"answers":110,"phaseMs":[457,2623,3162],"wallMs":6607,"maxRSSKiB":253204},"compiled":{"status":0,"answers":110,"phaseMs":[150,3294,5610],"wallMs":15045,"maxRSSKiB":380996}},
+    {"capture":"/tmp/opencode/expert-benchmark-yidXkP","diagnostics":"on","reference":{"status":0,"answers":110,"queryMs":3412},"compiled":{"status":0,"answers":110,"queryMs":6724},"queryOnlyCountersEachVM":{"calls":10961,"memoHits":0,"memoMisses":10961,"freshen":2930,"visited":0,"adapters":0,"sampledKeys":128,"keyCap":128,"memoAfterUnwind":0,"retainedReteJoins":2462}}
+  ],
+  "controlledBenchmark": {
+    "command":"node dev/nlp/expert/benchmark.mjs",
+    "capture":"/tmp/opencode/expert-benchmark-i6DtIR",
+    "status":1,"passed":17,"total":20,
+    "controls":[
+      {"vm":"reference","workload":"g2-backward","phaseMs":[428,394],"pass":true},
+      {"vm":"reference","workload":"g2-forward","phaseMs":[443,2623,30],"pass":true},
+      {"vm":"reference","workload":"g2-fact-only","phaseMs":[440,2659,32],"pass":true},
+      {"vm":"compiled","workload":"g2-backward","phaseMs":[142,488],"pass":true},
+      {"vm":"compiled","workload":"g2-forward","phaseMs":[144,3466,33],"pass":true},
+      {"vm":"compiled","workload":"g2-fact-only","phaseMs":[157,3500,39],"pass":true}
+    ],
+    "remainingRecursiveGates":[
+      {"vm":"reference","workload":"rete-16","pass":false,"wallMs":6087,"failure":"recursive closure datum-budget failure; aggregate phase5ms still executes but is not a complete workload"},
+      {"vm":"reference","workload":"rete-24","pass":false,"wallMs":5718,"failure":"recursive closure datum-budget failure; aggregate phase8ms still executes but is not a complete workload"},
+      {"vm":"compiled","workload":"rete-16","pass":true,"recursiveMs":4579,"wallMs":10724},
+      {"vm":"compiled","workload":"rete-24","pass":false,"wallMs":60135,"failure":"transcript60s failure; recursive/aggregate completion missing"}
+    ]
+  },
+  "focusedCorrectness": {"g2-regression":{"reference":50,"compiled":50},"g2-family":{"reference":121,"compiled":121},"selectorRefusals":13,"syntaxChecks":7,"packageReaderFiles":67},
+  "initialUnifiedAttempt": {
+    "capture":"/tmp/opencode/expert-g2-unified-XjUHxS",
+    "command":"node dev/nlp/run-expert-tests.mjs",
+    "status":1,
+    "failure":"Final compiled console fixture read an existing but still-empty /tmp/console-result file; expected PASS style/caret. No full-catalog success summary.",
+    "fix":"Wait for the complete existing marker, not merely file creation; width1 still makes no line-owner claim. Same16 console assertions,15000ms readiness,90s child/per-case and evaluator limits. Explicit rerun, no automatic retries.",
+    "focusedRerun":"node dev/nlp/expert/check-phase5-console.mjs --vm compiled:16/16 pass"
+  },
+  "unifiedRerun": {
+    "capture":"/tmp/opencode/expert-g2-unified-KU47qG",
+    "command":"node dev/nlp/run-expert-tests.mjs",
+    "status":0,
+    "stderr":"",
+    "checks":6780,
+    "runs":68,
+    "originalMappedSourceAssertionsPerVM":752,
+    "existingChecksPreserved":6438,
+    "addedG2Checks":342,
+    "note":"One explicit rerun after the console completion-marker readiness fix. No automatic retries or evaluator/per-case limit changes. Initial failed run remains retained."
+  },
+  "staged": {
+    "command":"node dev/nlp/expert/stage-g2.mjs",
+    "capture":"/tmp/opencode/expert-g2-stage-hI8zUt",
+    "status":0,
+    "files":99,
+    "shaInventoried":true,
+    "checks":342,
+    "fullRuleWorkloadsPassed":2,
+    "fullRuleWorkloadsTotal":2,
+    "benchmarkCapture":"/tmp/opencode/expert-benchmark-rxwVj8",
+    "reference":{"answers":110,"phaseMs":[425,2618,3069],"wallMs":6451,"maxRSSKiB":251184},
+    "compiled":{"answers":110,"phaseMs":[145,3192,5138],"wallMs":14272,"maxRSSKiB":380428},
+    "engineSHA256":{"backward-chaining.lisp":"3c0c0ab2986472ccc59f7cac8a50f58c26e0b5b63f6ac5b20ebadcc30b1f5f17","domain/init.lisp":"d2905e1a071cf0e20b6f032677cdaae557c7f009466ddeee807bda6464b7fb35","domain/forward.lisp":"0e3ebe8d3fe8b5da1a882e4e2abb25aabeeafbf9fed93ec9098c21459803ae92"},
+    "scope":"Focused G2 delivery only, not a newly executed full-catalog staged run. Requires only package/tool artifact and external WDOS_ROOT, no Git/source sibling/peers/personal init/image/network."
+  },
+  "finalOptionalDiagnostics": {
+    "command":"node dev/nlp/expert/benchmark.mjs --workload g2-full-rule --diagnostics on",
+    "capture":"/tmp/opencode/expert-benchmark-OubVoV",
+    "status":0,
+    "passed":2,
+    "total":2,
+    "reference":{"answers":110,"phaseMs":[430,2708,3277],"wallMs":6742,"maxRSSKiB":252968},
+    "compiled":{"answers":110,"phaseMs":[155,3307,5872],"wallMs":15587,"maxRSSKiB":382376},
+    "queryOnlyCountersEachVM":{"calls":10961,"memoHits":0,"memoMisses":10961,"visited":0,"freshen":2930,"ruleCandidates":52758,"factAttempts":44060,"metadataReads":4080,"adapters":0,"sampledKeys":128,"keyCap":128,"memoAfterUnwind":0,"retainedReteJoins":2462},
+    "note":"Instrumented timing, not uninstrumented comparison. Rete joins are retained forward state. No invented completed pre-optimization query counters."
+  },
+  "sourceFrozenFinalValidation": {
+    "command":"node dev/nlp/run-expert-tests.mjs",
+    "capture":"/tmp/opencode/expert-g2-final-1bnK5j",
+    "status":0,
+    "stderr":"",
+    "checks":6780,
+    "runs":68,
+    "wallMs":390566,
+    "functionalInputs":80,
+    "sourceSHA256BeforeAfterEqual":true,
+    "runtimeCompilerInterpreterSHA256BeforeAfterEqual":true,
+    "note":"Additional explicit fresh final validation after all classifier/fallback refinements; no automatic retries. Metadata inventories all package Lisp/KB inputs and seven changed host tools."
+  },
+  "freshness": "No new persistent state. Existing mutation hooks/domain scope reset remain. Legacy memo pattern/env/time contract unchanged: explicitly reset on direct private depth/view/policy changes. Tests preserve supports/order/selected proofs and restore context before subsequent query.",
+  "exclusions": ["larger recursive closure performance","every full-family query/proof","complete left recursion/general Prolog","physical browser/Tauri","Phase7+ parity","Lisp allocation certification"]
+}

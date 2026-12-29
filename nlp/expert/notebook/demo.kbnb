@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "cells": [
+    {
+      "kind": "markdown",
+      "language": "markdown",
+      "source": "# Offline notebook\n\nFacts and rules are data, not Lisp to evaluate. Nothing here writes or fetches."
+    },
+    {
+      "kind": "code",
+      "language": "micro-expert-kb",
+      "source": "is-parent-of(alice,bob)\nis-grandparent-of(?a,?c) => is-parent-of(?a,?b), is-parent-of(?b,?c)\nis-parent-of(bob,carol)"
+    },
+    {
+      "kind": "code",
+      "language": "micro-expert-kb",
+      "source": "is-grandparent-of(alice,?who)"
+    },
+    {
+      "kind": "code",
+      "language": "micro-expert-kb",
+      "source": "/mermaid"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+  PASS  the-family-has-its-rules-and-facts: (length *rules*)
+  PASS  the-family-has-its-rules-and-facts: (pair? (eval-query (quote (?c has-parent parent-b)) (quote ())))
+  PASS  loading-the-family-twice-defines-each-rule-once: (length *rules*)
+  PASS  loading-the-family-twice-defines-each-rule-once: (length (eval-query (quote (?c has-parent parent-b)) (quote ())))
+  PASS  loading-the-family-twice-keeps-each-child-once: (get-oav (quote grandparent-a) (quote child))
+  PASS  a-family-rule-defined-with-a-cf-of-1-is-not-defined-again: (length *rules*)
+
+== RESULT: 6/6 checks passed ==
