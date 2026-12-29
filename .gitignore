@@ -1,3 +1,6 @@
 .runtime/
 .handoff-evidence/
+.openclaw
+.wdos-editor-backup*/
+memory/
 node_modules/
