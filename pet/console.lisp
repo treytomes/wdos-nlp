@@ -156,7 +156,9 @@
       (when (and (pair? xs) (< y (- h 1))) (row y (car xs) color:white) (loop (cdr xs) (+ y 1))))
     (unless (= page -2) (row (- h 1) "Left/Right Page  Up/Down Scroll  Esc" color:light-cyan)) cells))
 
-(define (lab-drive sim open-error step!)
+;; Separate application callbacks from native scope ownership. A bounded
+;; driver can supply batches, geometry and presentation barriers independently.
+(define (lab-application sim open-error step! paint? geometry held? present! on-render attach)
   ;; Keep verified state separate from a potentially advanced live handle.
   (let ((state (and sim (pet-simulation-state sim))) (primary open-error)
         (locked (not sim)) (diagnosis (if sim '() '("Acquisition failed" "No verified frame. Q or Esc to exit."))) (previous #f) (ascii? #f) (truth? #f) (old #f)
@@ -180,7 +182,7 @@
                    (if truth? (if wide "WORLD TRUTH" "TRUTH") "BELIEFS")))))
           (unless (equal? label caption)
             (set! caption label) (set! bar (and label (lab-bar wide label)))
-            (ui-set-menu-bar! a bar)))))
+            (when paint? (ui-set-menu-bar! a bar))))))
     (define (content)
       (let ((width (- (list-ref (panel) 3) 2)))
         (append-map (lambda (line) (lab-wrap line width))
@@ -210,13 +212,13 @@
         (when (and locked (small?))
           (ui-write! clip 0 0 (lab-fit "Q Quit | Resize to 40x12" w) color:yellow color:black))
         (set! old cells)))
-    (define (read-events)
-      (let* ((events (ui-read-events)) (safety (lab-priority events))
+    (define (accept events)
+      (let* ((safety (lab-priority events))
              (priority (or safety (and (eq? fence 'drain) (null? events)
-               (let ((now (console-size))) (and (not (equal? now (ui-size app))) (cons 'recover now)))))))
+               (let ((now (geometry))) (and (not (equal? now (ui-size app))) (cons 'recover now)))))))
         (cond ((eq? priority 'quit) (ui-quit! app) '())
               (priority (stop!) (set! fence 'flush) (reset! app)
-                (list (ui-resize-event (if (pair? (cdr priority)) (cdr priority) (console-size)))
+                (list (ui-resize-event (if (pair? (cdr priority)) (cdr priority) (geometry)))
                       (ui-recovery-event 'scope-return)))
               (locked
                (when (and (not sim) (any (lambda (e) (eq? (lab-command e) 'escape)) events))
@@ -224,7 +226,7 @@
                (filter (lambda (e) (memq (lab-command e) '(up down))) events))
               ((not (eq? fence 'clear))
                (when (and (eq? fence 'drain) (null? events)
-                          (not (input-key-down? 's)) (not (input-key-down? 'space)) (not (input-key-down? 'enter)))
+                          (not (held? 's)) (not (held? 'space)) (not (held? 'enter)))
                  (set! fence 'clear) (stop!) (ui-invalidate! app #t)) '())
               (else events))))
     (define (inspect-key a k)
@@ -248,7 +250,15 @@
          (set! offset 0) (reset! a) (ui-input-boundary! a))))
     (define (event a e target)
       (case (vector-ref e 0)
-        ((menu-open) (stop!))
+        ((menu-open)
+         ;; The toolkit holds our caption string while a menu is open. Don't
+         ;; replace the bar (which cancels selection) or edit toolkit fields.
+         (when running
+           (let ((at (string-search caption "RUNNING")))
+             (when at
+               (do ((i 0 (+ i 1))) ((= i 7))
+                 (string-set! caption (+ at i) (string-ref "PAUSED " i))))))
+         (stop!))
         ((menu-close) (stop!) (reset! a))
         ((resize recovery) (stop!) (reset! a))
         (else (unless (small?)
@@ -284,13 +294,19 @@
           (advance! a)
           (unless (eligible?) (stop!)) (ui-invalidate! a #t)))
       (chrome! a))
-    (define (flush) (console-flush) (when (and (not locked) (eq? fence 'flush)) (set! fence 'drain)))
-    (set! app (ui-application #f (lambda (a size) (chrome! a) '()) event update render (lambda (a) #f)))
+    (define (flush) (present!) (when (and (not locked) (eq? fence 'flush)) (set! fence 'drain)))
+    (set! app (ui-application #f (lambda (a size) (chrome! a) '()) event update
+      (lambda (a damage) (when paint? (render a damage)) (on-render)) (lambda (a) #f)))
     (guard (paint-error (else (raise (if locked primary paint-error))))
-      (with-console-screen (lambda () (with-input-events '(key pointer wheel resize)
-      (lambda () (set-console-cursor-visible! #f)
-        (ui-drive! app (ui-driver console-size get-internal-real-time read-events wait-frame flush)))))))
+      (attach app accept flush (lambda () (list state running fence))))
     (if locked (raise primary) state)))
+(define (lab-drive sim open-error step!)
+  (lab-application sim open-error step! #t console-size input-key-down? console-flush (lambda () #f)
+    (lambda (app accept flush status)
+      (with-console-screen (lambda () (with-input-events '(key pointer wheel resize)
+        (lambda () (set-console-cursor-visible! #f)
+          (ui-drive! app (ui-driver console-size get-internal-real-time
+            (lambda () (accept (ui-read-events))) wait-frame flush)))))))))
 (define (pet-lab-run seed configuration)
   (let ((entered #f))
     (guard (e (else (if entered (raise e) (lab-drive #f e pet-simulation-step!))))
