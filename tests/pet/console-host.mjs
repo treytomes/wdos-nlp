@@ -156,6 +156,11 @@ export async function checkLab(runtime,files,suite='console') {
     for(const k of ['s',' ','F10','Enter','Escape']){key(k);await painted();assert.equal(snapshot(),locked);}
     keyboard.blur();keyboard.focus();await painted();await painted();assert.equal(snapshot(),locked);
     size(40,12);await wait(()=>diagnostic()&&row(2).includes('Interrupted'));await painted();
+    // Resize and ordinary input in one batch discard the ordinary command.
+    // The previous full-size frame has the same heading. Require delivery,
+    // then a later paint barrier and the compact body before fresh input.
+    await wait(()=>raw()&&text.cols===40&&text.rows===12&&text.consoleInput.recovery===null&&text.consoleInput.general.length===0);
+    await painted();assert.match(row(2),/Interrupted/u);assert.match(row(10),/Partial hunger/u);
     const narrow=snapshot();key('ArrowDown');await wait(()=>row(2).includes('Last verified'));await painted();
     const scrolled=snapshot();assert.ok(scrolled!==narrow);
     size(39,11);await wait(()=>row(0).includes('Resize'));
