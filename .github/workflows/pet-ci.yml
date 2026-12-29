@@ -136,3 +136,44 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 30
+
+  console-replay:
+    needs: survival
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Obtain immutable wdos runtime
+        uses: actions/checkout@v4
+        with:
+          repository: treytomes/wdos
+          ref: ada94ca2da7548049b071f3218b218fcb2996ddb
+          path: .runtime/wdos
+      - name: Prepare runtime
+        working-directory: .runtime/wdos
+        run: |
+          npm ci
+          npm run atlas
+      - name: Prepare evidence directories
+        run: mkdir -p /tmp/opencode .handoff-evidence
+      - name: Compare the headless baseline and eight continuous console trials
+        env:
+          WDOS_ROOT: ${{ github.workspace }}/.runtime/wdos
+        shell: bash
+        run: |
+          set -o pipefail
+          node tests/pet/run-tests.mjs --vm compiled --suite console-replay 2>&1 | tee .handoff-evidence/pet-console-replay.log
+      - name: Retain outputs and source fingerprints
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pet-console-replay-${{ github.sha }}-${{ github.run_attempt }}
+          path: |
+            .handoff-evidence/
+            /tmp/opencode/pet-cognition-*/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30

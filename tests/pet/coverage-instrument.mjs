@@ -1,5 +1,5 @@
 /** Test-only source instrumentation. Never rewrites the user's source files. */
-export function instrumentCoverage(source, filename, readSource, offset=0) {
+export function instrumentCoverage(source, filename, readSource, offset=0, {doLoops=false}={}) {
   const parsed=readSource(source);
   if(parsed.error)throw new Error(`${filename}: ${parsed.error.message}`);
   const chars=Array.from(source),lineStarts=[0];
@@ -61,7 +61,6 @@ export function instrumentCoverage(source, filename, readSource, offset=0) {
       case 'quasiquote':
       case 'define-macro':
       case 'define-syntax':
-      case 'do':
       case 'parameterize':
       case 'let-values':
       case 'let*-values':
@@ -78,6 +77,19 @@ export function instrumentCoverage(source, filename, readSource, offset=0) {
       case 'unquote-splicing':
       case 'library':
       case 'syntax-rules': throw new Error(`${filename}: unsupported ${operator}`);
+      case 'do': {
+        if(!doLoops)throw new Error(`${filename}: unsupported do`);
+        // Only initializer/step, exit expressions and body execute. Never
+        // wrap a binding name or turn the termination clause into a call.
+        if(parts.length<3||!children(parts[2]).length)throw new Error('unsupported do termination');
+        for(const entry of children(parts[1])){
+          const binding=children(entry);
+          if(binding.length<2||binding.length>3||children(binding[0]).length)throw new Error('unsupported do binding');
+          for(const expr of binding.slice(1))expression(expr,marked);
+        }
+        for(const expr of children(parts[2]))expression(expr,marked);
+        body(parts.slice(3),marked);return;
+      }
       case 'lambda': body(parts.slice(2),null,true);return;
       case 'let': case 'let*': case 'letrec': {
         const index=children(parts[1]).length||text(parts[1])==='()'?1:2;

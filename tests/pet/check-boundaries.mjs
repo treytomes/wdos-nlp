@@ -15,7 +15,8 @@ const frozen={
 };
 for(const [file,hash] of Object.entries(frozen))
   assert.equal(createHash('sha256').update(readFileSync(file)).digest('hex'),hash,file);
-const deps={model:[],generation:['model.lisp','random'],physiology:['generation.lisp'],
+const deps={'console-layout':[],'console-clock':[],'console-inspect':['console-layout.lisp'],
+  console:['simulation.lisp','console-layout.lisp','console-clock.lisp','console-inspect.lisp','console-ui'],model:[],generation:['model.lisp','random'],physiology:['generation.lisp'],
   world:['model.lisp'],effects:['model.lisp'],actions:['world.lisp','effects.lisp','physiology.lisp'],
   perception:['world.lisp'],controller:['actions.lisp','perception.lisp'],
   simulation:['controller.lisp','reasoning.lisp'],
@@ -23,11 +24,16 @@ const deps={model:[],generation:['model.lisp','random'],physiology:['generation.
 function inspect(name,source) {
   const parsed=readSource(source),chars=Array.from(source);assert.equal(parsed.error,null,name);
   const text=n=>chars.slice(n.start,n.end).join('');
-  const imports=[],names=new Set();
+  const imports=[],names=new Set(),owners=new Map();
   function walk(n,fn) {
     const parts=n.children??[];
     if(!parts.length){
       const atom=text(n).replace(/^'/u,'');
+      if(name.startsWith('console')) {
+        assert.doesNotMatch(atom,/^(?:%pet-|%ui-|edit-|input-read-event$|read-key$|ui-run!$)/u,'lab boundary');
+        if(['ui-read-events','ui-drive!','with-input-events','with-console-screen'].includes(atom))
+          owners.set(atom,(owners.get(atom)??0)+1);
+      }
       if(/^%?expert-/u.test(atom))assert.ok(name==='reasoning'&&!atom.startsWith('%')&&atom!=='expert-session-network-open!',`${name}: Expert ${atom}`);
       if(name!=='reasoning')assert.doesNotMatch(atom,/^(?:open-.*-file|call-with-.*-file|file-.*|delete-file|directory-list|make-directory|load|eval|read|read-line|display|newline|current-second|current-jiffy|sleep!|system|http-.*)$/u,`${name}: I/O ${atom}`);
       if(name==='controller')assert.doesNotMatch(atom,/^(?:food|bed|quantity|replenishment-tick|%pet-world-data|pet-world-state|%pet-action-cause)$/u,'controller resource truth');
@@ -43,12 +49,19 @@ function inspect(name,source) {
   }
   for(const form of parsed.nodes)walk(form,'');
   assert.deepEqual(imports,deps[name],name+' dependency list');
+  if(name==='console')for(const owner of ['ui-read-events','ui-drive!','with-input-events','with-console-screen'])
+    assert.equal(owners.get(owner),1,'one lab owner: '+owner);
+  if(name.startsWith('console-'))assert.equal(owners.size,0);
   if(name==='controller')for(const k of ['%pet-plan','%pet-rank','%pet-before?'])assert.ok(names.has(k));
 }
 const files=Object.fromEntries(Object.keys(deps).map(name=>[name,readFileSync(`pet/${name}.lisp`,'utf8')]));
 for(const [name,s] of Object.entries(files))inspect(name,s);
-for(const [name,bad] of [['controller',"(%pet-get w 'food)"],['controller','(expert-session-query s q)'],
+for(const [name,bad] of [['console-clock','(ui-read-events)'],['console-inspect','(%pet-get s key)'],
+  ['console','(require "/usr/util/edit/init.lisp")'],
+  ['console','(%pet-sim-exec sim)'],['console','(expert-session-query s q)'],
+  ['console','(ui-read-events)'],['console','(input-read-event 0)'],
+  ['simulation',"(require 'console-ui)"],['controller',"(%pet-get w 'food)"],['controller','(expert-session-query s q)'],
   ['generation','(require "ui.lisp")'],['physiology','(display 1)'],['reasoning','(expert-session-network-open! s)'],
   ['controller',"(define (%pet-plan m g p b r) (%pet-get m 'world))"]])
   assert.throws(()=>inspect(name,files[name]+'\n'+bad+'\n'),bad);
-console.log('Pet boundaries: 6 frozen templates, 10 modules, 6 negative controls passed');
+console.log('Pet boundaries: 6 frozen templates, 14 modules, 14 negative controls passed');

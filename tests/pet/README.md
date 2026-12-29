@@ -20,6 +20,11 @@ unknown/unsupported selections refuse.
 | world / actions / perception | 33 / 73 / 44 | Both evaluators |
 | reasoning / controller / simulation | 73 / 79 / 73 | Both; independent session fixtures |
 | simulation-fault | 64 + 7 VFS scenarios | Both, per-effect quarantine and cleanup |
+| console-layout / console-clock | 49 / 16 | Adaptive rectangles, tiles, clock and pause rules |
+| console / console-break | 12 / 7 | Quiet import, ownership, recovery; additional compiled debugger host |
+| console-inspect / console-evidence / console-memory | 19 / 39 / 25 | Recorded actions, proof support, transitions and expiry |
+| console-fault / console-input / console-terminal | 9 / 8 / 7 | Failure diagnostics, edge worlds, duplicate Step, terminal state and input fencing |
+| console-replay | 8 UI trials + headless baseline | Explicit compiled only; see below |
 | survival | 6 continuous trials | Explicit compiled only; 3 seeds, paired traces |
 | long-run | 7 | Compiled,1,000 datums in one VM/owner |
 | long-run-batch | 7 | Compiled,1,000 steps in one script/owner |
@@ -51,7 +56,7 @@ the distinct applicability limits. No VM budgets are widened.
 Run `node tests/pet/check-docs.mjs` for local link/API/template documentation checks.
 The default runner additionally discovers22 source-instrumenter checks.
 `WDOS_ROOT=PATH node tests/pet/run-coverage.mjs [--vm reference|compiled]` runs
-supplementary actual-VM attribution across M1 and M2 modules, using ephemeral
+supplementary actual-VM attribution across M1, M2 and M3 modules, using ephemeral
 instrumented copies and each original `define-test` body in an isolated fresh VM.
 It runs133 M1 Lisp assertions per evaluator, then merges original filename/line
 hits without double counting. It reports instrumentable executable-expression
@@ -78,3 +83,16 @@ It is not a physical-latency benchmark or a substitute for the changing-tick gat
 The retained-mode deadline/heap failures are preserved; non-retained snapshot
 rebuilding is the qualified integration. Do not relax expected counts, limits or
 tick totals to turn a failing run into a pass.
+
+## M3 laboratory qualification
+
+See [the laboratory guide](../../pet/README.md) for interactive use. Run the finite suite first. The compiled host uses a disposable WDOS console with synthetic keyboard and pointer events. No personal startup, mounted home, or GUI is required. M3 adds 191 finite Lisp checks per evaluator plus host assertions. Instrumented Lisp coverage does not credit the interactive host scenarios, generated accessors or JS itself. Merge by original file and line, reporting core and UI separately.
+
+Run the long gates separately, one at a time:
+
+```sh
+WDOS_ROOT=PATH node tests/pet/run-tests.mjs --vm compiled --suite console-replay
+WDOS_ROOT=PATH node tests/pet/run-tests.mjs --vm compiled --suite survival
+```
+
+The replay runner compares all 257 seed-42 rows to the archived M2 trace digest and compares the full final public state to a new headless baseline. Two sizes (80×25 and 40×12), Normal and Fast, each paired between counting and real rendering. Each trial must reach Pause, Quit, verified close and successful exit within 180 seconds, in one continuous VM with a 256 MiB old-generation cap (not process RSS). Mere tick output does not qualify a trial. Preserve failed evidence and never combine passing rows from different attempts. The explicit replay command is not included in the default finite suite or current Pet CI workflow.
