@@ -1,0 +1,85 @@
+name: Pet Performance Qualification
+on:
+  workflow_dispatch:
+    inputs:
+      candidate_sha:
+        description: Reviewed coverage candidate based on current main (full commit SHA)
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: pet-performance-qualification
+  cancel-in-progress: false
+jobs:
+  qualify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      CANDIDATE: ${{ inputs.candidate_sha }}
+      WDOS_ROOT: ${{ github.workspace }}/wdos
+    steps:
+      - name: Require a main dispatch and exact revision
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$GITHUB_REPOSITORY" == treytomes/wdos-nlp && "$GITHUB_REF" == refs/heads/main ]]
+          [[ "$CANDIDATE" =~ ^[0-9a-f]{40}$ ]]
+          /usr/bin/time --version | grep -i 'gnu time'
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: harness
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.candidate_sha }}
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Check ancestry, scope and reviewed file contents
+        run: |
+          test "$(git -C harness rev-parse HEAD)" = "$GITHUB_SHA"
+          node harness/tests/pet/check-qualification-target.mjs candidate "$GITHUB_SHA" "$CANDIDATE"
+      - uses: actions/checkout@v4
+        with:
+          repository: treytomes/wdos
+          ref: ada94ca2da7548049b071f3218b218fcb2996ddb
+          path: wdos
+          persist-credentials: false
+      - name: Prepare pinned runtime outside measurement
+        working-directory: wdos
+        run: |
+          test "$(git rev-parse HEAD)" = ada94ca2da7548049b071f3218b218fcb2996ddb
+          npm ci
+          npm run atlas
+      - name: Run controls
+        run: |
+          node harness/tests/pet/test-isolated-evidence.mjs
+          node harness/tests/pet/test-coverage-comparison.mjs
+          node harness/tests/pet/test-measure-coverage.mjs
+          node harness/tests/pet/test-qualification-inventory.mjs
+          node candidate/tests/pet/test-coverage-instrument.mjs
+          node candidate/tests/pet/test-grouped-coverage.mjs
+          node candidate/tests/pet/test-reasoning-groups.mjs
+      - name: Measure both evaluators serially
+        id: measure
+        timeout-minutes: 53
+        run: node harness/tests/pet/measure-coverage.mjs full candidate "$CANDIDATE" evidence
+      - name: Recheck saved evidence before upload
+        id: stage
+        if: always() && (steps.measure.outcome == 'success' || steps.measure.outcome == 'failure')
+        env:
+          STATE: ${{ steps.measure.outcome }}
+        run: node harness/tests/pet/stage-qualification.mjs evidence bundle "$STATE" "$CANDIDATE" "$GITHUB_SHA"
+      - name: Retain only validated evidence
+        if: always() && steps.stage.outcome == 'success'
+        uses: actions/upload-artifact@v4
+        with:
+          name: pet-qualification-${{ inputs.candidate_sha }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: bundle/
+          if-no-files-found: error
+          retention-days: 30
