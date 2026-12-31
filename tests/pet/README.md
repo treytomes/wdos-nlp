@@ -25,6 +25,31 @@ This is **not** the interactive console host, simulation, fault, coverage,
 survival or replay suite. A green result is feedback, not release evidence.
 Use the unfiltered runner and explicit gates below for qualification.
 
+## Grouped reasoning feedback (optional)
+
+Use the same pinned `WDOS_ROOT` as the authoritative runner. From the project root:
+
+```sh
+node tests/pet/test-reasoning-groups.mjs
+node tests/pet/run-grouped.mjs --vm reference
+node tests/pet/run-grouped.mjs --vm compiled
+```
+
+Omitting `--vm` runs both evaluators serially. This command covers **only**
+`test-reasoning.lisp`. It reads the original fixtures, refuses an unreviewed
+name/order or an unexpected check count, and starts nine fresh VMs per evaluator:
+four groups of four cases, then five singletons. The multi-step replacement and
+expiry cases remain intact. Each case is followed by a scratch and base-claim
+check and a fresh exclusive Expert lease with zero history. An incomplete or
+failed transcript stops the command before the next group; the Lisp framework
+may still report later cases in the failing group.
+
+This detects specific leaks; it does not prove a VM is pristine. Use
+`node tests/pet/run-tests.mjs --suite reasoning` for the independent baseline,
+particularly after changing imports or fixture state. Grouped results are not
+qualification. The default regression, coverage, survival, replay and CI jobs
+are unchanged. Do not combine their totals with these optional checks.
+
 ## Authoritative suites
 
 | Suite | Checks | Host |
