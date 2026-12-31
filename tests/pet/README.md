@@ -50,6 +50,31 @@ particularly after changing imports or fixture state. Grouped results are not
 qualification. The default regression, coverage, survival, replay and CI jobs
 are unchanged. Do not combine their totals with these optional checks.
 
+## Grouped coverage diagnostics (optional)
+
+```sh
+node tests/pet/test-grouped-coverage.mjs
+node tests/pet/run-grouped-coverage.mjs --suite console-layout --vm reference
+```
+
+Run with the same pinned WDOS runtime. `--vm` selects `reference` or `compiled`;
+omitting it runs both serially. `--suite` selects one instrumented suite and
+reports only fixture-level evidence, **not** a whole-project coverage percentage.
+Omitting `--suite` requests the full diagnostic workload. Use the ordinary
+`run-coverage.mjs` for independent qualification.
+
+Only the reviewed lists in `fixture-policy.mjs` can share a VM. Reasoning uses
+the same partition as `run-grouped.mjs`; unlisted suites remain one VM per case.
+Grouped fixtures capture common import hits once and reset the hit vector after
+each case. Each result includes its own hits plus the common imports. The JSON
+records assertion labels and numeric hit IDs against the original line map.
+Do not combine evidence from different source or instrumentation revisions.
+The parser requires the selected fixtures’ assertions and hit markers in order,
+then the exact summary, source path, final hit list and completion marker.
+The optional tests compare staging, instrumentation, suite counts and report
+calculations against the independent runner. Review both implementations if
+those checks flag drift. Neither optional command runs in CI.
+
 ## Authoritative suites
 
 | Suite | Checks | Host |
