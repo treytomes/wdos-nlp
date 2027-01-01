@@ -1,3 +1,4 @@
+import {reasoningPlan} from './fixture-policy.mjs';
 /** #44: opt-in diagnostics only. Never infer a successful run from totals alone. */
 export function verifyGroup(text, expected) {
   const lines = text.split(/\r?\n/u).map(s => s.trim().replace(/^> +/u, ''))
@@ -22,19 +23,6 @@ export function verifyGroup(text, expected) {
   return passed;
 }
 
-// Named groups from the bounded experiment. A changed inventory must be
-// reviewed explicitly: never infer compatibility from a filename or index.
-const groups = [
-  ['entry-provenance', 'emergency-inclusive', 'emergency-outside', 'just-before-entry'],
-  ['release-equality', 'retention-only', 'without-hunger', 'without-energy'],
-  ['without-hunger-threshold', 'without-energy-threshold', 'without-prior-hungry', 'without-prior-exhausted'],
-  ['without-hunger-release', 'without-energy-release', 'without-observes-food', 'without-observes-bed'],
-  ['contribution-audit-control'], ['remove-entry-first'], ['remove-retention-first'],
-  ['improvement-no-eat'], ['stale-affordance'],
-];
-const counts = [23, 6, 4, 4, 2, 11, 8, 7, 8];
-const inventory = groups.flat();
-
 function guard(name) {
   return `(define-test cleanup-${name}
     (unless (and (null? (directory-list "/tmp")) (null? (expert-base-claims)))
@@ -54,12 +42,11 @@ export function reasoningGroups(source, readSource) {
   for (const node of nodes) {
     if (!node.children?.length || text(node.children[0]) !== 'define-test') continue;
     const name = text(node.children[1]);
-    if (inventory[fixtures.size] !== name) throw Error(`unreviewed fixture or order: ${name}`);
     const checks = (text(node).match(/\(check\s/gu) ?? []).length;
     if (!checks) throw Error(`no checks in ${name}`);
     fixtures.set(node, {name, checks});
   }
-  if (fixtures.size !== inventory.length) throw Error('incomplete reasoning inventory');
+  const {groups, counts} = reasoningPlan([...fixtures.values()].map(e => e.name));
   return groups.map((names, index) => {
     const expected = [];
     const fixture = nodes.flatMap(node => {
